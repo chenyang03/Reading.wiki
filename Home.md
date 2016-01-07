@@ -2,6 +2,7 @@
 
 * [[Online Social Networks|Online-Social-Networks]]
 * [[OSN: Social Graph Analysis|OSN-Social-Graph]]
+* [[OSN: User Behavior Analysis|OSN-User-Behavior]]
 * [[OSN: Dynamic Social Networks|OSN-Dynamic-Networks]]
 * [[OSN: Security|OSN-Security]]
 * [[OSN: Privacy|OSN-Privacy]]
