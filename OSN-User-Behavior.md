@@ -1,6 +1,6 @@
-
 # User Behavior Modeling and Analysis
-* {Mislove07} Alan Mislove, Massilmiliano Marcon, Krishna P. Gummadi, Peter Druschel, Bobby Bhattacharjee. Measurement and Analysis of Online Social Networks. In Proc. of ACM IMC, 2007.
+
+* {Mislove07} Alan Mislove, Massilmiliano Marcon, Krishna P. Gummadi, Peter Druschel, Bobby Bhattacharjee. Measurement and Analysis of Online Social Networks. In Proc. of ACM IMC, 2007. `Flickr; Youtube; LiveJournal; Orkut | degree - power-law networks | densely connected core`
 * {Ahn07} Y. Ahn, S. Han, H. Kwak, S. Moon, and H. Jeong, Analysis of Topological Characteristics of Huge Online Social Networking Services. In Proc. of WWW, 2007.
 * {Chun08} Hyunwoo Chun, Haewoon Kwak, Young-Ho Eom, Yong-Yeol Ahn, Sue Moon, Hawoong Jeong. Comparison of Online Social Relations in Terms of Volume vs. Interaction: A Case Study of Cyworld. In Proc. of ACM IMC, 2008.
 * {Cha09} Meeyoung Cha, Alan Mislove, and Krishna P. Gummadi. A Measurement-driven Analysis of Information Propagation in the Flickr Social Network. In Proceedings of the 18th Annual World Wide Web Conference (WWW'09), Madrid, Spain, April 2009.
