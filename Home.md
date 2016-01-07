@@ -7,5 +7,5 @@
 * [[OSN: Security|OSN-Security]]
 * [[OSN: Privacy|OSN-Privacy]]
 * [[Mobile Computing: Mobile Cloud|MC-Mobile-Cloud]]
-* [[Mobile Computing: Mobility and Networking|MC-MobiNet]]
+* [[Mobile Computing: Mobility and Networking|MC-Mobile-Networking]]
 * [[Mobile Computing: Mobile Applications|MC-Mobile-App]]
