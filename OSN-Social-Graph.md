@@ -1,0 +1,13 @@
+# Social Graph Analysis/Sampling
+
+* {Leskovec06} J. Leskovec, Christos Faloutsos. Sampling from Large Graphs. In Proc. of ACM SIGKDD, 2006.
+* {Kwak09} H. Kwak, Y. Choi, Y.H. Eom, and et al. Mining Communities in Networks: a Solution for Consistency and Its Evaluation. In Proc. of ACM IMC, 2009.
+* {Wilson09} Christo Wilson, Bryce Boe, Alessandra Sala, Krishna P. N. Puttaswamy and Ben Y. Zhao. User Interactions in Social Networks and their Implications. In Proc. of ACM EuroSys 2009. `interaction graph`
+* {Jiang10} Jing Jiang, Christo Wilson, Xiao Wang, Peng Huang, Wenpeng Sha, Yafei Dai and Ben Y. Zhao. Understanding Latent Interactions in Online Social Networks. In Proc. of ACM IMC, 2010. `latent graph`
+* {Sala10} Alessandra Sala, Lili Cao, Christo Wilson, Robert Zablit, Haitao Zheng and Ben Y. Zhao. Measurement-calibrated Graph Models for Social Network Experiments. In Proc. of WWW, 2010.
+* {Gjoka10} Minas Gjoka, Maciej Kurant, Carter T Butts, Athina Markopoulou. Walking in Facebook: A Case Study of Unbiased Sampling of OSNs. In Proc. of IEEE Infocom, 2010. `MHRW`
+* {Ribeiro10} Bruno Ribeiro and Don Towsley. Estimating and Sampling Graphs with Multidimensional Random Walks. In Proc. of ACM IMC, 2010.
+* {Kurant11} Maciej Kurant, Minas Gjoka, Carter T. Butts, Athina Markopoulou. Walking on a Graph with a Magnifying Glass. In Proc. of ACM SIGMETRICS, 2011.
+* {Ugander12} Johan Ugander, Brian Karrer, Lars Backstrom, Cameron Marlow. The Anatomy of the Facebook Social Graph. arXiv:1111.4503, 2011.
+* {Myers14} Seth A. Myers, Aneesh Sharma, Pankaj Gupta, and Jimmy Lin. Information Network or Social Network? The Structure of the Twitter Follow Graph. WWW Workshop, 2014. `a snapshot of the Twitter follow graph from the second half of 2012 with 175 million active users and approximately twenty billion edges`
+ 
