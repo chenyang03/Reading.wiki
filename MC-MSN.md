@@ -1,8 +1,10 @@
 # Mobile Social Networks
 
-* {Scellato11} Salvatore Scellato, Anastasios Noulas, Renaud Lambiotte and Cecilia Mascolo. Socio-spatial Properties of Online Location-based Social Networks. Proc. of AAAI ICWSM, 2011. 
+* {Scellato11} Salvatore Scellato, Anastasios Noulas, Renaud Lambiotte and Cecilia Mascolo. Socio-spatial Properties of Online Location-based Social Networks. Proc. of AAAI ICWSM, 2011. `Socio-spatial Properties`
 * {Scellato11b} Salvatore Scellato, Anastasios Noulas, Cecilia Mascolo. Exploiting Place Features in Link Prediction on Location-based Social Networks. Proc. of KDD, 2011.
 * {Cho11} Eunjooon Cho, Seth A. Myers, Jure Leskovec. Friendship and Mobility: User Movement In Location-Based Social Networks. Proc. of ACM KDD, 2011.
+* {Noulas11} Anastasios Noulas, Salvatore Scellato, Cecilia Mascolo, Massimiliano Pontil. An Empirical Study of Geographic User Activity Patterns in Foursquare. Proc. of AAAI ICWSM, 2011. `Geo-temporal; Checkin behaviors: place categories, inter-check times/distances, Top-20 Activity Transition Probability, Place Transition`
+* {Ye11} Mao Ye, Krzysztof Janowicz, Christoph Mülligann, and Wang-Chien Lee. What you are is when you are: the temporal dimension of feature types in location-based social networks. Proc. of ACM GIS, 2011.
 * {Wang11} D. Wang, D. Pedreschi, et al. Human Mobility, Social Ties, and Link Prediction. Proc. of ACM KDD, 2011.
 * {Vasconcelos12} Marisa Affonso Vasconcelos, Saulo Ricci, Jussara Almeida, Fabrício Benevenuto, and Virgílio Almeida. Tips, Dones and To-Dos: Uncovering User Profiles in FourSquare. Proc. of ACM WSDM, 2012.
 * {Noulas12} Anastasios Noulas, Salvatore Scellato, Neal Lathia and Cecilia Mascolo. Mining User Mobility Features for Next Place Prediction in Location-based Services. Proc. of IEEE ICDM, 2012.
