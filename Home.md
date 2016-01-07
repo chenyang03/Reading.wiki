@@ -7,6 +7,7 @@
 * [[OSN: Security|OSN-Security]]
 * [[OSN: Privacy|OSN-Privacy]]
 * [[OSN: Recommendation and Prediction|OSN-Recommendation]]
+* [[OSN: Cross-Site Linking|OSN-Cross-Site]]
 * [[Mobile Computing: Mobile Social Networks|MC-MSN]]
 * [[Mobile Computing: Mobile Cloud|MC-Mobile-Cloud]]
 * [[Mobile Computing: Mobility and Networking|MC-Mobile-Networking]]
