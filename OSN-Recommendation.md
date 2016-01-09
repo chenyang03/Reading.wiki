@@ -13,3 +13,4 @@
 * {Zhang13} Jia-Dong Zhang and Chi-Yin Chow. iGSLR: personalized geo-social location recommendation: a kernel density estimation approach. Proc. of ACM SIGSPATIAL, 2013. `exploit personalized social and geographical influence on location recommendation; kernel density estimation; Foursquare & Gowalla data`
 * {Dong14} Yuxiao Dong, Yang Yang et al. Inferring User Demographics and Social Strategies in Mobile Social Networks. Proc. of ACM KDD, 2014. `gender-based analysis`
 * {Hu14} Longke Hu, Aixin Sun, Yong Liu. Your Neighbors Affect Your Ratings: On Geographical Neighborhood Influence to Rating Prediction. Proc. of ACM SIGIR, 2014.
+* {Zhong15} Changtao Zhong, Dmytro Karamshuk, Nishanth Sastry. Predicting Pinterest: Automating a Distributed Human Computation. Proc. of WWW, 2015. `predict whether a user will repin an image onto her own pinboard, and also which pinboard she might choose`
