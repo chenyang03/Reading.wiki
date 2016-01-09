@@ -6,4 +6,5 @@
 * {Viswanath09} Bimal Viswanath, Alan Mislove, Meeyoung Cha, Krishna P. Gummadi. On the Evolution of User Interaction in Facebook. Proc. of ACM WOSN, 2009.
 * {Zhao12} Xiaohan Zhao, Alessandra Sala, et al. Multi-scale Dynamics in a Massive Online Social Network. Proc. of ACM IMC, 2012. `renren evolution`
 * {Liu14} Yabing Liu, Chloe Kliman-Silver, and Alan Mislove. The tweets they are a-changin': Evolution of Twitter users and behavior. Proc. of AAAI ICWSM, 2014. `Twitter evolution`
-* {Yang15} Zhi Yang, Jilong Xue, Christo Wilson, Ben Y. Zhao, and Yafei Dai. Process-driven Analysis of Dynamics in Online Social Interactions. Proc. of ACM COSN, 2015.
+* {Yang15} Zhi Yang, Jilong Xue, Christo Wilson, Ben Y. Zhao, and Yafei Dai. Process-driven Analysis of Dynamics in Online Social Interactions. Proc. of ACM COSN, 2015. `users invite new friends to interact at a nearly constant rate, prefer to interact with friends with whom they share significant overlaps in social circles, and most social links drop in interaction
+frequency over time`
