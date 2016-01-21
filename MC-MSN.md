@@ -1,6 +1,6 @@
 # Mobile Social Networks
 
-* {Scellato11} Salvatore Scellato, Anastasios Noulas, Renaud Lambiotte and Cecilia Mascolo. Socio-spatial Properties of Online Location-based Social Networks. Proc. of AAAI ICWSM, 2011. `Socio-spatial Properties`
+* {Scellato11} Salvatore Scellato, Anastasios Noulas, Renaud Lambiotte and Cecilia Mascolo. Socio-spatial Properties of Online Location-based Social Networks. Proc. of AAAI ICWSM, 2011. `Socio-spatial Properties; avg. geo distances between users/friends; in LBSNs long-range social ties have a higher probability of occurrence than in other social systems; social triangles`
 * {Scellato11b} Salvatore Scellato, Anastasios Noulas, Cecilia Mascolo. Exploiting Place Features in Link Prediction on Location-based Social Networks. Proc. of KDD, 2011.
 * {Cho11} Eunjooon Cho, Seth A. Myers, Jure Leskovec. Friendship and Mobility: User Movement In Location-Based Social Networks. Proc. of ACM KDD, 2011.
 * {Noulas11} Anastasios Noulas, Salvatore Scellato, Cecilia Mascolo, Massimiliano Pontil. An Empirical Study of Geographic User Activity Patterns in Foursquare. Proc. of AAAI ICWSM, 2011. `Geo-temporal; Checkin behaviors: place categories, inter-check times/distances, Top-20 Activity Transition Probability, Place Transition`
