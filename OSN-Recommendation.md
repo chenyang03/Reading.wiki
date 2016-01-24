@@ -11,7 +11,7 @@
 * {Yang13a} Dingqi Yang, Daqing Zhang, Zhiyong Yu, and Zhiwen Yu. Fine-grained preference-aware location search leveraging crowdsourced digital footprints from LBSNs. Proc. of ACM UbiComp, 2013.
 * {Yang13b} Dingqi Yang, Daqing Zhang, Zhiyong Yu, Zhu Wang. A Sentiment-Enhanced Personalized Location Recommendation System. Proc. of ACM HT, 2013.
 * {Zhang13} Jia-Dong Zhang and Chi-Yin Chow. iGSLR: personalized geo-social location recommendation: a kernel density estimation approach. Proc. of ACM SIGSPATIAL, 2013. `exploit personalized social and geographical influence on location recommendation; kernel density estimation; Foursquare & Gowalla data`
-* {Dong14} Yuxiao Dong, Yang Yang et al. Inferring User Demographics and Social Strategies in Mobile Social Networks. Proc. of ACM KDD, 2014. `gender-based analysis`
+* {Dong14} Yuxiao Dong, Yang Yang et al. Inferring User Demographics and Social Strategies in Mobile Social Networks. Proc. of ACM KDD, 2014. `automatically infer users’ demographics based on their daily mobile communication patterns`
 * {Hu14} Longke Hu, Aixin Sun, Yong Liu. Your Neighbors Affect Your Ratings: On Geographical Neighborhood Influence to Rating Prediction. Proc. of ACM SIGIR, 2014.
 * {Zhong15} Changtao Zhong, Dmytro Karamshuk, Nishanth Sastry. Predicting Pinterest: Automating a Distributed Human Computation. Proc. of WWW, 2015. `predict whether a user will repin an image onto her own pinboard, and also which pinboard she might choose`
 * {Yu15} Honglin Yu, Lexing Xie, Scott Sanner. The Lifecyle of a Youtube Video: Phases, Content and Popularity. Proc. of AAAI ICSWM, 2015. `a novel representation, popularity phases, for describing  the  lifecycle  of  an  online  media  item `
