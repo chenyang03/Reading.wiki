@@ -6,6 +6,7 @@
 * {Wang11} D. Wang, D. Pedreschi, et al. Human Mobility, Social Ties, and Link Prediction. Proc. of ACM KDD, 2011. `call detail record, three-fold correlation: co-location, network proximity, and tie strength`
 * {Noulas12} Anastasios Noulas, Salvatore Scellato, Neal Lathia and Cecilia Mascolo. Mining User Mobility Features for Next Place Prediction in Location-based Services. Proc. of IEEE ICDM, 2012.
 * {Bao12} Jie Bao, Yu Zheng, Mohamed F. Mokbel. Location-based and Preference-Aware Recommendation Using Sparse Geo-Social Networking Data. Proc. of ACM SIGSPATIAL GIS, 2012. 
+* {Dong12} Yuxiao Dong, Jie Tang, Sen Wu, Jilei Tian, Nitesh V. Chawla, Jinghai Rao, Huanhuan Cao. Link Prediction and Recommendation across Heterogeneous Social Networks. Proc. of IEEE ICDM, 2012. `ranking factor graph model (RFG) for predicting links | social balance`
 * {Levandoski12} Justin J. Levandoski, Mohamed Sarwat, Ahmed Eldawy, Mohamed F. Mokbel. LARS: A Location-Aware Recommender System. Proc. of IEEE ICDE, 2012. `preference locality; travel locality`
 * {Cheng13} Chen Cheng, Haiqin Yang, Michael R. Lyu, and Irwin King. Where you like to go next: successive point-of-interest recommendation. Proc. of IJCAI, 2013. `new POIs dynamics; inter check-in dynamics`
 * {Yang13a} Dingqi Yang, Daqing Zhang, Zhiyong Yu, and Zhiwen Yu. Fine-grained preference-aware location search leveraging crowdsourced digital footprints from LBSNs. Proc. of ACM UbiComp, 2013.
