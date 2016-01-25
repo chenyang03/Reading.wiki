@@ -8,7 +8,7 @@
 * {Bao12} Jie Bao, Yu Zheng, Mohamed F. Mokbel. Location-based and Preference-Aware Recommendation Using Sparse Geo-Social Networking Data. Proc. of ACM SIGSPATIAL GIS, 2012. 
 * {Dong12} Yuxiao Dong, Jie Tang, Sen Wu, Jilei Tian, Nitesh V. Chawla, Jinghai Rao, Huanhuan Cao. Link Prediction and Recommendation across Heterogeneous Social Networks. Proc. of IEEE ICDM, 2012. `ranking factor graph model (RFG) for predicting links | social balance`
 * {Levandoski12} Justin J. Levandoski, Mohamed Sarwat, Ahmed Eldawy, Mohamed F. Mokbel. LARS: A Location-Aware Recommender System. Proc. of IEEE ICDE, 2012. `preference locality; travel locality`
-* {Cheng13} Chen Cheng, Haiqin Yang, Michael R. Lyu, and Irwin King. Where you like to go next: successive point-of-interest recommendation. Proc. of IJCAI, 2013. `new POIs dynamics; inter check-in dynamics`
+* {Cheng13} Chen Cheng, Haiqin Yang, Michael R. Lyu, and Irwin King. Where you like to go next: successive point-of-interest recommendation. Proc. of IJCAI, 2013. `new POIs dynamics; inter check-in dynamics; successive personalized POI recommendation in LBSNs`
 * {Yang13a} Dingqi Yang, Daqing Zhang, Zhiyong Yu, and Zhiwen Yu. Fine-grained preference-aware location search leveraging crowdsourced digital footprints from LBSNs. Proc. of ACM UbiComp, 2013.
 * {Yang13b} Dingqi Yang, Daqing Zhang, Zhiyong Yu, Zhu Wang. A Sentiment-Enhanced Personalized Location Recommendation System. Proc. of ACM HT, 2013.
 * {Zhang13} Jia-Dong Zhang and Chi-Yin Chow. iGSLR: personalized geo-social location recommendation: a kernel density estimation approach. Proc. of ACM SIGSPATIAL, 2013. `exploit personalized social and geographical influence on location recommendation; kernel density estimation; Foursquare & Gowalla data`
