@@ -15,5 +15,6 @@
 * {Dong14} Yuxiao Dong, Yang Yang et al. Inferring User Demographics and Social Strategies in Mobile Social Networks. Proc. of ACM KDD, 2014. `automatically infer users’ demographics based on their daily mobile communication patterns`
 * {Hu14} Longke Hu, Aixin Sun, Yong Liu. Your Neighbors Affect Your Ratings: On Geographical Neighborhood Influence to Rating Prediction. Proc. of ACM SIGIR, 2014.
 * {Bakhshi14} Saeideh Bakhshi, Partha Kanuparthy, Eric Gilbert. Demographics, Weather and Online Reviews: A Study of Restaurant Recommendations. Proc. of WWW, 2014. `better weather leads to better restaurant reviews`
+* {Zhang15} Fuzheng Zhang, Kai Zheng, Nicholas Jing Yuan, Xing Xie, Enhong Chen, Xiaofang Zhou. A Novelty-Seeking based Dining Recommender System. Proc. of WWW, 2015. `novelty-seeking tendency'
 * {Zhong15} Changtao Zhong, Dmytro Karamshuk, Nishanth Sastry. Predicting Pinterest: Automating a Distributed Human Computation. Proc. of WWW, 2015. `predict whether a user will repin an image onto her own pinboard, and also which pinboard she might choose`
 * {Yu15} Honglin Yu, Lexing Xie, Scott Sanner. The Lifecyle of a Youtube Video: Phases, Content and Popularity. Proc. of AAAI ICSWM, 2015. `a novel representation, popularity phases, for describing  the  lifecycle  of  an  online  media  item `
