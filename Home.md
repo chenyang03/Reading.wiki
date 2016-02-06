@@ -12,3 +12,4 @@
 * [[Mobile Computing: Mobility and Networking|MC-Mobile-Networking]]
 * [[Mobile Computing: Mobile Applications|MC-Mobile-App]]
 * [[Mobile Computing: Security and Privacy|MC-Sec-Privacy]]
+* [[Mobile Computing: Human Mobility Models|MC-Mobile-Models]]
