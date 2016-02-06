@@ -1,5 +1,6 @@
 # Online Social Networks: Recommendation & Prediction
 
+* {Backstorm10} Lars Backstrom, Eric Sun, and Cameron Marlow. Find Me If You Can: Improving Geographical Prediction with Social and Spatial Proximity. Proc. of WWW, 2010. `relationship between proximity and friendship; locate users with greater accuracy than existing IP-based methods`
 * {Berjani11} Betim Berjani, Thorsten Strufe. A Recommendation System for Spots in Location-Based Online Social Networks. Proc. of ACM SNS, 2011.
 * {Scellato11b} Salvatore Scellato, Anastasios Noulas, Cecilia Mascolo. Exploiting Place Features in Link Prediction on Location-based Social Networks. Proc. of KDD, 2011.
 * {Scellato11} Salvatore Scellato, Mirco Musolesi, Cecilia Mascolo, Vito Latora, and Andrew T. Campbell. NextPlace: A Spatio-Temporal Prediction Framework for Pervasive Systems. Proc. of Pervasive, 2011. `nonlinear time series analysis; prediction of the arrival and residence times of users in relevant places`
