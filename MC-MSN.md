@@ -21,3 +21,4 @@
 * {Huang15} Qun Huang, Patrick P. C. Lee, Caifeng He, Jianfeng Qian, and Cheng He. Fine-Grained Dissection of WeChat in Cellular Networks. Proc. of IEEE/ACM IWQoS, 2015. 
 * {Deveaud15} Romain Deveaud, M-Dyaa Albakour, Craig Macdonald, and Iadh Ounis. Experiments with a Venue-Centric Model for Personalised and Time-Aware Venue Suggestion. Proc. of ACM CIKM, 2015.
 * {Pham16} Anh Pham, Kevin Huguenin, Igor Bilogrevic, Italo Dacosta, Jean-Pierre Hubaux. SecureRun: Cheat-Proof and Private Summaries for Location-Based Activities. IEEE Transactions on Mobile Computing, 2016. `Garmin Connect traces`
+* {Hristova16} Desislava Hristova, Matthew J. Williams, Mirco Musolesi, Pietro Panzarasa, Cecilia Mascolo. Measuring Urban Social Diversity Using Interconnected Geo-Social Networks. Proc. of WWW, 2016. `a network of Foursquare places; the relationship between the prosperity of people and places`
