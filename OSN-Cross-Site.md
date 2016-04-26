@@ -7,3 +7,4 @@
 * {Ottoni14} Raphael Ottoni, Diego Las Casas, et al. Of Pins and Tweets: Investigating how users behave across image- and text-based social networks. Proc. of AAAI ICWSM, 2014. `Pinterest-Twitter links`
 * {Chen14} Y. Chen, C. Zhuang, Q. Cao and P. Hui. Understanding Cross-site Linking in Online Social Networks. Proc. of ACM SNA-KDD, 2014.
 * {Zhong14} Changtao Zhong, Mostafa Salehi, Sunil Shah, Marius Cobzarenco, Nishanth Sastry, and Meeyoung Cha. Social bootstrapping: how pinterest and last.fm social communities benefit by borrowing links from facebook. Proc. of WWW, 2014.
+* {Venkatadri16} G. Venkatadri, O. Goga, C, Zhong, B.Viswanath, K. Gummadi, N. Sastry. Strengthening Weak Identities through Inter-Domain Trust Transfer. Proc. of WWW, 2016.
