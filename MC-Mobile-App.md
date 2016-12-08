@@ -4,6 +4,7 @@
 * {Hao13} Tian Hao, Guoliang Xing, Gang Zhou. iSleep: Unobtrusive Sleep Quality Monitoring using Smartphones. Proc. of ACM SenSys, 2013.
 * {Jiang11} Yifei Jiang, Kun Li, Lei Tian, Ricardo Piedrahita, Xiang Yun, Omkar Mansata, Qin Lv, Robert P. Dick, Michael Hannigan, Li Shang. MAQS: A Personalized Mobile Sensing System for Indoor Air Quality Monitoring. Proc. of ACM UbiComp, 2011.
 * {Yang14} Lei Yang, Yekui Chen, Xiang-Yang Li,  Chaowei Xiao, Mo Li, Yunhao Liu. Tagoram: Real-Time Tracking of Mobile RFID Tags to High Precision Using COTS Devices. Proc. of ACM MobiCom, 2014.
+* {Wang14} He Wang, Dimitrios Lymberopoulos, and Jie Liu. Local business ambience characterization through mobile audio sensing. Proc. of WWW, 2014. `` automatically crowdsource such rich, local business ambience metadata through real user check-in events.''
 * {Yun15} Sangki Yun, Yi-Chao Chen, Lili Qiu. Turning a Mobile Device into a Mouse in the Air. Proc. of ACM MobiSys, 2015.
 * {Dandapat15} Sourav Dandapat, Swadhin Pradhan, Bivas Mitra, Romit Roy Choudhury, Niloy Ganguly. ActivPass: Your Daily Activity is Your Password. Proc. of ACM CHI, 2015.
 * {Jain15} Puneet Jain, Justin Manweiler, Romit Roy Choudhury. OverLay: Practical Mobile Augmented Reality. Proc. of ACM MobiSys, 2015.
