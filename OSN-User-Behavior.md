@@ -4,7 +4,7 @@
 * {Ahn07} Y. Ahn, S. Han, H. Kwak, S. Moon, and H. Jeong, Analysis of Topological Characteristics of Huge Online Social Networking Services. In Proc. of WWW, 2007. `Cyworld, Myspace, Orkut; Cyworld - a changing scaling behavior over time in degree distribution`
 * {Chun08} Hyunwoo Chun, Haewoon Kwak, Young-Ho Eom, Yong-Yeol Ahn, Sue Moon, Hawoong Jeong. Comparison of Online Social Relations in Terms of Volume vs. Interaction: A Case Study of Cyworld. In Proc. of ACM IMC, 2008.
 * {Cha09} Meeyoung Cha, Alan Mislove, and Krishna P. Gummadi. A Measurement-driven Analysis of Information Propagation in the Flickr Social Network. In Proceedings of the 18th Annual World Wide Web Conference (WWW'09), Madrid, Spain, April 2009.
-* {Mislove10} Alan Mislove, Bimal Viswanath, Krishna P. Gummadi, Peter Druschel. You Are Who You Know: Inferring User Profiles in Online Social Networks. Proc. of ACM WSDM, 2010.
+* {Mislove10} Alan Mislove, Bimal Viswanath, Krishna P. Gummadi, Peter Druschel. You Are Who You Know: Inferring User Profiles in Online Social Networks. Proc. of ACM WSDM, 2010. `infer user profile attributes`
 * {Tang11} Siyu Tang, Norbert Blenn, Christian Doerr, and Piet Van Mieghem. Digging in the Digg Social News Website. IEEE TRANSACTIONS ON MULTIMEDIA, 2011, 13(5):1163-1175.
 * {Gong12} Neil Zhenqiang Gong, Wenchang Xu, et al. Evolution of Social-Attribute Networks: Measurements, Modeling, and Implications using Google+. Proc. of ACM IMC, 2012. `Social-Attribute Networks (SAN)`
 * {Goncalves13} P. Goncalves, M. Araujo, F. Benevenuto, and M. Cha. Comparing and Combining Sentiment Analysis Methods. Proc. of ACM COSN, 2013. `sentiment analysis`
