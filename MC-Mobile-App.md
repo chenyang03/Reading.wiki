@@ -8,5 +8,4 @@
 * {Yun15} Sangki Yun, Yi-Chao Chen, Lili Qiu. Turning a Mobile Device into a Mouse in the Air. Proc. of ACM MobiSys, 2015.
 * {Dandapat15} Sourav Dandapat, Swadhin Pradhan, Bivas Mitra, Romit Roy Choudhury, Niloy Ganguly. ActivPass: Your Daily Activity is Your Password. Proc. of ACM CHI, 2015.
 * {Chen15} Le Chen, Alan Mislove, Christo Wilson. Peeking Beneath the Hood of Uber. Proc. of ACM IMC, 2015.
-
 * {Jain15} Puneet Jain, Justin Manweiler, Romit Roy Choudhury. OverLay: Practical Mobile Augmented Reality. Proc. of ACM MobiSys, 2015.
