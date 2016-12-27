@@ -8,7 +8,7 @@
 * {Wang11} D. Wang, D. Pedreschi, et al. Human Mobility, Social Ties, and Link Prediction. Proc. of ACM KDD, 2011.
 * {Vasconcelos12} Marisa Affonso Vasconcelos, Saulo Ricci, Jussara Almeida, Fabrício Benevenuto, and Virgílio Almeida. Tips, Dones and To-Dos: Uncovering User Profiles in FourSquare. Proc. of ACM WSDM, 2012.
 * {Noulas12} Anastasios Noulas, Salvatore Scellato, Neal Lathia and Cecilia Mascolo. Mining User Mobility Features for Next Place Prediction in Location-based Services. Proc. of IEEE ICDM, 2012.
-* {Allamanis12} Miltiadis Allamanis, Salvatore Scellato, Cecilia Mascolo. Evolution of a location-based online social network: analysis and models. Proc. of ACM IMC, 2012.
+* {Allamanis12} Miltiadis Allamanis, Salvatore Scellato, Cecilia Mascolo. Evolution of a location-based online social network: analysis and models. Proc. of ACM IMC, 2012. `proximity both over physical and social dimensions fosters the creation of new social links`
 * {Chen13}Terence Chen, Mohamed Ali Kaafar, Roksana Boreli. The Where and When of Finding New Friends: Analysis of a Location-based Social Discovery Network. Proc. of AAAI ICWSM, 2013. `Momo measurement`
 * {Preoţiuc-Pietro13} Daniel Preoţiuc-Pietro, Trevor Cohn. Mining User Behaviours: A Study of Check-in Patterns in Location Based Social Networks. Proc. of ACM WebSci, 2013.
 * {Dong14} Yuxiao Dong, Yang Yang et al. Inferring User Demographics and Social Strategies in Mobile Social Networks. Proc. of ACM KDD, 2014.
