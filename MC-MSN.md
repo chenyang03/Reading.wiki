@@ -11,6 +11,7 @@
 * {Allamanis12} Miltiadis Allamanis, Salvatore Scellato, Cecilia Mascolo. Evolution of a location-based online social network: analysis and models. Proc. of ACM IMC, 2012. `proximity both over physical and social dimensions fosters the creation of new social links`
 * {Chen13}Terence Chen, Mohamed Ali Kaafar, Roksana Boreli. The Where and When of Finding New Friends: Analysis of a Location-based Social Discovery Network. Proc. of AAAI ICWSM, 2013. `Momo measurement`
 * {Preoţiuc-Pietro13} Daniel Preoţiuc-Pietro, Trevor Cohn. Mining User Behaviours: A Study of Check-in Patterns in Location Based Social Networks. Proc. of ACM WebSci, 2013.
+* {Karamshuk13} Dmytro Karamshuk, Anastasios Noulas, Salvatore Scellato, Vincenzo Nicosia, Cecilia Mascolo. Geo-Spotting: Mining Online Location-based Services for Optimal Retail Store Placement. Proc. of ACM KDD, 2013.
 * {Dong14} Yuxiao Dong, Yang Yang et al. Inferring User Demographics and Social Strategies in Mobile Social Networks. Proc. of ACM KDD, 2014.
 * {Cici14} Blerim Cici, Athina Markopoulou, Enrique Frías-Martínez, Nikolaos Laoutaris. Assessing the Potential of Ride-Sharing Using Mobile and Social Data – A Tale of Four Cities. Proc. of ACM UbiComp, 2014. `ride-share v.s. mobile social`
 * {Aditya14} Paarijaat Aditya, Viktor Erdélyi, Matthew Lentz, Elaine Shi, Bobby Bhattacharjee, and Peter Druschel. 2014. EnCore: private, context-based communication for mobile social apps. Proc. of ACM MobiSys, 2014.
