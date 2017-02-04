@@ -5,6 +5,7 @@
 * {Goga13} O. Goga, G. Friedland, and et al. Exploiting Innocuous Activity for Correlating Users Across Sites. In Proc. of WWW, 2013. `a user’s location profile as a histogram that records how often we observe each location in her posts`
 * {Liu14} S. Liu, S. Wang, and et al. HYDRA: Large-scale Social Identity Linkage via Heterogeneous Behavior Modeling. In Proc. of ACM SIGMOD, 2014.
 * {Ottoni14} Raphael Ottoni, Diego Las Casas, et al. Of Pins and Tweets: Investigating how users behave across image- and text-based social networks. Proc. of AAAI ICWSM, 2014. `Pinterest-Twitter links`
+* {Wang14} P. Wang, W. He, and J. Zhao. A Tale of Three Social Networks: User Activity Comparisons across Facebook, Twitter, and Foursquare. IEEE Internet Computing, 18(2):10–15, 2014.
 * {Chen14} Y. Chen, C. Zhuang, Q. Cao and P. Hui. Understanding Cross-site Linking in Online Social Networks. Proc. of ACM SNA-KDD, 2014.
 * {Zhong14} Changtao Zhong, Mostafa Salehi, Sunil Shah, Marius Cobzarenco, Nishanth Sastry, and Meeyoung Cha. Social bootstrapping: how pinterest and last.fm social communities benefit by borrowing links from facebook. Proc. of WWW, 2014.
 * {Goga15} O. Goga, P. Loiseau, R. Sommer, R. Teixeira, K. Gummadi. On the Reliability of Profile Matching Across Large Online Social Networks. Proc. of ACM KDD, 2015.
