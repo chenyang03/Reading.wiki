@@ -1,5 +1,6 @@
 # Human Mobility Model
 
+* {Gonzalez08} Gonzalez, Marta C. and Hidalgo, Cesar A. and Barabasi, Albert-Laszlo. Understanding individual human mobility patterns. Nature, 2008, 453, 779-782
 * {Scellato11} Salvatore Scellato, Mirco Musolesi, Cecilia Mascolo, Vito Latora, and Andrew T. Campbell. NextPlace: A Spatio-Temporal Prediction Framework for Pervasive Systems. Proc. of Pervasive, 2011. `nonlinear time series analysis; predict when the future visits to all significant locations will start and for how long they will last`
 * {Rhee11} Injong Rhee, Minsu Shin, Seongik Hong, Kyunghan Lee, Seong Joon Kim, and Song Chong. On the Levy-Walk Nature of Human Mobility. IEEE/ACM Transactions on Networking, 2011, 19(3): 630-643. `truncated Levy walk mobility (TLW) model; Pareto distributions`
 * {Sadilek12} Adam Sadilek, John Krumm. Far Out: Predicting Long-Term Human Mobility. Proc. of AAAI, 2012. `Predict the most likely location at any given time in the future; eigenday`
