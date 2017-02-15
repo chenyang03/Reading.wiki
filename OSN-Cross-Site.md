@@ -13,4 +13,5 @@
 * {Venkatadri16} G. Venkatadri, O. Goga, C, Zhong, B.Viswanath, K. Gummadi, N. Sastry. Strengthening Weak Identities through Inter-Domain Trust Transfer. Proc. of WWW, 2016.
 * {Jain16} Paridhi Jain, Ponnurangam Kumaraguru, Anupam Joshi: Other times, other values: leveraging attribute history to link user profiles across online social networks. Social Netw. Analys. Mining, 2016, 6(1): 85:1-85:16.
 * {Farahbakhsh16} Reza Farahbakhsh, Ángel Cuevas, Noël Crespi: Characterization of cross-posting activity for professional users across Facebook, Twitter and Google+. Social Netw. Analys. Mining, 2016, 6(1): 33:1-33:14.
+* {Cao16} Xuezhi Cao, Yong Yu. BASS: A Bootstrapping Approach for Aligning Heterogenous Social Networks. Proc. of ECML/PKDD, 2016.
 * {Farseev17} A. Farseev and T.-S. Chua. TweetFit: Fusing Multiple Social Media and Sensor Data for Wellness Profile Learning. Proc. of AAAI, 2017.
