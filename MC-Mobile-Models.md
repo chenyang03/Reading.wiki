@@ -8,3 +8,4 @@
 * {Silva14} Thiago H Silva, Pedro O. S. Vaz de Melo, Jussara M. Almeida, Juliana Salles, Antonio A. F. Loureiro. Revealing the City that We Cannot See. ACM Transactions on Internet Technology (TOIT). 2014, 14(4), Article 26.
 * {Wang15} Huandong Wang, Fengli Xu, Yong Li, Pengyu Zhang, Depeng Jin. Understanding Mobile Traffic Patterns of Large Scale Cellular Towers in Urban Environment. Proc. of ACM IMC, 2015.
 * {Xu16} Fengli Xu, Jie Feng, Pengyu Zhang, Yong Li. Context-aware Real-time Population Estimation for Metropolis. Proc. of ACM UbiComp, 2016. `real-time and finegrained population estimation; a context-aware and dynamic model`
+* {Xu17} Fengli Xu, Zhen Tu, Yong Li, Pengyu Zhang, Xiaoming Fu and Depeng Jin. Trajectory Recovery From Ash: User Privacy Is NOT Preserved in Aggregated Mobility Data. Proc. of WWW, 2017.
