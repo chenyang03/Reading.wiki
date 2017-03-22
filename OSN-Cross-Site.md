@@ -19,3 +19,4 @@
 * {Shu16}  Kai Shu, Suhang Wang, Jiliang Tang, Reza Zafarani and Huan Liu. User Identity Linkage across Online Social Networks: A Review. To appear: ACM SIGKDD Explorations Newsletter.
 * {Riederer16} Christopher Riederer, Yunsung Kim, Augustin Chaintreau, Nitish Korula, and Silvio Lattanzi. Linking Users Across Domains with Location Data: Theory and Validation. Proc. of WWW, 2016.
 * {Farseev17} A. Farseev and T.-S. Chua. TweetFit: Fusing Multiple Social Media and Sensor Data for Wellness Profile Learning. Proc. of AAAI, 2017.
+* {Zhong17} Changtao Zhong, Hau-wen Chan, Dmytro Karamshu, Dongwon Lee, Nishanth Sastry. Wearing Many (Social) Hats: How Different are Your Different Social Network Personae? Proc. of AAAI ICWSM, 2017.
