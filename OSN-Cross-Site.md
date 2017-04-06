@@ -4,7 +4,7 @@
 * {Chen12} T. Chen, M. A. Kaafar, and et al. Is More Always Merrier? A Deep Dive Into Online Social Footprints. In Proc. of ACM WOSN, 2012.
 * {Goga13} O. Goga, G. Friedland, and et al. Exploiting Innocuous Activity for Correlating Users Across Sites. In Proc. of WWW, 2013. `a user’s location profile as a histogram that records how often we observe each location in her posts`
 * {Kong13} Xiangnan Kong, Jiawei Zhang and Philip S. Yu. Inferring Anchor Links across Heterogeneous Social Networks. Proc. of ACM CIKM, 2013. `Mna method can effectively infer the anchor links w.r.t. one-to-one constraint`
-* {Yuan13} Nicholas Jing Yuan, Fuzheng Zhang, Defu Lian, Kai Zheng, Siyu Yu, Xing Xie. We Know How You Live: Exploring the Spectrum of Urban Lifestyles. Proc. of ACM COSN, 2013.
+* {Yuan13} Nicholas Jing Yuan, Fuzheng Zhang, Defu Lian, Kai Zheng, Siyu Yu, Xing Xie. We Know How You Live: Exploring the Spectrum of Urban Lifestyles. Proc. of ACM COSN, 2013. `a tree-structured hierarchy summarizing the living patterns`
 * {Liu14} S. Liu, S. Wang, and et al. HYDRA: Large-scale Social Identity Linkage via Heterogeneous Behavior Modeling. In Proc. of ACM SIGMOD, 2014.
 * {Ottoni14} Raphael Ottoni, Diego Las Casas, et al. Of Pins and Tweets: Investigating how users behave across image- and text-based social networks. Proc. of AAAI ICWSM, 2014. `Pinterest-Twitter links`
 * {Wang14} P. Wang, W. He, and J. Zhao. A Tale of Three Social Networks: User Activity Comparisons across Facebook, Twitter, and Foursquare. IEEE Internet Computing, 18(2):10–15, 2014.
