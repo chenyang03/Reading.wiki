@@ -5,7 +5,7 @@
 * [[Online Social Networks: Dynamic Social Networks|OSN-Dynamic-Networks]]
 * [[Online Social Networks: Security|OSN-Security]]
 * [[Online Social Networks: Privacy|OSN-Privacy]]
-* [[Online Social Networks: Privacy|OSN-Influence]]
+* [[Online Social Networks: Influence|OSN-Influence]]
 * [[Online Social Networks: Recommendation and Prediction|OSN-Recommendation]]
 * [[Online Social Networks: Cross-Site Linking|OSN-Cross-Site]]
 * [[Online Social Networks: 10 Selected Papers|OSN_10]]
