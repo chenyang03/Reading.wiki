@@ -1,0 +1,4 @@
+# Online Social Networks: Recommendation & Prediction
+
+* {Cha10} Meeyoung Cha, Hamed Haddadi, Fabricio Benevenuto, Krishna P. Gummadi. Measuring User Influence in Twitter: The Million Follower Fallacy. Proc. of AAAI ICWSM, 2010.
+* {Bakshy11} Eytan Bakshy, Winter A. Mason, Jake M. Hofman, Duncan J. Watts. Everyone’s an Influencer: Quantifying Influence on Twitter. Proc. of ACM WSDM, 2011.
