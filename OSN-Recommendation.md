@@ -19,3 +19,4 @@
 * {Zhang15} Fuzheng Zhang, Kai Zheng, Nicholas Jing Yuan, Xing Xie, Enhong Chen, Xiaofang Zhou. A Novelty-Seeking based Dining Recommender System. Proc. of WWW, 2015. `novelty-seeking tendency'
 * {Zhong15} Changtao Zhong, Dmytro Karamshuk, Nishanth Sastry. Predicting Pinterest: Automating a Distributed Human Computation. Proc. of WWW, 2015. `predict whether a user will repin an image onto her own pinboard, and also which pinboard she might choose`
 * {Yu15} Honglin Yu, Lexing Xie, Scott Sanner. The Lifecyle of a Youtube Video: Phases, Content and Popularity. Proc. of AAAI ICSWM, 2015. `a novel representation, popularity phases, for describing  the  lifecycle  of  an  online  media  item `
+* {Suhara17} Yoshihiko Suhara, Yinzhan Xu, Alex Sandy Pentland: DeepMood: Forecasting Depressed Mood Based on Self-Reported Histories via Recurrent Neural Networks. WWW 2017: 715-724 `RNN-based mood forecasting`
