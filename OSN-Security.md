@@ -7,7 +7,7 @@
 * {Sirivianos11} Michael Sirivianos, Kyungbaek Kim, and Xiaowei Yang. Introducing Social Trust to Collaborative Spam Mitigation. In Proc. of IEEE INFOCOM, 2011.
 * {Yang11} Zhi Yang, Christo Wilson, et al. Uncovering Social Network Sybils in the Wild. Proc. of ACM IMC, 2011. `SVM, ground truth from renren, Sybils are not connected`
 * {Cao12} Qiang Cao, Michael Sirivianos, Xiaowei Yang, and Tiago Pregueiro. Aiding the Detection of Fake Accounts in Large Scale Social Online Services. Proc. of USENIX/ACM NSDI, 2012. `Social graph-based sybil detection, deployment in Tuenti`
-* {Ghosh12} Saptarshi Ghosh, Bimal Viswanath, et al. Understanding and combating link farming in the twitter social network. Proc. of WWW, 2012. `link farming / social capitalists`
+* {Ghosh12} Saptarshi Ghosh, Bimal Viswanath, et al. Understanding and combating link farming in the twitter social network. Proc. of WWW, 2012. `link farming / social capitalists / top link farmers are not spammers but active contributors`
 * {Lumezanu12} Cristian Lumezanu and Nick Feamster. Observing Common Spam in Tweets and Email. Proc. of ACM IMC, 2012. `spam in both email & twitter`
 * {Gao12} Hongyu Gao, Yan Chen, Kathy Lee, Diana Palsetia and Alok Choudhary, Towards Online Spam Filtering in Social Networks, in the Proc. of 19th Network & Distributed System Security Symposium (NDSS), 2012. `message clusters`
 * {Mondal12} M. Mondal, B. Viswanath, et al. Defending Against Large-scale Crawls in Online Social Networks. Proc. of ACM CoNEXT, 2012. `social link-based crawling defense`
