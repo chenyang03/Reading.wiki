@@ -15,4 +15,5 @@
 * {Han14} Jinyoung Han, Daejin Choi, Byung-Gon Chun, et al. Collecting, Organizing, and Sharing Pins in Pinterest: Interest-driven or Social-driven? Proc. of ACM SIGMETRICS, 2014. `pin propagation in Pinterest is mostly driven by pin's properties like its topic, not by user's characteristics like her number of followers` [http://mmlab.snu.ac.kr/traces/pinterest/]]  
 * {Linder14} Linder, R., Snodgrass, C., and Kerne, A. Everyday Ideation: All of My Ideas Are On Pinterest, Proc. CHI 2014. `interview-based study`
 * {Ma17} Xiao Ma, Jeff Hancock, Kenneth Lim Mingjie, and Mor Naaman. Self-disclosure and Perceived Trustworthiness of Airbnb Host Profiles. Proc. of ACM CSCW, 2017.
+* {Wang17} Haoyu Wang, Zhe Liu, Yao Guo, Xiangqun Chen, Miao Zhang, Guoai Xu, Jason Hong. An Explorative Study of the Mobile App Ecosystem from App Developers’ Perspective. Proc. of WWW, 2017.
 
