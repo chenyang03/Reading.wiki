@@ -3,3 +3,4 @@
 * {Cha10} Meeyoung Cha, Hamed Haddadi, Fabricio Benevenuto, Krishna P. Gummadi. Measuring User Influence in Twitter: The Million Follower Fallacy. Proc. of AAAI ICWSM, 2010.
 * {Bakshy11} Eytan Bakshy, Winter A. Mason, Jake M. Hofman, Duncan J. Watts. Everyone’s an Influencer: Quantifying Influence on Twitter. Proc. of ACM WSDM, 2011.
 * {Tang12} Jie Tang, Tiancheng Lou, and Jon Kleinberg. Inferring social ties across heterogenous networks. Proc. of ACM WSDM, 2012.
+* {Cheng14} Justin Cheng, Lada A. Adamic, P. Alex Dow, Jon Kleinberg, Jure Leskovec. Can cascades be predicted? Proc. of WWW, 2014.
