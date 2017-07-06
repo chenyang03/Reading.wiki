@@ -4,3 +4,4 @@
 * {Bakshy11} Eytan Bakshy, Winter A. Mason, Jake M. Hofman, Duncan J. Watts. Everyone’s an Influencer: Quantifying Influence on Twitter. Proc. of ACM WSDM, 2011.
 * {Tang12} Jie Tang, Tiancheng Lou, and Jon Kleinberg. Inferring social ties across heterogenous networks. Proc. of ACM WSDM, 2012.
 * {Cheng14} Justin Cheng, Lada A. Adamic, P. Alex Dow, Jon Kleinberg, Jure Leskovec. Can cascades be predicted? Proc. of WWW, 2014.
+* {Hofman17} Jake M. Hofman, Amit Sharma, Duncan J. Watts. Prediction and explanation in social systems. Science, 2017, 355: 486–488.
