@@ -1,5 +1,6 @@
 #Welcome to Yang Chen's Reading List
 
+* [[Online Social Networks: Surveys|OSN-Social-Survey]]
 * [[Online Social Networks: Social Graph Analysis|OSN-Social-Graph]]
 * [[Online Social Networks: User Behavior Analysis|OSN-User-Behavior]]
 * [[Online Social Networks: Dynamic Social Networks|OSN-Dynamic-Networks]]
