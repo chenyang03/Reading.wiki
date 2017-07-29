@@ -1,8 +1,10 @@
 # Online Social Networks: Influence
 
 * {Cha10} Meeyoung Cha, Hamed Haddadi, Fabricio Benevenuto, Krishna P. Gummadi. Measuring User Influence in Twitter: The Million Follower Fallacy. Proc. of AAAI ICWSM, 2010.
+* {Ye10} Shaozhi Ye and Felix Wu. Measuring Message Propagation and Social Influence on Twitter.com. Proc. of SocInfo, 2010.
 * {Bakshy11} Eytan Bakshy, Winter A. Mason, Jake M. Hofman, Duncan J. Watts. Everyone’s an Influencer: Quantifying Influence on Twitter. Proc. of ACM WSDM, 2011.
 * {Lü11} Linyuan Lü, Yi-Cheng Zhang, Chi Ho Yeung, Tao Zhou. Leaders in Social Networks, the Delicious Case. PLOS ONE, 2011, 6(6): e21202. `LeaderRank outperforms PageRank in terms of ranking effectiveness`
 * {Tang12} Jie Tang, Tiancheng Lou, and Jon Kleinberg. Inferring social ties across heterogenous networks. Proc. of ACM WSDM, 2012.
 * {Cheng14} Justin Cheng, Lada A. Adamic, P. Alex Dow, Jon Kleinberg, Jure Leskovec. Can cascades be predicted? Proc. of WWW, 2014.
+* {Liu14} Qi Liu, Biao Xiang, Enhong Chen, Hui Xiong, Fangshuang Tang, and Jeffrey Xu Yu. 2014. Influence Maximization over Large-Scale Social Networks: A Bounded Linear Approach. Proc. of ACM CIKM, 2014. `Group-PageRank`
 * {Hofman17} Jake M. Hofman, Amit Sharma, Duncan J. Watts. Prediction and explanation in social systems. Science, 2017, 355: 486–488.
