@@ -5,6 +5,7 @@
 * {Bakshy11} Eytan Bakshy, Winter A. Mason, Jake M. Hofman, Duncan J. Watts. Everyone’s an Influencer: Quantifying Influence on Twitter. Proc. of ACM WSDM, 2011.
 * {Lü11} Linyuan Lü, Yi-Cheng Zhang, Chi Ho Yeung, Tao Zhou. Leaders in Social Networks, the Delicious Case. PLOS ONE, 2011, 6(6): e21202. `LeaderRank outperforms PageRank in terms of ranking effectiveness`
 * {Tang12} Jie Tang, Tiancheng Lou, and Jon Kleinberg. Inferring social ties across heterogenous networks. Proc. of ACM WSDM, 2012.
+* {Sáez-Trumper12}  D. Sáez-Trumper, G. Comarela, V. A. F. Almeida, R. A. Baeza-Yates, and F. Benevenuto. Finding trendsetters in information networks. In KDD, 2012.
 * {Silva13} Arlei Silva, Sara Guimarães, Wagner Meira Jr., Mohammed Javeed Zaki. ProfileRank: finding relevant content and influential users based on information diffusion. Proc. of SNAKDD, 2013. `while TwitterRank and Influence-Passivity rely on the social network structure in order to identify influential users, ProfileRank measures influence and relevance based only on diffusion data; it is computed by random walks on a bipartite graph whose edges represent generation and consumption of content by users over time`
 * {Cheng14} Justin Cheng, Lada A. Adamic, P. Alex Dow, Jon Kleinberg, Jure Leskovec. Can cascades be predicted? Proc. of WWW, 2014.
 * {Liu14} Qi Liu, Biao Xiang, Enhong Chen, Hui Xiong, Fangshuang Tang, and Jeffrey Xu Yu. 2014. Influence Maximization over Large-Scale Social Networks: A Bounded Linear Approach. Proc. of ACM CIKM, 2014. `Group-PageRank`
