@@ -24,3 +24,4 @@
 * {Zhong17} Changtao Zhong, Hau-wen Chan, Dmytro Karamshu, Dongwon Lee, Nishanth Sastry. Wearing Many (Social) Hats: How Different are Your Different Social Network Personae? Proc. of AAAI ICWSM, 2017. `different norms on different networks; profile classification; gender and age differences`
 * {Farseev17} A. Farseev, and T.-S. Chua. Tweet can be Fit: Integrating Data from Wearable Sensors and Multiple Social Networks for Wellness Profile Learning ACM Transactions on Information Systems (TOIS), 2017. 
 * {Farseev17} A. Farseev, I. Samborskii, A. Filchenkov, and T.-S. Chua. Cross-Domain Recommendation via Clustering on Multi-Layer Graphs. Proc. of ACM SIGIR, 2017.
+* {Wang17} Xiang Wang, Xiangnan He, Liqiang Nie, and Tat-Seng Chua. Item Silk Road: Recommending Items from Information Domains to Social Users. Proc. of ACM SIGIR, 2017.
