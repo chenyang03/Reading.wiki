@@ -14,3 +14,5 @@
 * {Wang13} G. Wang, T. Konolige, et al. You are How You Click: Clickstream Analysis for Sybil Detection, Usenix Security 2013. `Clickstream-based sybil detection`
 * {Viswanath14} Bimal Viswanath, M. Ahmad Bashir, et al. Towards Detecting Anomalous User Behavior in Online Social Networks. USENIX Security, 2014. `unsupervised anomaly detection techniques over user behavior, PCA`
 * {Goga15} Oana Goga, Giridhari Venkatadri, and Krishna P Gummadi. The Doppelgänger Bot Attack: Exploring Identity Impersonation in Online Social Networks. Proc. of ACM IMC, 2015.
+* {Viswanath15} Bimal Viswanath, Muhammad Ahmad Bashir, Muhammad Bilal Zafar, Simon Bouget, Saikat Guha, Krishna P. Gummadi, Aniket Kate and Alan Mislove. Strength in Numbers: Robust Tamper Detection in Crowd Computations. Proc. of ACM COSN, 2015.
+* {Yao17} Yuanshun Yao, Bimal Viswanath, Jenna Cryan, Haitao Zheng and Ben Y. Zhao. Automated Crowdturfing Attacks and Defenses in Online Review Systems. Proc. of ACM CCS, 2017.
