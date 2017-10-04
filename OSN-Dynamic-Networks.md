@@ -1,4 +1,4 @@
-# Evolution of Social Networks
+# Dynamic of Social Networks
 
 * {Leskovec05} Jure Leskovec, Jon Kleinberg, Christos Faloutsos. Graphs over Time: Densification Laws, Shrinking Diameters and Possible Explanations. Proc. of ACM KDD, 2005. `effective diameter | graphs densify over time, with the number of edges growing super linearly in the number of nodes | the average distance between nodes often shrinks over time`
 * {Kumar06} Ravi Kumar, Jasmine Novak, Andrew Tomkins. Structure and Evolution of Online Social Networks. Proc. of ACM KDD, 2006.
@@ -10,3 +10,4 @@
 * {Yang15} Zhi Yang, Jilong Xue, Christo Wilson, Ben Y. Zhao, and Yafei Dai. Process-driven Analysis of Dynamics in Online Social Interactions. Proc. of ACM COSN, 2015. `users invite new friends to interact at a nearly constant rate, prefer to interact with friends with whom they share significant overlaps in social circles, and most social links drop in interaction
 frequency over time`
 * {Liu16} Qingyun Liu, Xiaohan Zhao, Walter Willinger, Xiao Wang, Ben Y.Zhao and Haitao Zheng. Self-similarity in Social Network Dynamics. ACM Transactions on Modeling and Performance Evaluation of Computing Systems(ToMPECS), 2016.
+* {Lo17} C. Lo, J. Cheng, J. Leskovec. Understanding Online Collection Growth Over Time: A Case Study of Pinterest. Proc. of WWW, 2017.
