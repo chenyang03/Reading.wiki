@@ -11,3 +11,4 @@
 * {Jain15} Puneet Jain, Justin Manweiler, Romit Roy Choudhury. OverLay: Practical Mobile Augmented Reality. Proc. of ACM MobiSys, 2015.
 * {Zhang16} Huanle Zhang, Wan Du, Pengfei Zhou, Mo Li, and Prasant Mohapatra. DopEnc: acoustic-based encounter profiling using smartphones. Proc. of ACM MobiCom, 2016.
 * {Althoff17} Tim Althoff, Rok Sosic, Jennifer L. Hicks, Abby C. King, Scott L. Delp, Jure Leskovec. Large-scale physical activity data reveal worldwide activity inequality. Nature 2017 (547.7663)
+* {Shameli17} A. Shameli, T. Althoff, A. Saberi, J. Leskovec. How Gamification Affects Physical Activity: Large-scale Analysis of Walking Challenges in a Mobile Application. Proc. of WWW, 2017. `during walking competitions, the average user increases physical activity by 23%; , if highly unequal participants get matched to each other, then competition suffers and the overall effect on the physical activity drops significantly`
