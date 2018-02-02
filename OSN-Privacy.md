@@ -13,4 +13,4 @@
 * {Bilogrevic15} I. Bilogrevic, K. Huguenin, S. Mihaila, R. Shokri and J.-P. Hubaux, Predicting Users' Motivations behind Location Check-Ins and Utility Implications of Privacy Protection Mechanisms, Network and Distributed System Security (NDSS), 2015. `privacy and utility`
 * {Polakis15} Iasonas Polakis, George Argyros, Theofilos Petsios, Suphannee Sivakorn, and Angelos D. Keromytis. Where's Wally?: Precise User Discovery Attacks in Location Proximity Services. Proc. of ACM CCS, 2015. `User location discovery`
 * {Yang16} Dingqi Yang, Daqing Zhang, Bingqing Qu, and Philippe Cudré-Mauroux. PrivCheck: privacy-preserving check-in data publishing for personalized location based services. Proc. of ACM UbiComp, 2016.
-* {Cobb17} Camille Cobb, Tadayoshi Kohno. How Public Is My Private Life? Privacy in Online Dating. Proc. of WWW, 2017.
+* {Cobb17} Camille Cobb, Tadayoshi Kohno. How Public Is My Private Life? Privacy in Online Dating. Proc. of WWW, 2017. `tensions between privacy and competing user values and goals`
