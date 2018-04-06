@@ -1,0 +1,1 @@
+* {Wang15} Rui Wang, Gabriella Harari, Peilin Hao, Xia Zhou, and Andrew T. Campbell. SmartGPA: How Smartphones Can Assess and Predict Academic Performance of College Students. Proc. of ACM UbiComp, 2015.
