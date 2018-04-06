@@ -1,1 +1,2 @@
+* {Lindqvist11} Janne Lindqvist, Justin Cranshaw, Jason Wiese, Jason Hong, and John Zimmerman. I'm the mayor of my house: examining why people use foursquare - a social-driven location sharing application. Proc. of ACM CHI, 2011.
 * {Wang15} Rui Wang, Gabriella Harari, Peilin Hao, Xia Zhou, and Andrew T. Campbell. SmartGPA: How Smartphones Can Assess and Predict Academic Performance of College Students. Proc. of ACM UbiComp, 2015.
