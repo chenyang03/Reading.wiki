@@ -1,2 +1,4 @@
 * {Lindqvist11} Janne Lindqvist, Justin Cranshaw, Jason Wiese, Jason Hong, and John Zimmerman. I'm the mayor of my house: examining why people use foursquare - a social-driven location sharing application. Proc. of ACM CHI, 2011.
+* {Liu11} Yabing Liu, Krishna P. Gummadi, Balachander Krishnamurthy, and Alan Mislove. Analyzing facebook privacy settings: user expectations vs. reality. Proc. of ACM IMC, 2011. `36% of content remains shared with the default
+privacy settings; overall, privacy settings match users' expectations only 37% of the time, and when incorrect, almost always expose content to more users than expected.`
 * {Wang15} Rui Wang, Gabriella Harari, Peilin Hao, Xia Zhou, and Andrew T. Campbell. SmartGPA: How Smartphones Can Assess and Predict Academic Performance of College Students. Proc. of ACM UbiComp, 2015.
