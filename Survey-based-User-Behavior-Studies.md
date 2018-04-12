@@ -2,3 +2,4 @@
 * {Liu11} Yabing Liu, Krishna P. Gummadi, Balachander Krishnamurthy, and Alan Mislove. Analyzing facebook privacy settings: user expectations vs. reality. Proc. of ACM IMC, 2011. `36% of content remains shared with the default
 privacy settings; overall, privacy settings match users' expectations only 37% of the time, and when incorrect, almost always expose content to more users than expected.`
 * {Wang15} Rui Wang, Gabriella Harari, Peilin Hao, Xia Zhou, and Andrew T. Campbell. SmartGPA: How Smartphones Can Assess and Predict Academic Performance of College Students. Proc. of ACM UbiComp, 2015.
+* {Bilogrevic15} I. Bilogrevic, K. Huguenin, S. Mihaila, R. Shokri and J.-P. Hubaux, Predicting Users' Motivations behind Location Check-Ins and Utility Implications of Privacy Protection Mechanisms, Network and Distributed System Security (NDSS), 2015. `privacy and utility`
