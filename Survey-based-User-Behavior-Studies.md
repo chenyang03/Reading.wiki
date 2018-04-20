@@ -3,3 +3,4 @@
 privacy settings; overall, privacy settings match users' expectations only 37% of the time, and when incorrect, almost always expose content to more users than expected.`
 * {Wang15} Rui Wang, Gabriella Harari, Peilin Hao, Xia Zhou, and Andrew T. Campbell. SmartGPA: How Smartphones Can Assess and Predict Academic Performance of College Students. Proc. of ACM UbiComp, 2015.
 * {Bilogrevic15} I. Bilogrevic, K. Huguenin, S. Mihaila, R. Shokri and J.-P. Hubaux, Predicting Users' Motivations behind Location Check-Ins and Utility Implications of Privacy Protection Mechanisms, Network and Distributed System Security (NDSS), 2015. `privacy and utility`
+* {Fiesler17} Casey Fiesler, Michaelanne Dye, Jessica L. Feuston, Chaya Hiruncharoenvate, C.J. Hutto, Shannon Morrison, Parisa Khanipour Roshan, Umashanthi Pavalanathan, Amy S. Bruckman, Munmun De Choudhury, and Eric Gilbert. What (or Who) Is Public?: Privacy Settings and Social Media Content Sharing. Proc. of ACM CSCW, 2017.
