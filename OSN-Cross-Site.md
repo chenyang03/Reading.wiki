@@ -10,7 +10,6 @@
 * {Deng14} Zhengyu Deng, Ming Yan, Jitao Sang, Changsheng Xu. Twitter is Faster: Personalized Time-aware Video Recommendation from Twitter to YouTube. ACM Transactions on Multimedia Computing, Communications, and Applications, 2014, 11(2): 31:1-31:23, 2014. `a personalized time-aware video recommendation solution for multimedia sharing platforms (e.g. YouTube) based on cross-platform collaboration from the social textual stream-based platforms (e.g. Twitter)`
 * {Ottoni14} Raphael Ottoni, Diego Las Casas, et al. Of Pins and Tweets: Investigating how users behave across image- and text-based social networks. Proc. of AAAI ICWSM, 2014. `Pinterest-Twitter links`
 * {Wang14} P. Wang, W. He, and J. Zhao. A Tale of Three Social Networks: User Activity Comparisons across Facebook, Twitter, and Foursquare. IEEE Internet Computing, 18(2):10–15, 2014.
-* {Chen14} Y. Chen, C. Zhuang, Q. Cao and P. Hui. Understanding Cross-site Linking in Online Social Networks. Proc. of ACM SNA-KDD, 2014.
 * {Zhong14} Changtao Zhong, Mostafa Salehi, Sunil Shah, Marius Cobzarenco, Nishanth Sastry, and Meeyoung Cha. Social bootstrapping: how pinterest and last.fm social communities benefit by borrowing links from facebook. Proc. of WWW, 2014.
 * {Goga15} O. Goga, P. Loiseau, R. Sommer, R. Teixeira, K. Gummadi. On the Reliability of Profile Matching Across Large Online Social Networks. Proc. of ACM KDD, 2015.
 * {Farseev15} A. Farseev, N. Liqiang, M. Akbari, and T.-S. Chua. Harvesting multiple sources for user profile learning: a Big data study. Proc. of ACM ICMR, 2015.
@@ -26,3 +25,4 @@
 * {Farseev17} A. Farseev, and T.-S. Chua. Tweet can be Fit: Integrating Data from Wearable Sensors and Multiple Social Networks for Wellness Profile Learning ACM Transactions on Information Systems (TOIS), 2017. 
 * {Farseev17} A. Farseev, I. Samborskii, A. Filchenkov, and T.-S. Chua. Cross-Domain Recommendation via Clustering on Multi-Layer Graphs. Proc. of ACM SIGIR, 2017.
 * {Wang17} Xiang Wang, Xiangnan He, Liqiang Nie, and Tat-Seng Chua. Item Silk Road: Recommending Items from Information Domains to Social Users. Proc. of ACM SIGIR, 2017.
+* {Gong18} Q. Gong, Y. Chen, J. Hu, Q. Cao, P. Hui, X. Wang. Understanding Cross-Site Linking in Online Social Networks. ACM Transactions on the Web, 2018.
