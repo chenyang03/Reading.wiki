@@ -8,3 +8,4 @@
 * {Barron18} Kyle Barron, Edward Kung, and Davide Proserpio. 2018. The Sharing Economy and Housing Affordability: Evidence from Airbnb. In Proceedings of the 2018 ACM Conference on Economics and Computation, 2018.
 * {Grbovic18} Mihajlo Grbovic and Haibin Cheng. Real-time Personalization using Embeddings for Search Ranking at Airbnb. Proc. of ACM KDD, 2018.
 * {Qiu18} Will Qiu, Palo Parigi, and Bruno Abrahao. More Stars or More Reviews? Proc. of ACM CHI, 2018.
+* {Ye18} Peng Ye, Julian Qian, Jieying Chen, Chen-hung Wu, Yitong Zhou, Spencer De Mars, Frank Yang, and Li Zhang.  Customized Regression Model for Airbnb Dynamic Pricing. Proc. of KDD, 2018.
