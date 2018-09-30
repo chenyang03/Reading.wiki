@@ -19,4 +19,5 @@
 * [[Mobile Computing: Human Mobility Models|MC-Mobile-Models]]
 * [[Academic Network: Connecting the Authors |AN-Co-Author]]
 * [[Sharing economy: Airbnb, Ofo, Mobike...|SE]]
+* [[General: Deep Learning]]
 
