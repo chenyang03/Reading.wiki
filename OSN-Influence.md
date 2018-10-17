@@ -1,6 +1,7 @@
 # Online Social Networks: Influence
 
 * {Cha10} Meeyoung Cha, Hamed Haddadi, Fabricio Benevenuto, Krishna P. Gummadi. Measuring User Influence in Twitter: The Million Follower Fallacy. Proc. of AAAI ICWSM, 2010.
+* {Kwak10} Haewoon Kwak, Changhyun Lee, Hosung Park, and Sue Moon. What is Twitter, a Social Network or a News Media? Proc. of WWW, 2010.
 * {Ye10} Shaozhi Ye and Felix Wu. Measuring Message Propagation and Social Influence on Twitter.com. Proc. of SocInfo, 2010.
 * {Bakshy11} Eytan Bakshy, Winter A. Mason, Jake M. Hofman, Duncan J. Watts. Everyone’s an Influencer: Quantifying Influence on Twitter. Proc. of ACM WSDM, 2011.
 * {Lü11} Linyuan Lü, Yi-Cheng Zhang, Chi Ho Yeung, Tao Zhou. Leaders in Social Networks, the Delicious Case. PLOS ONE, 2011, 6(6): e21202. `LeaderRank outperforms PageRank in terms of ranking effectiveness`
