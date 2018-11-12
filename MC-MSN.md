@@ -26,3 +26,4 @@
 * {Pham16} Anh Pham, Kevin Huguenin, Igor Bilogrevic, Italo Dacosta, Jean-Pierre Hubaux. SecureRun: Cheat-Proof and Private Summaries for Location-Based Activities. IEEE Transactions on Mobile Computing, 2016. `Garmin Connect traces`
 * {Hristova16} Desislava Hristova, Matthew J. Williams, Mirco Musolesi, Pietro Panzarasa, Cecilia Mascolo. Measuring Urban Social Diversity Using Interconnected Geo-Social Networks. Proc. of WWW, 2016. `a network of Foursquare places; coupling the social network of individuals and the network of places`
 * {Garimella18} Kiran Garimella and Gareth Tyson. WhatsApp, Doc? A First Look at WhatsApp Public Group Data. Proc. of AAAI ICWSM, 2018.
+* {D'Silva18} Krittika D'Silva, Kasthuri Jayarajah, Anastasios Noulas, Cecilia Mascolo, Archan Misra. The Role of Urban Mobility in Retail Business Survival. IMWUT, 2018, 2(3): 100:1-100:22.
