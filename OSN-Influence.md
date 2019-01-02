@@ -13,3 +13,4 @@
 * {Lü16} Linyuan Lü, Tao Zhou, Qian-Ming Zhang, H. Eugene Stanley. The H-index of a network node and its relation to degree and coreness. Nature Communications, 2016, 7: 10168. `maximum value h such that there exists at least h neighbours of degree no less than h; better quantify node influence than either degree or coreness`
 * {Liu17} Qi Liu, Biao Xiang, Nicholas Jing Yuan, Enhong Chen, Hui Xiong, Yi Zheng, and Yu Yang. An Influence Propagation View of PageRank. ACM Trans. Knowl. Discov. Data, 2017, 11(3):Article 30.
 * {Hofman17} Jake M. Hofman, Amit Sharma, Duncan J. Watts. Prediction and explanation in social systems. Science, 2017, 355: 486–488.
+* {Althoff17} Tim Althoff, Pranav Jindal, and Jure Leskovec. Online Actions with Offline Impact: How Online Social Networks Influence Online and Offline User Behavior. Proc. of ACM WSDM, 2017. `how social networks influence user behavior in a physical activity tracking application`
