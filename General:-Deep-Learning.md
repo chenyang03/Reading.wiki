@@ -9,4 +9,5 @@
 * {Neil16} Neil D, Pfeiffer M and Liu S C. Phased LSTM: Accelerating Recurrent Network Training for Long or Event-based Sequences. Proceedings of NIPS, 2016, 3882-3890. ``Phased LSTM network achieves faster convergence than regular LSTMs on tasks which require learning of long sequences``
 * {Chen17} Jingyuan Chen, Hanwang Zhang, Xiangnan He, Liqiang Nie, Wei Liu, Tat-Seng Chua. Attentive Collaborative Filtering: Multimedia Recommendation with Item- and Component-Level Attention. Proc. of ACM SIGIR, 2017. 
 * {Suhara17} Yoshihiko Suhara, Yinzhan Xu, Alex 'Sandy' Pentland. DeepMood: Forecasting Depressed Mood Based on Self-Reported Histories via Recurrent Neural Networks. Proc. of WWW, 2017. `forecasting severely depressed moods based on self-reported histories`
+* {Chang17} Shiyu Chang, Yang Zhang, Wei Han, Mo Yu, Xiaoxiao Guo, Wei Tan, Xiaodong Cui, Michael Witbrock, Mark Hasegawa-Johnson, Thomas S. Huang. Dilated Recurrent Neural Networks. Proc. of NIPS, 2017.
 * {Li18} Zhuohan Li, Di He, Fei Tian, Wei Chen, Tao Qin, Liwei Wang, and Tie-Yan Liu. Towards Binary-Valued Gates for Robust LSTM Training. Proc. of ICML, 2018.
