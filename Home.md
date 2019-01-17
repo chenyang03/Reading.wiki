@@ -20,6 +20,7 @@
 * [[Mobile Computing: Smart Cities|MC-Smart-Cities]]
 * [[Academic Network: Connecting the Authors |AN-Co-Author]]
 * [[Sharing economy: Airbnb, Ofo, Mobike...|SE]]
-* [[General: Deep Learning]]
+* [[General: Deep Learning Methods]]
+* [[General: Deep Learning Applications]]
 * [[Online Social Networks: GitHub|OSN-GitHub]]
 
