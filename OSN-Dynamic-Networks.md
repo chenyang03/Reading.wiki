@@ -12,3 +12,5 @@
 frequency over time`
 * {Liu16} Qingyun Liu, Xiaohan Zhao, Walter Willinger, Xiao Wang, Ben Y.Zhao and Haitao Zheng. Self-similarity in Social Network Dynamics. ACM Transactions on Modeling and Performance Evaluation of Computing Systems(ToMPECS), 2016.
 * {Lo17} C. Lo, J. Cheng, J. Leskovec. Understanding Online Collection Growth Over Time: A Case Study of Pinterest. Proc. of WWW, 2017.
+* {Aiello17} Luca Maria Aiello, Nicola Barbieri. Evolution of Ego-networks in Social Media with Link Recommendations. Proc. of ACM WSDM, 2017. `evolution of ego-networks is bursty, community-driven, and character- ized by subsequent phases of explosive diameter increase, slight shrinking, and stabilization`
+* {Gu17} Yupeng Gu, Yizhou Sun, Jiaxi Gao. The Co-Evolution Model for Social Network Evolving and Opinion Migration. Proc. of ACM KDD, 2017.
