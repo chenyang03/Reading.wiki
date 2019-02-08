@@ -2,7 +2,7 @@
 
 * {Leskovec05} Jure Leskovec, Jon Kleinberg, Christos Faloutsos. Graphs over Time: Densification Laws, Shrinking Diameters and Possible Explanations. Proc. of ACM KDD, 2005. `effective diameter | graphs densify over time, with the number of edges growing super linearly in the number of nodes | the average distance between nodes often shrinks over time`
 * {Kumar06} Ravi Kumar, Jasmine Novak, Andrew Tomkins. Structure and Evolution of Online Social Networks. Proc. of ACM KDD, 2006.
-* {Leskovec08} Jure Leskovec, Lars Backstrom, Ravi Kumar, Andrew Tomkins. Microscopic Evolution of Social Networks. Proc. of ACM KDD, 2008.
+* {Leskovec08} Jure Leskovec, Lars Backstrom, Ravi Kumar, Andrew Tomkins. Microscopic Evolution of Social Networks. Proc. of ACM KDD, 2008. `microscopic analysis of the edge-by- edge evolution of four large online social networks`
 * {Mislove08} Alan Mislove, Hema Swetha Koppula, Krishna P. Gummadi, Peter Druschel, and Bobby Bhattacharjee. Growth of the flickr social network. Proc. of ACM WOSN, 2008. `reciprocation, preferential attachment, proximity bias in link creation`
 * {Viswanath09} Bimal Viswanath, Alan Mislove, Meeyoung Cha, Krishna P. Gummadi. On the Evolution of User Interaction in Facebook. Proc. of ACM WOSN, 2009.
 * {Zhao12} Xiaohan Zhao, Alessandra Sala, et al. Multi-scale Dynamics in a Massive Online Social Network. Proc. of ACM IMC, 2012. `renren evolution`
