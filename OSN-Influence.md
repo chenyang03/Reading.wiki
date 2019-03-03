@@ -11,6 +11,8 @@
 * {Cheng14} Justin Cheng, Lada A. Adamic, P. Alex Dow, Jon Kleinberg, Jure Leskovec. Can cascades be predicted? Proc. of WWW, 2014.
 * {Liu14} Qi Liu, Biao Xiang, Enhong Chen, Hui Xiong, Fangshuang Tang, and Jeffrey Xu Yu. 2014. Influence Maximization over Large-Scale Social Networks: A Bounded Linear Approach. Proc. of ACM CIKM, 2014. `Group-PageRank`
 * {Lü16} Linyuan Lü, Tao Zhou, Qian-Ming Zhang, H. Eugene Stanley. The H-index of a network node and its relation to degree and coreness. Nature Communications, 2016, 7: 10168. `maximum value h such that there exists at least h neighbours of degree no less than h; better quantify node influence than either degree or coreness`
+* {Song17} Guojie Song, Yuanhao Li, Xiaodong Chen, Xinran He, Jie Tang. Influential Node Tracking on Dynamic Social Network: An Interchange Greedy Approach. IEEE Transactions on Knowledge and Data Engineering, 2017, 29(2): 359-372.
+* {Li17} Jianxin Li, Xinjue Wang, Ke Deng, Xiaochun Yang, Timos Sellis, Jeffrey Xu Yu. Most Influential Community Search over Large Social Networks. Proc. of ICDE, 2017.
 * {Liu17} Qi Liu, Biao Xiang, Nicholas Jing Yuan, Enhong Chen, Hui Xiong, Yi Zheng, and Yu Yang. An Influence Propagation View of PageRank. ACM Trans. Knowl. Discov. Data, 2017, 11(3):Article 30.
 * {Hofman17} Jake M. Hofman, Amit Sharma, Duncan J. Watts. Prediction and explanation in social systems. Science, 2017, 355: 486–488.
 * {Althoff17} Tim Althoff, Pranav Jindal, and Jure Leskovec. Online Actions with Offline Impact: How Online Social Networks Influence Online and Offline User Behavior. Proc. of ACM WSDM, 2017. `how social networks influence user behavior in a physical activity tracking application`
