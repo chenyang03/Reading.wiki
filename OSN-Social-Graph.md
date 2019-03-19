@@ -4,7 +4,6 @@
 * {Leskovec06} J. Leskovec, Christos Faloutsos. Sampling from Large Graphs. In Proc. of ACM SIGKDD, 2006. `comparison among different graph sampling algorithms; scale-down sampling & back-in-time sampling`
 * {Newman06} M. E. J. Newman. Modularity and community structure in networks. PNAS, 2006, 103(23):8577-8582. `modularity`
 * {Mislove07} Alan Mislove, Massimiliano Marcon, Krishna P. Gummadi, Peter Druschel, Bobby Bhattacharjee. Measurement and Analysis of Online Social Networks. Proc. of ACM IMC, 2007.
-* {Leskovec08} Jure Leskovec, Lars Backstrom, Ravi Kumar, Andrew Tomkins. Microscopic Evolution of Social Networks. Proc. of ACM KDD, 2008.
 * {Kwak09} H. Kwak, Y. Choi, Y.H. Eom, and et al. Mining Communities in Networks: a Solution for Consistency and Its Evaluation. In Proc. of ACM IMC, 2009.
 * {Wilson09} Christo Wilson, Bryce Boe, Alessandra Sala, Krishna P. N. Puttaswamy and Ben Y. Zhao. User Interactions in Social Networks and their Implications. In Proc. of ACM EuroSys 2009. `interaction graph`
 * {Centola10} D. Centola. The Spread of Behavior in an Online Social Network Experiment. Science, 329(5996):1194–1197, 2010. `the effects of network structure on diffusion by studying the spread of health behavior through artificially structured online communities`
