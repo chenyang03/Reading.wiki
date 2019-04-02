@@ -17,7 +17,7 @@
 * {Leskovec16} Jure Leskovec and Rok Sosič. 2016. SNAP: A General-Purpose Network Analysis and Graph-Mining Library. ACM Trans. Intell. Syst. Technol. 8, 1, Article 1 (July 2016), 20 page.
 # Structural Hole
 * {Lou13} Tiancheng Lou and Jie Tang. Mining Structural Hole Spanners Through Information Diffusion in Social Networks. Proc. of WWW, 2013. `1% of Twitter users who span structural holes control 25% of the information diffusion on Twitter` [[Code](https://www.aminer.cn/structural-hole)]
-* {Rezvani15} Mojtaba Rezvani, Weifa Liang, Wenzheng Xu, Chengfei Liu. Identifying Top-k Structural Hole Spanners in Large-Scale Social Networks. Proc. of ACM CIKM, 2015.
+* {Rezvani15} Mojtaba Rezvani, Weifa Liang, Wenzheng Xu, Chengfei Liu. Identifying Top-k Structural Hole Spanners in Large-Scale Social Networks. Proc. of ACM CIKM, 2015. `consider the structural hole spanners problem as a set of vertices whose removal will result in the maximum increase on the mean distance of the network`
 * {He16} Lifang He, Chun-Ta Lu, Jiaqi Ma, Jianping Cao, Linlin Shen, and Philip S. Yu. Joint Community and Structural Hole Spanner Detectionvia Harmonic Modularity. Proc. of ACM KDD, 2016. `use the harmonic function to model the topological nature of community and SH spanners (high space complexity according to the TKDE'17 paper)` [Code](https://www.cs.uic.edu/~clu/doc/HAM_code.zip)
 * {Xu17} Wenzheng Xu, Mojtaba Rezvani, Weifa Liang, Jeffrey Xu Yu, Chengfei Liu. Efficient Algorithms for the Identification of Top-$k$ Structural Hole Spanners in Large Social Networks. IEEE Transactions on Knowledge and Data Engineering, 2017, 29(5):1017-1030.
 # Graph Sampling
