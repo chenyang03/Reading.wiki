@@ -1,4 +1,5 @@
 # Structural Hole Theory
+* {Kleinberg08} Jon Kleinberg, Siddharth Suri, Éva Tardos, Tom Wexler. Strategic Network Formation with Structural Holes. Proc. of ACM EC, 2008.
 * {Burt13} Ronald S. Burt, Martin Kilduff, and Stefano Tasselli. Social Network Analysis: Foundations and Frontiers on Advantage. Annual Review of Psychology, 2013, 64:527-547.
 # Structural Hole Spanner Discovery
 * {Lou13} Tiancheng Lou and Jie Tang. Mining Structural Hole Spanners Through Information Diffusion in Social Networks. Proc. of WWW, 2013. `1% of Twitter users who span structural holes control 25% of the information diffusion on Twitter` [[Code](https://www.aminer.cn/structural-hole)]
