@@ -13,3 +13,5 @@
 * {Choi16} Eunyoung Choi, Kun Chang Lee. Relationship between social network structure dynamics and innovation: Micro-level analyses of virtual cross-functional teams in a multinational B2B firm. Computers in Human Behavior, 2016, 65:151-162. `examine whether social network analysis has a significant effect on new business development (NBD) performance; adpot NBD of patented products to measure innovation performance of ten project groups quantitatively`
 * {Ying18} Qiu Fang Ying, Dah Ming Chiu, and Xiaopeng Zhang. Diversity of a User’s Friend Circle in OSNs and Its Use for Profiling. Proc. of SocInfo, 2018. `develop metrics to measure diversity of a user’s friend circle, borrowing concepts from classic works on structural holes and community detection`
 * {Kwon19} Young D. Kwon, Reza Hadi Mogavi, Ehsan Ul Haq, Youngjin Kwon, Xiaojuan Ma, and Pan Hui. Effects of Ego Networks and Communities on Self-Disclosure in an Online Social Network. Proc. of ASONAM, 2019.
+# Links
+[[ego networks]](https://faculty.ucr.edu/~hanneman/nettext/C9_Ego_networks.html#holes)
