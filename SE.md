@@ -10,3 +10,4 @@
 * {Qiu18} Will Qiu, Palo Parigi, and Bruno Abrahao. More Stars or More Reviews? Proc. of ACM CHI, 2018.
 * {Zhou18} Qian Zhou, Yang Chen, Chuanhao Ma, Fei Li, Yu Xiao, Xin Wang and Xiaoming Fu. Measurement and Analysis of the Reviews in Airbnb. Proc. of IFIP Networking Conference, 2018.
 * {Ye18} Peng Ye, Julian Qian, Jieying Chen, Chen-hung Wu, Yitong Zhou, Spencer De Mars, Frank Yang, and Li Zhang.  Customized Regression Model for Airbnb Dynamic Pricing. Proc. of KDD, 2018.
+* {Haldar19} Malay Haldar, Mustafa Abdool, Prashant Ramanathan, Tao Xu, Shulin Yang, Huizhong Duan, Qing Zhang, Nick Barrow-Williams, Bradley C. Turnbull, Brendan M. Collins, and Thomas Legrand. Applying Deep Learning to Airbnb Search. Proc. of KDD, 2019.
