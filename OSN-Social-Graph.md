@@ -18,6 +18,7 @@
 # Graph Embedding
 * {Perozzi14} Bryan Perozzi and Rami Al-Rfou and Steven Skiena. DeepWalk: Online Learning of Social Representations. Proc. of KDD, 2014.
 * {Tang15} Jian Tang, Meng Qu, Mingzhe Wang, Ming Zhang, Jun Yan, Qiaozhu Mei. LINE: Large-scale Information Network Embedding. Proc. of WWW, 2015.
+* {Grover16} Aditya Grover, Jure Leskovec. node2vec: Scalable Feature Learning for Networks. Proc. of KDD, 2016.
 # Graph Sampling
 * {Gjoka10} Minas Gjoka, Maciej Kurant, Carter T Butts, Athina Markopoulou. Walking in Facebook: A Case Study of Unbiased Sampling of OSNs. In Proc. of IEEE Infocom, 2010. `MHRW`
 * {Ribeiro10} Bruno Ribeiro and Don Towsley. Estimating and Sampling Graphs with Multidimensional Random Walks. In Proc. of ACM IMC, 2010.
