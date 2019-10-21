@@ -16,6 +16,7 @@
 * {Zhang15} Jing Zhang, Jie Tang, Cong Ma, Hanghang Tong, Yu Jing, Juanzi Li. Panther: Fast Top-k Similarity Search on Large Networks. Proc. of ACM KDD, 2015. `obtain top-k similar vertices for any vertex in a large network`
 * {Leskovec16} Jure Leskovec and Rok Sosič. SNAP: A General-Purpose Network Analysis and Graph-Mining Library. ACM Trans. Intell. Syst. Technol. 8, 1, Article 1 (July 2016), 20 page.
 # Graph Embedding
+* {Perozzi14} Bryan Perozzi and Rami Al-Rfou and Steven Skiena. DeepWalk: Online Learning of Social Representations. Proc. of KDD, 2014.
 * {Tang15} Jian Tang, Meng Qu, Mingzhe Wang, Ming Zhang, Jun Yan, Qiaozhu Mei. LINE: Large-scale Information Network Embedding. Proc. of WWW, 2015.
 # Graph Sampling
 * {Gjoka10} Minas Gjoka, Maciej Kurant, Carter T Butts, Athina Markopoulou. Walking in Facebook: A Case Study of Unbiased Sampling of OSNs. In Proc. of IEEE Infocom, 2010. `MHRW`
