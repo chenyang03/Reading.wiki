@@ -23,6 +23,7 @@
 * {Hamilton17} William L. Hamilton, Rex Ying, Jure Leskovec. Inductive Representation Learning on Large Graphs. Proc. of NIPS, 2017. `GraphSAGE, a generalinductiveframework that leverages node featureinformation (e.g., text  attributes) to efficiently generate node embeddings forpreviously unseen data`
 * {Qiu18} Jiezhong Qiu, Yuxiao Dong, Hao Ma, Jian Li, Kuansan Wang, and Jie Tang. Network Embedding as Matrix Factorization: Unifying DeepWalk, LINE, PTE, and node2vec. Proc. of WSDM, 2018.
 * {Qiu19} Jiezhong Qiu, Yuxiao Dong, Hao Ma, Jian Li, Chi Wang, Kuansan Wang, Jie Tang. NetSMF: Large-Scale Network Embedding as Sparse Matrix Factorization. Proc. of WWW, 2019.
+* {Kumar19} Srijan Kumar, Xikun Zhang, Jure Leskovec. Predicting Dynamic Embedding Trajectory in Temporal Interaction Networks. Proc. of KDD, 2019. `JODIE, a coupled recurrent neural network model that learns the embedding trajectories of users and items`
 # Graph Sampling
 * {Gjoka10} Minas Gjoka, Maciej Kurant, Carter T Butts, Athina Markopoulou. Walking in Facebook: A Case Study of Unbiased Sampling of OSNs. In Proc. of IEEE Infocom, 2010. `MHRW`
 * {Ribeiro10} Bruno Ribeiro and Don Towsley. Estimating and Sampling Graphs with Multidimensional Random Walks. In Proc. of ACM IMC, 2010.
