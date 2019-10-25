@@ -25,3 +25,4 @@
 * {Liu18} Ziqi Liu, Chaochao Chen, Xinxing Yang, Jun Zhou, Xiaolong Li, and Le Song. Heterogeneous Graph Neural Networks for Malicious Account Detection. Proc. of ACM CIKM, 2018. `malicious account detection in Alipay; account-device graphs`
 * {Al-Qurishi18} M. Al-Qurishi, M. S. Hossain, M. Alrubaian, S. M. M. Rahman and A. Alamri. Leveraging Analysis of User Behavior to Identify Malicious Activities in Large-Scale Social Networks. IEEE Transactions on Industrial Informatics, 2018, 14(2):799-813.
 * {Wang19} Binghui Wang, Jinyuan Jia, Le Zhang, Neil Zhenqiang Gong. Structure-based Sybil Detection in Social Networks via Local Rule-based Propagation. IEEE Transactions on Network Science and Engineering, 2019.
+* {Xia19} Zenghua Xia, Chang Liu, Neil Zhenqiang Gong, Qi Li, Yong Cui, Dawn Song. Characterizing and Detecting Malicious Accounts inPrivacy-Centric Mobile Social Networks: A Case Study. Proc. of KDD, 2019.
