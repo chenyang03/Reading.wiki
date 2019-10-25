@@ -16,7 +16,7 @@
 * {Zhang15} Jing Zhang, Jie Tang, Cong Ma, Hanghang Tong, Yu Jing, Juanzi Li. Panther: Fast Top-k Similarity Search on Large Networks. Proc. of ACM KDD, 2015. `obtain top-k similar vertices for any vertex in a large network`
 * {Leskovec16} Jure Leskovec and Rok Sosič. SNAP: A General-Purpose Network Analysis and Graph-Mining Library. ACM Trans. Intell. Syst. Technol. 8, 1, Article 1 (July 2016), 20 page.
 # Graph Embedding
-* {Perozzi14} Bryan Perozzi and Rami Al-Rfou and Steven Skiena. DeepWalk: Online Learning of Social Representations. Proc. of KDD, 2014.
+* {Perozzi14} Bryan Perozzi and Rami Al-Rfou and Steven Skiena. DeepWalk: Online Learning of Social Representations. Proc. of KDD, 2014. `develop an algorithm (DeepWalk) that learns social representations of a graph’s vertices, by modeling a stream of short random walks`
 * {Tang15} Jian Tang, Meng Qu, Mingzhe Wang, Ming Zhang, Jun Yan, Qiaozhu Mei. LINE: Large-scale Information Network Embedding. Proc. of WWW, 2015.
 * {Tang15} Jian Tang, Meng Qu, and Qiaozhu Mei. PTE: Predictive Text Embedding through Large-scale Heterogeneous Text Networks. Proc. of KDD, 2015. 
 * {Grover16} Aditya Grover, Jure Leskovec. node2vec: Scalable Feature Learning for Networks. Proc. of KDD, 2016.
