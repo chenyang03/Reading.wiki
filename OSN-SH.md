@@ -15,6 +15,6 @@
 * {Ying18} Qiu Fang Ying, Dah Ming Chiu, and Xiaopeng Zhang. Diversity of a User’s Friend Circle in OSNs and Its Use for Profiling. Proc. of SocInfo, 2018. `develop metrics to measure diversity of a user’s friend circle, borrowing concepts from classic works on structural holes and community detection`
 * {Kwon19} Young D. Kwon, Reza Hadi Mogavi, Ehsan Ul Haq, Youngjin Kwon, Xiaojuan Ma, and Pan Hui. Effects of Ego Networks and Communities on Self-Disclosure in an Online Social Network. Proc. of ASONAM, 2019.
 # Miscellaneous
-{Huang15} Hong Huang, Jie Tang, Lu Liu, JarDer Luo, Xiaoming Fu. Triadic Closure Pattern Analysis and Prediction in Social Networks. IEEE Transactions on Knowledge and Data Engineering, 2015, 27(12):3374-3389. `Structural hole spanner is eager to close an open triad for more social resources  (>10×higher than that of three ordinary users). On the other hand, they are also reluctant to have two disconnected friends to be linked together.`
+* {Huang15} Hong Huang, Jie Tang, Lu Liu, JarDer Luo, Xiaoming Fu. Triadic Closure Pattern Analysis and Prediction in Social Networks. IEEE Transactions on Knowledge and Data Engineering, 2015, 27(12):3374-3389. `Structural hole spanner is eager to close an open triad for more social resources  (>10×higher than that of three ordinary users). On the other hand, they are also reluctant to have two disconnected friends to be linked together.`
 # Links
 [[ego networks]](https://faculty.ucr.edu/~hanneman/nettext/C9_Ego_networks.html#holes)
