@@ -1,3 +1,4 @@
+* {Mikolov13} Tomas Mikolov, Ilya Sutskever, Kai Chen, Gregory S. Corrado, Jeffrey Dean. Distributed Representations of Words and Phrases and their Compositionality. Proc. of NIPS, 2013. `word2vec`
 * {Cho14} Kyunghyun Cho, Bart van Merrienboer, Çaglar Gülçehre, Dzmitry Bahdanau, Fethi Bougares, Holger Schwenk, Yoshua Bengio. Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation. Proc. of EMNLP, 2014. ``GRU``
 * {Koutník14} Koutník J, Greff K, Gomez J F and Schmidhuber J. A Clockwork RNN. Proceedings of ICML 2014, 1863-1871. ``clockwork RNN``
 * {Le14} Quoc V. Le, Tomas Mikolov. Distributed Representations of Sentences and Documents. Proc. of ICML, 2014. `doc2vec`
