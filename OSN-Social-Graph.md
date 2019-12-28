@@ -14,6 +14,7 @@
 * {Leskovec15}  J. Leskovec, E. Horvitz. Geospatial Structure of a Planetary-Scale Social Network. IEEE Transactions on Computational Social Systems (TCSS), 2015. `geographical distances of edges | geographic navigation (navigating through the periphery of the network is relatively easy, but that it is difficult to navigate through the core of the network composed of high-degree nodes)`
 * {Zhang15} Jing Zhang, Jie Tang, Cong Ma, Hanghang Tong, Yu Jing, Juanzi Li. Panther: Fast Top-k Similarity Search on Large Networks. Proc. of ACM KDD, 2015. `obtain top-k similar vertices for any vertex in a large network`
 * {Leskovec16} Jure Leskovec and Rok Sosič. SNAP: A General-Purpose Network Analysis and Graph-Mining Library. ACM Trans. Intell. Syst. Technol. 8, 1, Article 1 (July 2016), 20 page.
+* {Shin18} Kijung Shin, Tina Eliassi-Rad, Christos Faloutsos. Patterns and anomalies in k-cores of real-world graphs with applications. Knowledge and Information Systems, 2018, 54(3):677-710. `k-cores of real-world graphs` [PDF](https://link.springer.com/article/10.1007/s10115-017-1077-6)
 # Community
 * {Newman06} M. E. J. Newman. Modularity and community structure in networks. PNAS, 2006, 103(23):8577-8582. `modularity`
 * {Yang15} Jaewon Yang and Jure Leskovec. Defining and evaluating network communities based on ground-truth. Knowledge and Information Systems, 2015, 42(1):181-213.
