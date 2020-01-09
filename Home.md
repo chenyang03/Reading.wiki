@@ -5,6 +5,7 @@
 * [[Online Social Networks: User Behavior Analysis|OSN-User-Behavior]]
 * [[Online Social Networks: Dynamic Social Networks|OSN-Dynamic-Networks]]
 * [[Online Social Networks: Security|OSN-Security]]
+* [[Online Social Networks: Rumor|OSN-Rumor]]
 * [[Online Social Networks: Privacy|OSN-Privacy]]
 * [[Online Social Networks: Influence|OSN-Influence]]
 * [[Online Social Networks: Recommendation|OSN-Recommendation]]
