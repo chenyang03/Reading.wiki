@@ -1,0 +1,3 @@
+* {Ma16} Jing Ma, Wei Gao, Prasenjit Mitra, Sejeong Kwon, Bernard J. Jansen, Kam-Fai Wong, Meeyoung Cha. Detecting Rumors from Microblogs with Recurrent Neural Networks. Proc. of IJCAI, 2016. `RNN-based method detects rumors more quickly and accurately than existing techniques`
+* {Vosoughi18} Soroush Vosoughi, Deb Roy, Sinan Aral. The spread of true and false news online. Science, 2018, 359(6380):1146-1151. [PDF](https://www.americanvoiceforfreedom.org/wp-content/uploads/2018/03/The-spread-of-true-and-false-news-online.pdf)
+* {Chen19} Yixuan Chen, Jie Sui, Liang Hu, Wei Gong. Attention-Residual Network with CNN for Rumor Detection. Proc. of CIKM, 2019. [PDF](https://dl.acm.org/doi/abs/10.1145/3357384.3357950)
