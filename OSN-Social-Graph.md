@@ -1,6 +1,7 @@
 # Social Graph Analysis/Sampling
 
 # Basic Graph Properties
+* {Newman02} M. E. J. Newman, Stephanie Forrest, and Justin Balthrop. Email networks and the spread of computer viruses. Phys. Rev. E, 2002, 66, 035101(R). `if we can protect a suitably selected 10% of the vertices in the net- work, almost all vertices would become immune to an epidemic` [PDF](https://www.cs.unm.edu/~forrest/publications/email-viruses-02.pdf)
 * {Leskovec06} J. Leskovec, Christos Faloutsos. Sampling from Large Graphs. In Proc. of ACM SIGKDD, 2006. `comparison among different graph sampling algorithms; scale-down sampling & back-in-time sampling`
 * {Mislove07} Alan Mislove, Massimiliano Marcon, Krishna P. Gummadi, Peter Druschel, Bobby Bhattacharjee. Measurement and Analysis of Online Social Networks. Proc. of ACM IMC, 2007.
 * {Kwak09} H. Kwak, Y. Choi, Y.H. Eom, and et al. Mining Communities in Networks: a Solution for Consistency and Its Evaluation. In Proc. of ACM IMC, 2009.
