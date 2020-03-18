@@ -30,4 +30,5 @@
 * {Wang19} Binghui Wang, Jinyuan Jia, Le Zhang, Neil Zhenqiang Gong. Structure-based Sybil Detection in Social Networks via Local Rule-based Propagation. IEEE Transactions on Network Science and Engineering, 2019, 6(3):523-537.
 * {Xia19} Zenghua Xia, Chang Liu, Neil Zhenqiang Gong, Qi Li, Yong Cui, Dawn Song. Characterizing and Detecting Malicious Accounts in Privacy-Centric Mobile Social Networks: A Case Study. Proc. of KDD, 2019.
 * {Yuan19} Dong Yuan, Yuanli Miao, Neil Zhenqiang Gong, Zheng Yang, Qi Li, Dawn Song, Qian Wang, and Xiao Liang. Detecting Fake Accounts in Online Social Networks at the Time of Registrations. Proc. of ACM CCS, 2019. `Ianus can detect around 400K per million new registered accountseach day and achieve a precision of over 96% on average` [PDF](http://people.duke.edu/~zg70/papers/Ianus.pdf)
+* {Li19} Ang Li, Tao Li, Yan Zhang, Lili Zhang, and Yanchao Zhang. SocialDistance: how far are you from verified users in online social media? Proc. of IWQoS, 2019. `online interactions initiated from verified users towards unverified users can translate into some sort of trustworthiness`
 
