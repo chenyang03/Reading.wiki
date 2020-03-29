@@ -13,7 +13,6 @@
 * {Goga15} O. Goga, P. Loiseau, R. Sommer, R. Teixeira, K. Gummadi. On the Reliability of Profile Matching Across Large Online Social Networks. Proc. of ACM KDD, 2015.
 * {Farseev15} A. Farseev, N. Liqiang, M. Akbari, and T.-S. Chua. Harvesting multiple sources for user profile learning: a Big data study. Proc. of ACM ICMR, 2015.
 * {Zhang15} Yutao Zhang, Jie Tang, Zhilin Yang, Jian Pei, and Philip S. Yu. COSNET: Connecting Heterogeneous Social Networks with Local and Global Consistency. Proc. of ACM KDD, 2015.
-* {Venkatadri16} G. Venkatadri, O. Goga, C, Zhong, B.Viswanath, K. Gummadi, N. Sastry. Strengthening Weak Identities through Inter-Domain Trust Transfer. Proc. of WWW, 2016.
 * {Jain16} Paridhi Jain, Ponnurangam Kumaraguru, Anupam Joshi: Other times, other values: leveraging attribute history to link user profiles across online social networks. Social Netw. Analys. Mining, 2016, 6(1): 85:1-85:16.
 * {Farahbakhsh16} Reza Farahbakhsh, Ángel Cuevas, Noël Crespi: Characterization of cross-posting activity for professional users across Facebook, Twitter and Google+. Social Netw. Analys. Mining, 2016, 6(1): 33:1-33:14.
 * {Cao16} Xuezhi Cao, Yong Yu. BASS: A Bootstrapping Approach for Aligning Heterogenous Social Networks. Proc. of ECML/PKDD, 2016.
@@ -33,4 +32,5 @@
 * {Wang19} Weiqing Wang, Hongzhi Yin, Xingzhong Du, Wen Hua, Yongjun Li, and Quoc Viet Hung Nguyen. Online User Representation Learning Across Heterogeneous Social Networks. Proc. of ACM SIGIR, 2019. `propose MV-URL, a multi- view user representation learning model to enhance user modeling by integrating the knowledge from various networks`
 # Prediction
 * {Meo13} Pasquale De Meo, Emilio Ferrara, Fabian Abel, Lora Aroyo, Geert-Jan Houben. Analyzing user behavior across social sharing environments. ACM Transactions on Intelligent Systems and Technology, 2013, 5(1):14:1-14:31.
+* {Venkatadri16} G. Venkatadri, O. Goga, C, Zhong, B.Viswanath, K. Gummadi, N. Sastry. Strengthening Weak Identities through Inter-Domain Trust Transfer. Proc. of WWW, 2016.
 * {Sang18} Jitao Sang, Ming Yan, Changsheng Xu. Understanding Dynamic Cross-OSN Associations for Cold-Start Recommendation. IEEE Transactions on Multimedia, 2018, 20(12):3439-3451. `propose a dynamic association mining framework to connect between different OSNs; learning of a transfer matrix W between different OSNs and continu- ously updating it with time.`
