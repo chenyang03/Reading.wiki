@@ -4,6 +4,7 @@
 * [[Online Social Networks: Social Graph Analysis|OSN-Social-Graph]]
 * [[Online Social Networks: User Behavior Analysis|OSN-User-Behavior]]
 * [[Online Social Networks: Dynamic Social Networks|OSN-Dynamic-Networks]]
+* [[Online Social Networks: Graph Embedding|OSN-Graph-Embedding]]
 * [[Online Social Networks: Security|OSN-Security]]
 * [[Online Social Networks: Rumor|OSN-Rumor]]
 * [[Online Social Networks: Privacy|OSN-Privacy]]
