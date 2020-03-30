@@ -28,3 +28,4 @@
 * {Althoff17} Tim Althoff, Pranav Jindal, Jure Leskovec. Online Actions with Offline Impact: How Online SocialNetworks Influence Online and Offline User Behavior. Proc. of ACM WSDM, 2017. `show how online social networks shape online as well asoffline user behavior, including user engagement, retention,and real-world physical activity`
 * {Garimella18} Kiran Garimella and Gareth Tyson. WhatsApp, Doc? A First Look at WhatsApp Public Group Data. Proc. of AAAI ICWSM, 2018.
 * {D'Silva18} Krittika D'Silva, Kasthuri Jayarajah, Anastasios Noulas, Cecilia Mascolo, Archan Misra. The Role of Urban Mobility in Retail Business Survival. IMWUT, 2018, 2(3): 100:1-100:22.
+* {Zhou18} Xiao Zhou, Anastasios Noulas, Cecilia Mascolo, Zhongxiang Zhao. Discovering Latent Patterns of Urban Cultural Interactions in WeChat for Modern City Planning. Proc. of ACM KDD, 2018.
