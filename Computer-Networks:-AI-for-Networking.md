@@ -1,0 +1,2 @@
+* {Mazhar18} Hammad Mazhar, Zubair Shafiq. Real-time Video Quality of Experience Monitoringfor HTTPS and QUIC. Proc. of IEEE INFOCOM, 2018. [PDF](https://homepage.divms.uiowa.edu/~mshafiq/files/hammad-qoe-infocom2018.pdf) 
+* {Su19} Ya Su, Youjian Zhao, Chenhao Niu, Rong Liu, Wei Sun, and Dan Pei. Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network. Proc. of KDD, 2019.
