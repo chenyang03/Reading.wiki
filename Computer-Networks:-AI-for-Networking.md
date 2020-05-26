@@ -1,2 +1,3 @@
+* {Mirza10} M. Mirza, J. Sommers, P. Barford and X. Zhu. A Machine Learning Approach to TCP Throughput Prediction. IEEE/ACM Transactions on Networking, 2010, 18(4):1026-1039.
 * {Mazhar18} Hammad Mazhar, Zubair Shafiq. Real-time Video Quality of Experience Monitoringfor HTTPS and QUIC. Proc. of IEEE INFOCOM, 2018. [PDF](https://homepage.divms.uiowa.edu/~mshafiq/files/hammad-qoe-infocom2018.pdf) `implement a supervised machine learning based approach to infer QoE metrics such as startup delay, rebuffering events, and video quality in real-time for encrypted video streams`
 * {Su19} Ya Su, Youjian Zhao, Chenhao Niu, Rong Liu, Wei Sun, and Dan Pei. Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network. Proc. of KDD, 2019.
