@@ -31,7 +31,7 @@
 
 # User Linkage
 * {Liu14} S. Liu, S. Wang, and et al. HYDRA: Large-scale Social Identity Linkage via Heterogeneous Behavior Modeling. In Proc. of ACM SIGMOD, 2014.
-* {Chen17} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Wen Hua, and Xiaofang Zhou. Exploiting Spatio-Temporal User Behaviors for User Linkage. Proc. of ACM CIKM, 2017.
+* {Chen17} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Wen Hua, and Xiaofang Zhou. Exploiting Spatio-Temporal User Behaviors for User Linkage. Proc. of ACM CIKM, 2017. `exploit the spatio-temporal behaviors in a continuous way to achieve user linkage`
 * {Chen18} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Xiaofang Zhou. Effective and Efficient User Account Linkage Across Location Based Social Networks. Proc. of ICDE, 2018. `propose a general method to perform user account linkage with location data by considering both effectiveness and efficiency simultaneously`
 
 # Prediction
