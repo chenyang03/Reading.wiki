@@ -5,7 +5,6 @@
 * {Goga13} O. Goga, G. Friedland, and et al. Exploiting Innocuous Activity for Correlating Users Across Sites. In Proc. of WWW, 2013. `a user’s location profile as a histogram that records how often we observe each location in her posts`
 * {Kong13} Xiangnan Kong, Jiawei Zhang and Philip S. Yu. Inferring Anchor Links across Heterogeneous Social Networks. Proc. of ACM CIKM, 2013. `Mna method can effectively infer the anchor links w.r.t. one-to-one constraint`
 * {Yuan13} Nicholas Jing Yuan, Fuzheng Zhang, Defu Lian, Kai Zheng, Siyu Yu, Xing Xie. We Know How You Live: Exploring the Spectrum of Urban Lifestyles. Proc. of ACM COSN, 2013. `a tree-structured hierarchy summarizing the living patterns`
-* {Liu14} S. Liu, S. Wang, and et al. HYDRA: Large-scale Social Identity Linkage via Heterogeneous Behavior Modeling. In Proc. of ACM SIGMOD, 2014.
 * {Deng14} Zhengyu Deng, Ming Yan, Jitao Sang, Changsheng Xu. Twitter is Faster: Personalized Time-aware Video Recommendation from Twitter to YouTube. ACM Transactions on Multimedia Computing, Communications, and Applications, 2014, 11(2): 31:1-31:23, 2014. `a personalized time-aware video recommendation solution for multimedia sharing platforms (e.g. YouTube) based on cross-platform collaboration from the social textual stream-based platforms (e.g. Twitter)`
 * {Ottoni14} Raphael Ottoni, Diego Las Casas, et al. Of Pins and Tweets: Investigating how users behave across image- and text-based social networks. Proc. of AAAI ICWSM, 2014. `Pinterest-Twitter links`
 * {Wang14} P. Wang, W. He, and J. Zhao. A Tale of Three Social Networks: User Activity Comparisons across Facebook, Twitter, and Foursquare. IEEE Internet Computing, 18(2):10–15, 2014.
@@ -26,10 +25,15 @@
 * {Zhang17} Peng Zhang, Haiyi Zhu, Tun Lu, Hansu Gu, Wenjian Huang, and Ning Gu. Understanding Relationship Overlapping on Social Network Sites: A Case Study of Weibo and Douban. Proc. ACM Hum.-Comput. Interact., 2017, 1(CSCW), 120:1-120:18.
 * {Wang17} Xiang Wang, Xiangnan He, Liqiang Nie, and Tat-Seng Chua. Item Silk Road: Recommending Items from Information Domains to Social Users. Proc. of ACM SIGIR, 2017.
 * {Gong18}  Qingyuan Gong, Yang Chen, Jiyao Hu, Qiang Cao, Pan Hui, Xin Wang. Understanding Cross-Site Linking in Online Social Networks. ACM Transactions on the Web, 2018, 2018, 12(4):25:1-25:29.
-* {Chen18} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Xiaofang Zhou. Effective and Efficient User Account Linkage Across Location Based Social Networks. Proc. of ICDE, 2018. `propose a general method to perform user account linkage with location data by considering both effectiveness and efficiency simultaneously`
 * {Feng19} Jie Feng, Mingyang Zhang, Huandong Wang, Zeyu Yang, Chao Zhang, Yong Li, and Depeng Jin. DPLink: User Identity Linkage via Deep Neural Network From Heterogeneous Mobility Data. Proc. of WWW, 2019. `DPLink, an end-to-end deep learning based framework, to complete the user identity linkage task for heterogeneous mobility data collected from different services with different properties`
 * {Jiao19} Yizhu Jiao, Yun Xiong, Jiawei Zhang, Yangyong Zhu. Collective Link Prediction Oriented Network Embedding with Hierarchical Graph Attention. Proc. of ACM CIKM, 2019. `predict both the intra-network social links as well as the inter-network anchor links across multiple aligned social networks`
 * {Wang19} Weiqing Wang, Hongzhi Yin, Xingzhong Du, Wen Hua, Yongjun Li, and Quoc Viet Hung Nguyen. Online User Representation Learning Across Heterogeneous Social Networks. Proc. of ACM SIGIR, 2019. `propose MV-URL, a multi- view user representation learning model to enhance user modeling by integrating the knowledge from various networks`
+
+# User Linkage
+* {Liu14} S. Liu, S. Wang, and et al. HYDRA: Large-scale Social Identity Linkage via Heterogeneous Behavior Modeling. In Proc. of ACM SIGMOD, 2014.
+* {Chen17} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Wen Hua, and Xiaofang Zhou. Exploiting Spatio-Temporal User Behaviors for User Linkage. Proc. of ACM CIKM, 2017.
+* {Chen18} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Xiaofang Zhou. Effective and Efficient User Account Linkage Across Location Based Social Networks. Proc. of ICDE, 2018. `propose a general method to perform user account linkage with location data by considering both effectiveness and efficiency simultaneously`
+
 # Prediction
 * {Meo13} Pasquale De Meo, Emilio Ferrara, Fabian Abel, Lora Aroyo, Geert-Jan Houben. Analyzing user behavior across social sharing environments. ACM Transactions on Intelligent Systems and Technology, 2013, 5(1):14:1-14:31.
 * {Venkatadri16} G. Venkatadri, O. Goga, C, Zhong, B.Viswanath, K. Gummadi, N. Sastry. Strengthening Weak Identities through Inter-Domain Trust Transfer. Proc. of WWW, 2016.
