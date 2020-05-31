@@ -17,7 +17,6 @@
 * {Cao16} Xuezhi Cao, Yong Yu. BASS: A Bootstrapping Approach for Aligning Heterogenous Social Networks. Proc. of ECML/PKDD, 2016.
 * {Shu16}  Kai Shu, Suhang Wang, Jiliang Tang, Reza Zafarani and Huan Liu. User Identity Linkage across Online Social Networks: A Review. To appear: ACM SIGKDD Explorations Newsletter.
 * {Cao16b} Xuezhi Cao, Yong Yu. ASNets : A Benchmark Dataset of Aligned Social Networks for Cross-Platform User Modeling. Proc. of ACM CIKM, 2016. `Aligning the social networks is beneficial for users, service providers and also researchers; Cross-Platform User Modeling; Anonymity-Protecting Strategy; Multi-Network Analysis`
-* {Riederer16} Christopher Riederer, Yunsung Kim, Augustin Chaintreau, Nitish Korula, and Silvio Lattanzi. Linking Users Across Domains with Location Data: Theory and Validation. Proc. of WWW, 2016. `link accounts of the same user across datasets using just location data`
 * {Farseev17} A. Farseev and T.-S. Chua. TweetFit: Fusing Multiple Social Media and Sensor Data for Wellness Profile Learning. Proc. of AAAI, 2017.
 * {Zhong17} Changtao Zhong, Hau-wen Chan, Dmytro Karamshu, Dongwon Lee, Nishanth Sastry. Wearing Many (Social) Hats: How Different are Your Different Social Network Personae? Proc. of AAAI ICWSM, 2017. `different norms on different networks; profile classification; gender and age differences`
 * {Farseev17} A. Farseev, and T.-S. Chua. Tweet can be Fit: Integrating Data from Wearable Sensors and Multiple Social Networks for Wellness Profile Learning ACM Transactions on Information Systems (TOIS), 2017. 
@@ -31,6 +30,7 @@
 
 # User Linkage
 * {Liu14} S. Liu, S. Wang, and et al. HYDRA: Large-scale Social Identity Linkage via Heterogeneous Behavior Modeling. In Proc. of ACM SIGMOD, 2014.
+* {Riederer16} Christopher Riederer, Yunsung Kim, Augustin Chaintreau, Nitish Korula, and Silvio Lattanzi. Linking Users Across Domains with Location Data: Theory and Validation. Proc. of WWW, 2016. `link accounts of the same user across datasets using just location data`
 * {Chen17} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Wen Hua, and Xiaofang Zhou. Exploiting Spatio-Temporal User Behaviors for User Linkage. Proc. of ACM CIKM, 2017. `exploit the spatio-temporal behaviors in a continuous way to achieve user linkage`
 * {Chen18} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Xiaofang Zhou. Effective and Efficient User Account Linkage Across Location Based Social Networks. Proc. of ICDE, 2018. `propose a general method to perform user account linkage with location data by considering both effectiveness and efficiency simultaneously`
 
