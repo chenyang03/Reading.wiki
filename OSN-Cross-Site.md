@@ -21,7 +21,6 @@
 * {Zhong17} Changtao Zhong, Hau-wen Chan, Dmytro Karamshu, Dongwon Lee, Nishanth Sastry. Wearing Many (Social) Hats: How Different are Your Different Social Network Personae? Proc. of AAAI ICWSM, 2017. `different norms on different networks; profile classification; gender and age differences`
 * {Farseev17} A. Farseev, and T.-S. Chua. Tweet can be Fit: Integrating Data from Wearable Sensors and Multiple Social Networks for Wellness Profile Learning ACM Transactions on Information Systems (TOIS), 2017. 
 * {Farseev17} A. Farseev, I. Samborskii, A. Filchenkov, and T.-S. Chua. Cross-Domain Recommendation via Clustering on Multi-Layer Graphs. Proc. of ACM SIGIR, 2017.
-* {Zhang17} Peng Zhang, Haiyi Zhu, Tun Lu, Hansu Gu, Wenjian Huang, and Ning Gu. Understanding Relationship Overlapping on Social Network Sites: A Case Study of Weibo and Douban. Proc. ACM Hum.-Comput. Interact., 2017, 1(CSCW), 120:1-120:18.
 * {Wang17} Xiang Wang, Xiangnan He, Liqiang Nie, and Tat-Seng Chua. Item Silk Road: Recommending Items from Information Domains to Social Users. Proc. of ACM SIGIR, 2017.
 * {Gong18}  Qingyuan Gong, Yang Chen, Jiyao Hu, Qiang Cao, Pan Hui, Xin Wang. Understanding Cross-Site Linking in Online Social Networks. ACM Transactions on the Web, 2018, 2018, 12(4):25:1-25:29.
 * {Feng19} Jie Feng, Mingyang Zhang, Huandong Wang, Zeyu Yang, Chao Zhang, Yong Li, and Depeng Jin. DPLink: User Identity Linkage via Deep Neural Network From Heterogeneous Mobility Data. Proc. of WWW, 2019. `DPLink, an end-to-end deep learning based framework, to complete the user identity linkage task for heterogeneous mobility data collected from different services with different properties`
@@ -33,6 +32,9 @@
 * {Riederer16} Christopher Riederer, Yunsung Kim, Augustin Chaintreau, Nitish Korula, and Silvio Lattanzi. Linking Users Across Domains with Location Data: Theory and Validation. Proc. of WWW, 2016. `link accounts of the same user across datasets using just location data`
 * {Chen17} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Wen Hua, and Xiaofang Zhou. Exploiting Spatio-Temporal User Behaviors for User Linkage. Proc. of ACM CIKM, 2017. `exploit the spatio-temporal behaviors in a continuous way to achieve user linkage`
 * {Chen18} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Xiaofang Zhou. Effective and Efficient User Account Linkage Across Location Based Social Networks. Proc. of ICDE, 2018. `propose a general method to perform user account linkage with location data by considering both effectiveness and efficiency simultaneously`
+
+# Cross-Site User Behavior Analysis
+* {Zhang17} Peng Zhang, Haiyi Zhu, Tun Lu, Hansu Gu, Wenjian Huang, and Ning Gu. Understanding Relationship Overlapping on Social Network Sites: A Case Study of Weibo and Douban. Proc. ACM Hum.-Comput. Interact., 2017, 1(CSCW), 120:1-120:18.
 
 # Prediction
 * {Meo13} Pasquale De Meo, Emilio Ferrara, Fabian Abel, Lora Aroyo, Geert-Jan Houben. Analyzing user behavior across social sharing environments. ACM Transactions on Intelligent Systems and Technology, 2013, 5(1):14:1-14:31.
