@@ -1,5 +1,9 @@
 # Mobility and Networking
 
+* {Dovrolis08} Constantine Dovrolis. What would Darwin think about clean-slate architectures? SIGCOMM Comput. Commun., 2008, 38(1):29–34.
+* {Jacobson09} Van Jacobson, Diana K. Smetters, James D. Thornton, Michael F. Plass, Nicholas H. Briggs, and Rebecca L. Braynard. Networking Named Content. Proc. of ACM CoNEXT, 2009.
+* {Zhang11} Xin Zhang, Hsu-Chun Hsiao, Geoffrey Hasker, Haowen Chan, Adrian Perrig, David G. Andersen. SCION: Scalability, Control, and Isolation on Next-Generation Networks. IEEE S&P, 2011.
+* {Raychaudhuri12} Dipankar Raychaudhuri, Kiran Nagaraja, Arun Venkataramani. MobilityFirst: A Robust and Trustworthy MobilityCentric Architecture for the Future Internet. ACM SIGMobile Mobile Computing and Communication Review (MC2R), 2012, 16(3):2–13.
 * {Han12} Dongsu Han, Ashok Anand, Fahad Dogar, Boyan Li, Hyeontaek Lim, Michel Machado, Arvind Mukundan, Wenfei Wu, Aditya Akella, David G. Andersen, John W. Byers, Srinivasan Seshan and Peter Steenkiste. XIA: Efficient Support for Evolvable Internetworking. Proc. of NSDI, 2012.
 * {Wang12} Zhen Wang, Felix Xiaozhu Lin, Lin Zhong, Mansoor Chishtie. How far can client-only solutions go for mobile browser speed? Proc. of WWW, 2012.
 * {Kim12} Hyojun Kim, Moonkyung Ryu, and Umakishore Ramachandran. What is a good buffer cache replacement scheme for mobile flash storage? Proc. of ACM SIGMETRICS, 2012.
