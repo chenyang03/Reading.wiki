@@ -23,6 +23,7 @@
 * {Sedhai18} Surendra Sedhai and Aixin Sun. Semi-Supervised Spam Detection in Twitter Stream. IEEE Transactions on Computational Social Systems, 2018, 5(1):169-175. `adaptively learns patterns of new spam activities and maintain good accuracy for spam detection in a tweet stream`
 
 # Deep Learning
+* {Zhan18} Qing Zhan and Hang Yin. A loan application fraud detection method based on knowledge graph and neural network. Proc. of the 2nd International Conference on Innovation in Artificial Intelligence (ICIAI), 2018.
 * {Babaev19} Dmitrii Babaev, Maxim Savchenko, Alexander Tuzhilin, and Dmitrii Umerenkov. E.T.-RNN: Applying Deep Learning to Credit Loan Applications. Proc. of ACM KDD, 2019. `used RNNs on fine grained transnational data to compute credit scores for the loan applicants`
 
 #Others
