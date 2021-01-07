@@ -22,6 +22,9 @@
 * {Li18}  Chaozhuo Li, Senzhang Wang, Lifang He, Philip S. Yu, Yanbo Liang, Zhoujun Li. SSDMV: Semi-Supervised Deep Social Spammer Detection by Multi-view Data Fusion. Proc. of IEEE ICDM, 2018. `a semi-supervised deep learning model for social spammer detection` 
 * {Sedhai18} Surendra Sedhai and Aixin Sun. Semi-Supervised Spam Detection in Twitter Stream. IEEE Transactions on Computational Social Systems, 2018, 5(1):169-175. `adaptively learns patterns of new spam activities and maintain good accuracy for spam detection in a tweet stream`
 
+# Deep Learning
+* {Babaev19} Dmitrii Babaev, Maxim Savchenko, Alexander Tuzhilin, and Dmitrii Umerenkov. E.T.-RNN: Applying Deep Learning to Credit Loan Applications. Proc. of ACM KDD, 2019. `used RNNs on fine grained transnational data to compute credit scores for the loan applicants`
+
 #Others
 * {Gao10} Hongyu Gao, Jun Hu, Christo Wilson, Zhichun Li, Yan Chen and Ben Y. Zhao. Detecting and Characterizing Social Spam Campaigns. In Proc. of ACM IMC, 2010.
 * {Makridakis10} Andreas Makridakis, Elias Athanasopoulos, Spiros Antonatos, Demetres Antoniades, Sotiris Ioannidis, and Evangelos P. Markatos. Understanding the behavior of malicious applications in social networks. IEEE Network, 2010, 24(5):14-19.
