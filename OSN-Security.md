@@ -23,6 +23,7 @@
 * {Sedhai18} Surendra Sedhai and Aixin Sun. Semi-Supervised Spam Detection in Twitter Stream. IEEE Transactions on Computational Social Systems, 2018, 5(1):169-175. `adaptively learns patterns of new spam activities and maintain good accuracy for spam detection in a tweet stream`
 
 # Deep Learning
+* {Liu18} Ziqi Liu, Chaochao Chen, Xinxing Yang, Jun Zhou, Xiaolong Li, and Le Song. Heterogeneous Graph Neural Networks for Malicious Account Detection. Proc. of ACM CIKM, 2018. `malicious account detection in Alipay; account-device graphs`
 * {Zhan18} Qing Zhan and Hang Yin. A loan application fraud detection method based on knowledge graph and neural network. Proc. of the 2nd International Conference on Innovation in Artificial Intelligence (ICIAI), 2018.
 * {Babaev19} Dmitrii Babaev, Maxim Savchenko, Alexander Tuzhilin, and Dmitrii Umerenkov. E.T.-RNN: Applying Deep Learning to Credit Loan Applications. Proc. of ACM KDD, 2019. `used RNNs on fine grained transnational data to compute credit scores for the loan applicants`
 
@@ -41,5 +42,4 @@
 * {Yao17} Yuanshun Yao, Bimal Viswanath, Jenna Cryan, Haitao Zheng and Ben Y. Zhao. Automated Crowdturfing Attacks and Defenses in Online Review Systems. Proc. of ACM CCS, 2017.
 * {Kumar17} S. Kumar, J. Cheng, J. Leskovec, V.S. Subrahmanian. An Army of Me: Sockpuppets in Online Discussion Communities. Proc. of WWW, 2017. `Sockpuppets tend to start fewer discussions, write shorter posts, use more personal pronouns such as "I", and have more clustered ego-networks. Further, pairs of sockpuppets controlled by the same individual are more likely to interact on the same discussion at the same time than pairs of ordinary users`
 * {Zheng18} Haizhong Zheng, Minhui Xue, Hao Lu, Shuang Hao, Haojin Zhu, Xiaohui Liang, Keith Ross. Smoke Screener or Straight Shooter: Detecting Elite Sybil Attacks in User-Review Social Networks. Proc. of NDSS, 2018.
-* {Liu18} Ziqi Liu, Chaochao Chen, Xinxing Yang, Jun Zhou, Xiaolong Li, and Le Song. Heterogeneous Graph Neural Networks for Malicious Account Detection. Proc. of ACM CIKM, 2018. `malicious account detection in Alipay; account-device graphs`
 
