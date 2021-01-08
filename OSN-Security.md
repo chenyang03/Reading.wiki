@@ -6,7 +6,6 @@
 * {Yang18} Zhi Yang, Yusi Zhang and Yafei Dai. Defending against Social Network Sybils with Interaction Graph Embedding. Proc. of IEEE Conference on Communications and Network Security (CNS), 2018. `model the friend requests of users as a signed interaction graph, and perform Sybil detection by decoupling the graph into independent vectors in a low-dimensional space`
 * {Wang19} Binghui Wang, Jinyuan Jia, Le Zhang, Neil Zhenqiang Gong. Structure-based Sybil Detection in Social Networks via Local Rule-based Propagation. IEEE Transactions on Network Science and Engineering, 2019, 6(3):523-537.
 * {Li19} Ang Li, Tao Li, Yan Zhang, Lili Zhang, and Yanchao Zhang. SocialDistance: how far are you from verified users in online social media? Proc. of IWQoS, 2019. `online interactions initiated from verified users towards unverified users can translate into some sort of trustworthiness`
-* {Li19} Ao Li, Zhou Qin, Runshi Liu, Yiqun Yang, Dong Li. Spam Review Detection with Graph Convolutional Networks. Proc. of ACM CIKM, 2019. `GCN-based heterogeneous graph spam detec- tion algorithm which works on a bipartite graph with edge attributes at Xianyu`
 
 # Supervised ML
 * {Yang11} Zhi Yang, Christo Wilson, et al. Uncovering Social Network Sybils in the Wild. Proc. of ACM IMC, 2011. `SVM, ground truth from renren, Sybils are not connected`
@@ -26,6 +25,7 @@
 * {Liu18} Ziqi Liu, Chaochao Chen, Xinxing Yang, Jun Zhou, Xiaolong Li, and Le Song. Heterogeneous Graph Neural Networks for Malicious Account Detection. Proc. of ACM CIKM, 2018. `malicious account detection in Alipay; account-device graphs`
 * {Zhan18} Qing Zhan and Hang Yin. A loan application fraud detection method based on knowledge graph and neural network. Proc. of the 2nd International Conference on Innovation in Artificial Intelligence (ICIAI), 2018.
 * {Babaev19} Dmitrii Babaev, Maxim Savchenko, Alexander Tuzhilin, and Dmitrii Umerenkov. E.T.-RNN: Applying Deep Learning to Credit Loan Applications. Proc. of ACM KDD, 2019. `used RNNs on fine grained transnational data to compute credit scores for the loan applicants`
+* {Li19} Ao Li, Zhou Qin, Runshi Liu, Yiqun Yang, Dong Li. Spam Review Detection with Graph Convolutional Networks. Proc. of ACM CIKM, 2019. `GCN-based heterogeneous graph spam detec- tion algorithm which works on a bipartite graph with edge attributes at Xianyu`
 
 #Others
 * {Gao10} Hongyu Gao, Jun Hu, Christo Wilson, Zhichun Li, Yan Chen and Ben Y. Zhao. Detecting and Characterizing Social Spam Campaigns. In Proc. of ACM IMC, 2010.
