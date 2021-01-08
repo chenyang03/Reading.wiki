@@ -1,0 +1,1 @@
+* {Chu12} Zi Chu, Steven Gianvecchio, Haining Wang, and Sushil Jajodia. Detecting Automation of Twitter Accounts: Are You a Human, Bot, or Cyborg? IEEE Transactions on Dependable and Secure Computing, 9(6):811–824. difference among human, bot and cyborg / entropy - tweeting interval - automation
