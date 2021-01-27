@@ -20,3 +20,4 @@
 * {Ye19} Yuyang Ye, Hengshu Zhu, Tong Xu, Fuzhen Zhuang, Runlong Yu, Hui Xiong. Identifying High Potential Talent: A Neural Network based Dynamic Social Profiling Approach. Proc. of IEEE ICDM, 2019.
 * {Haldar19} Nur Al Hasan Haldar, Jianxin Li, Mark Reynolds, Timos Sellis, Jeffrey Xu Yu. Location prediction in large-scale social networks: an in-depth benchmarking study. VLDB Journal, 2019, 28(5): 623-648.
 * {Cao20} Qi Cao, Huawei Shen, Jinhua Gao, Bingzheng Wei, and Xueqi Cheng. Popularity Prediction on Social Platforms with Coupled Graph Neural Networks. Proc. of ACM WSDM, 2020. `propose a novel method, namely CoupledGNN, which uses two cou-pled graph neural networks to capture the interplay between nodeactivation states and the spread of influence`
+* {Gao20} Xin Gao, Jar-Der Luo, Kunhao Yang et al. Predicting Tie Strength of Chinese Guanxi by Using Big Data of Social Networks. Journal of Social Computing, 2020, 1(1): 40-52.
