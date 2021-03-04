@@ -33,6 +33,7 @@
 * {Chen17} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Wen Hua, and Xiaofang Zhou. Exploiting Spatio-Temporal User Behaviors for User Linkage. Proc. of ACM CIKM, 2017. `exploit the spatio-temporal behaviors in a continuous way to achieve user linkage`
 * {Chen18} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Xiaofang Zhou. Effective and Efficient User Account Linkage Across Location Based Social Networks. Proc. of ICDE, 2018. `propose a general method to perform user account linkage with location data by considering both effectiveness and efficiency simultaneously`
 * {Jiao19} Yizhu Jiao, Yun Xiong, Jiawei Zhang, Yangyong Zhu. Collective Link Prediction Oriented Network Embedding with Hierarchical Graph Attention. Proc. of ACM CIKM, 2019. `predict both the intra-network social links as well as the inter-network anchor links across multiple aligned social networks`
+* {Zhou20} Fan Zhou, Kunpeng Zhang, Shuying Xie, Xucheng Luo. Learning to Correlate Accounts Across Online Social Networks: An Embedding-Based Approach. INFORMS Journal on Computing, 2020, 32(3):714–729. `correlate accounts with high accuracy by exploiting the semantic information among accounts through random walks`
 
 # Cross-Site User Behavior Analysis
 * {Zhang17} Peng Zhang, Haiyi Zhu, Tun Lu, Hansu Gu, Wenjian Huang, and Ning Gu. Understanding Relationship Overlapping on Social Network Sites: A Case Study of Weibo and Douban. Proc. ACM Hum.-Comput. Interact., 2017, 1(CSCW), 120:1-120:18.
