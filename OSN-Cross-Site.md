@@ -25,6 +25,7 @@
 * {Gong18}  Qingyuan Gong, Yang Chen, Jiyao Hu, Qiang Cao, Pan Hui, Xin Wang. Understanding Cross-Site Linking in Online Social Networks. ACM Transactions on the Web, 2018, 2018, 12(4):25:1-25:29.
 * {Feng19} Jie Feng, Mingyang Zhang, Huandong Wang, Zeyu Yang, Chao Zhang, Yong Li, and Depeng Jin. DPLink: User Identity Linkage via Deep Neural Network From Heterogeneous Mobility Data. Proc. of WWW, 2019. `DPLink, an end-to-end deep learning based framework, to complete the user identity linkage task for heterogeneous mobility data collected from different services with different properties`
 * {Wang19} Weiqing Wang, Hongzhi Yin, Xingzhong Du, Wen Hua, Yongjun Li, and Quoc Viet Hung Nguyen. Online User Representation Learning Across Heterogeneous Social Networks. Proc. of ACM SIGIR, 2019. `propose MV-URL, a multi- view user representation learning model to enhance user modeling by integrating the knowledge from various networks`
+* {Gao21} Yuqi Gao, Jitao Sang, Chengpeng Fu, Zhengjia Wang, Tongwei Ren, Changsheng Xu. Metadata Connector: Exploiting Hashtag and Tag for Cross-OSN Event Search. IEEE Transactions on Multimedia, 2021, 23:510-523. `introduce a novel cross-OSN framework to help integrate these cross-OSN information regarding the same event and provide an immersive experience for information retrieval`
 
 # User Linkage
 * {Liu14} S. Liu, S. Wang, and et al. HYDRA: Large-scale Social Identity Linkage via Heterogeneous Behavior Modeling. In Proc. of ACM SIGMOD, 2014.
