@@ -15,7 +15,7 @@
 * [[Online Social Networks: 10 Selected Papers|OSN_10]]
 * [[Online Social Networks: GitHub|OSN-GitHub]]
 * [[Online Social Networks: Structural Hole|OSN-SH]]
-* [[Online Social Networks: Social Proof|OSN-SP]]
+* [[Online Social Networks: Social Science Theory|OSN-SP]]
 * [[Online Social Networks: Bot|OSN-bot]]
 * [[Survey-based User Behavior Studies]]
 * [[General: Deep Learning Methods]]
