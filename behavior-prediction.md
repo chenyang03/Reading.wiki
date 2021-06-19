@@ -1,1 +1,1 @@
-* {Rocklage21} Rocklage, M.D., Rucker, D.D. & Nordgren, L.F. Mass-scale emotionality reveals human behaviour and marketplace success. Nat Hum Behav (2021). https://doi.org/10.1038/s41562-021-01098-5
+* {Rocklage21} Matthew D. Rocklage, Derek D. Rucker & Loran F. Nordgren. Mass-scale emotionality reveals human behaviour and marketplace success. Nature Human Behaviour (2021). https://doi.org/10.1038/s41562-021-01098-5
