@@ -7,4 +7,4 @@
 * {Gousios16} Georgios Gousios, Margaret-Anne Storey, Alberto Bacchelli. Work Practices and Challenges in Pull-Based Development: The Contributor’s Perspective. Proc. of ICSE, 2016.
 * {Steinmacher18} Igor Steinmacher, Gustavo Pinto, Igor Scaliante Wiese, Marco Aurélio Gerosa. Almost there: a study on quasi-contributors in open source software projects. Proc. of ICSE, 2018. ``quasi-contributors``
 * {Claes18} Maëlick Claes, Mika V. Mäntylä, Miikka Kuutila, Bram Adams. Do Programmers Work at Night or During the Weekend? Proc. of ICSE, 2018. `the first large-scale study of software engineers' working hours by investigating the time stamps of commit activities of 86 large open source software projects`
-* {Zhang21} Jiayun Zhang, Yang Chen*, Qingyuan Gong, Aaron Yi Ding, Yu Xiao, Xin Wang, Pan Hui. Understanding the Working Time of Developers in IT Companies in China and the United States. IEEE Software, 2021, 38(2):96-106.
+* {Zhang21} Jiayun Zhang, Yang Chen, Qingyuan Gong, Aaron Yi Ding, Yu Xiao, Xin Wang, Pan Hui. Understanding the Working Time of Developers in IT Companies in China and the United States. IEEE Software, 2021, 38(2):96-106.
