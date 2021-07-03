@@ -1,5 +1,6 @@
 # GitHub
 
+* {Lima14} Antonio Lima, Luca Rossi, Mirco Musolesi. Coding Together at Scale: GitHub as a Collaborative Social Network. Proc. of AAAI ICWSM, 2014.
 * {Tsay14} Jason Tsay, Laura Dabbish, James Herbsleb. Influence of Social and Technical Factors for Evaluating Contribution in GitHub. Proc. of ICSE, 2014. `project managers made use of information signaling both good technical contribution practices for a pull request and the strength of the social connection between the submitter and project manager when evaluating pull requests`
 * {Tsay14} Jason Tsay, Laura Dabbish, James Herbsleb. Let's Talk About It: Evaluating Contributions through Discussion in GitHub. Proc. of ACM FSE, 2014. `how developers in open work environments evaluate and discuss pull requests`
 * {Vasilescu15} Bogdan Vasilescu,Yue Yu,Huaimin Wang,Premkumar Devanbu,Vladimir Filkov. Quality and Productivity Outcomes Relating to Continuous Integration in GitHub. Proc. of ESEC/FSE, 2015.
