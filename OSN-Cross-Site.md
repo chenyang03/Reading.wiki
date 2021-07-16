@@ -22,6 +22,7 @@
 * {Feng19} Jie Feng, Mingyang Zhang, Huandong Wang, Zeyu Yang, Chao Zhang, Yong Li, and Depeng Jin. DPLink: User Identity Linkage via Deep Neural Network From Heterogeneous Mobility Data. Proc. of WWW, 2019. `DPLink, an end-to-end deep learning based framework, to complete the user identity linkage task for heterogeneous mobility data collected from different services with different properties`
 * {Jiao19} Yizhu Jiao, Yun Xiong, Jiawei Zhang, Yangyong Zhu. Collective Link Prediction Oriented Network Embedding with Hierarchical Graph Attention. Proc. of ACM CIKM, 2019. `predict both the intra-network social links as well as the inter-network anchor links across multiple aligned social networks`
 * {Zhou20} Fan Zhou, Kunpeng Zhang, Shuying Xie, Xucheng Luo. Learning to Correlate Accounts Across Online Social Networks: An Embedding-Based Approach. INFORMS Journal on Computing, 2020, 32(3):714–729. `correlate accounts with high accuracy by exploiting the semantic information among accounts through random walks`
+*{} Chen, Hongxu, Yin, Hongzhi, Sun, Xiangguo, Chen, Tong, Gabrys, Bogdan and Musial, Katarzyna. Multi-level graph convolutional networks for cross-platform Anchor Link Prediction. ACM SIGKDD International Conference on Knowledge Discovery & Data Mining, Virtual Event, CA, United States, 23-27 August 2020. New York, NY, United States: Association for Computing Machinery. doi: 10.1145/3394486.3403201 
 
 
 
