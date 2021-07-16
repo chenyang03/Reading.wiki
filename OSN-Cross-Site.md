@@ -1,8 +1,6 @@
 #CrossOSN linking
 
-* {Irani11} Danesh Irani, Steve Webb, Calton Pu, Kang Li. Modeling Unintended Personal-Information Leakage from Multiple Online Social Networks. IEEE Internet Computing, 2011, 15(3): 13-19.
-* {Chen12} T. Chen, M. A. Kaafar, and et al. Is More Always Merrier? A Deep Dive Into Online Social Footprints. In Proc. of ACM WOSN, 2012.
-* {Goga13} O. Goga, G. Friedland, and et al. Exploiting Innocuous Activity for Correlating Users Across Sites. In Proc. of WWW, 2013. `a user’s location profile as a histogram that records how often we observe each location in her posts`
+
 * {Kong13} Xiangnan Kong, Jiawei Zhang and Philip S. Yu. Inferring Anchor Links across Heterogeneous Social Networks. Proc. of ACM CIKM, 2013. `Mna method can effectively infer the anchor links w.r.t. one-to-one constraint`
 * {Yuan13} Nicholas Jing Yuan, Fuzheng Zhang, Defu Lian, Kai Zheng, Siyu Yu, Xing Xie. We Know How You Live: Exploring the Spectrum of Urban Lifestyles. Proc. of ACM COSN, 2013. `a tree-structured hierarchy summarizing the living patterns`
 * {Deng14} Zhengyu Deng, Ming Yan, Jitao Sang, Changsheng Xu. Twitter is Faster: Personalized Time-aware Video Recommendation from Twitter to YouTube. ACM Transactions on Multimedia Computing, Communications, and Applications, 2014, 11(2): 31:1-31:23, 2014. `a personalized time-aware video recommendation solution for multimedia sharing platforms (e.g. YouTube) based on cross-platform collaboration from the social textual stream-based platforms (e.g. Twitter)`
@@ -37,6 +35,9 @@
 
 # Cross-Site User Behavior Analysis
 * {Zhang17} Peng Zhang, Haiyi Zhu, Tun Lu, Hansu Gu, Wenjian Huang, and Ning Gu. Understanding Relationship Overlapping on Social Network Sites: A Case Study of Weibo and Douban. Proc. ACM Hum.-Comput. Interact., 2017, 1(CSCW), 120:1-120:18.
+* {Irani11} Danesh Irani, Steve Webb, Calton Pu, Kang Li. Modeling Unintended Personal-Information Leakage from Multiple Online Social Networks. IEEE Internet Computing, 2011, 15(3): 13-19.
+* {Chen12} T. Chen, M. A. Kaafar, and et al. Is More Always Merrier? A Deep Dive Into Online Social Footprints. In Proc. of ACM WOSN, 2012.
+* {Goga13} O. Goga, G. Friedland, and et al. Exploiting Innocuous Activity for Correlating Users Across Sites. In Proc. of WWW, 2013. `a user’s location profile as a histogram that records how often we observe each location in her posts`
 
 # Prediction
 * {Meo13} Pasquale De Meo, Emilio Ferrara, Fabian Abel, Lora Aroyo, Geert-Jan Houben. Analyzing user behavior across social sharing environments. ACM Transactions on Intelligent Systems and Technology, 2013, 5(1):14:1-14:31.
