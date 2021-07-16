@@ -2,13 +2,8 @@
 
 
 
-* {Farseev17} A. Farseev, and T.-S. Chua. Tweet can be Fit: Integrating Data from Wearable Sensors and Multiple Social Networks for Wellness Profile Learning ACM Transactions on Information Systems (TOIS), 2017. 
-* {Farseev17} A. Farseev, I. Samborskii, A. Filchenkov, and T.-S. Chua. Cross-Domain Recommendation via Clustering on Multi-Layer Graphs. Proc. of ACM SIGIR, 2017.
-* {Wang17} Xiang Wang, Xiangnan He, Liqiang Nie, and Tat-Seng Chua. Item Silk Road: Recommending Items from Information Domains to Social Users. Proc. of ACM SIGIR, 2017.
-* {Gong18}  Qingyuan Gong, Yang Chen, Jiyao Hu, Qiang Cao, Pan Hui, Xin Wang. Understanding Cross-Site Linking in Online Social Networks. ACM Transactions on the Web, 2018, 2018, 12(4):25:1-25:29.
-* {Feng19} Jie Feng, Mingyang Zhang, Huandong Wang, Zeyu Yang, Chao Zhang, Yong Li, and Depeng Jin. DPLink: User Identity Linkage via Deep Neural Network From Heterogeneous Mobility Data. Proc. of WWW, 2019. `DPLink, an end-to-end deep learning based framework, to complete the user identity linkage task for heterogeneous mobility data collected from different services with different properties`
-* {Wang19} Weiqing Wang, Hongzhi Yin, Xingzhong Du, Wen Hua, Yongjun Li, and Quoc Viet Hung Nguyen. Online User Representation Learning Across Heterogeneous Social Networks. Proc. of ACM SIGIR, 2019. `propose MV-URL, a multi- view user representation learning model to enhance user modeling by integrating the knowledge from various networks`
-* {Gao21} Yuqi Gao, Jitao Sang, Chengpeng Fu, Zhengjia Wang, Tongwei Ren, Changsheng Xu. Metadata Connector: Exploiting Hashtag and Tag for Cross-OSN Event Search. IEEE Transactions on Multimedia, 2021, 23:510-523. `introduce a novel cross-OSN framework to help integrate these cross-OSN information regarding the same event and provide an immersive experience for information retrieval`
+
+
 
 # User Linkage
 * {Liu14} S. Liu, S. Wang, and et al. HYDRA: Large-scale Social Identity Linkage via Heterogeneous Behavior Modeling. In Proc. of ACM SIGMOD, 2014.
@@ -22,6 +17,8 @@
 * {Cao16} Xuezhi Cao, Yong Yu. BASS: A Bootstrapping Approach for Aligning Heterogenous Social Networks. Proc. of ECML/PKDD, 2016.
 * {Shu16}  Kai Shu, Suhang Wang, Jiliang Tang, Reza Zafarani and Huan Liu. User Identity Linkage across Online Social Networks: A Review. To appear: ACM SIGKDD Explorations Newsletter.
 * {Jain16} Paridhi Jain, Ponnurangam Kumaraguru, Anupam Joshi: Other times, other values: leveraging attribute history to link user profiles across online social networks. Social Netw. Analys. Mining, 2016, 6(1): 85:1-85:16.
+* {Zhong17} Changtao Zhong, Hau-wen Chan, Dmytro Karamshu, Dongwon Lee, Nishanth Sastry. Wearing Many (Social) Hats: How Different are Your Different Social Network Personae? Proc. of AAAI ICWSM, 2017. `different norms on different networks; profile classification; gender and age differences`
+* {Feng19} Jie Feng, Mingyang Zhang, Huandong Wang, Zeyu Yang, Chao Zhang, Yong Li, and Depeng Jin. DPLink: User Identity Linkage via Deep Neural Network From Heterogeneous Mobility Data. Proc. of WWW, 2019. `DPLink, an end-to-end deep learning based framework, to complete the user identity linkage task for heterogeneous mobility data collected from different services with different properties`
 
 # Cross-Site User Behavior Analysis
 * {Zhang17} Peng Zhang, Haiyi Zhu, Tun Lu, Hansu Gu, Wenjian Huang, and Ning Gu. Understanding Relationship Overlapping on Social Network Sites: A Case Study of Weibo and Douban. Proc. ACM Hum.-Comput. Interact., 2017, 1(CSCW), 120:1-120:18.
@@ -35,6 +32,10 @@
 * {Zhang15} Yutao Zhang, Jie Tang, Zhilin Yang, Jian Pei, and Philip S. Yu. COSNET: Connecting Heterogeneous Social Networks with Local and Global Consistency. Proc. of ACM KDD, 2015.
 * {Farahbakhsh16} Reza Farahbakhsh, Ángel Cuevas, Noël Crespi: Characterization of cross-posting activity for professional users across Facebook, Twitter and Google+. Social Netw. Analys. Mining, 2016, 6(1): 33:1-33:14.
 * {Cao16b} Xuezhi Cao, Yong Yu. ASNets : A Benchmark Dataset of Aligned Social Networks for Cross-Platform User Modeling. Proc. of ACM CIKM, 2016. `Aligning the social networks is beneficial for users, service providers and also researchers; Cross-Platform User Modeling; Anonymity-Protecting Strategy; Multi-Network Analysis`
+* {Zhong17} Changtao Zhong, Hau-wen Chan, Dmytro Karamshu, Dongwon Lee, Nishanth Sastry. Wearing Many (Social) Hats: How Different are Your Different Social Network Personae? Proc. of AAAI ICWSM, 2017. `different norms on different networks; profile classification; gender and age differences`
+* {Gong18}  Qingyuan Gong, Yang Chen, Jiyao Hu, Qiang Cao, Pan Hui, Xin Wang. Understanding Cross-Site Linking in Online Social Networks. ACM Transactions on the Web, 2018, 2018, 12(4):25:1-25:29.
+* {Wang19} Weiqing Wang, Hongzhi Yin, Xingzhong Du, Wen Hua, Yongjun Li, and Quoc Viet Hung Nguyen. Online User Representation Learning Across Heterogeneous Social Networks. Proc. of ACM SIGIR, 2019. `propose MV-URL, a multi- view user representation learning model to enhance user modeling by integrating the knowledge from various networks`
+* {Gao21} Yuqi Gao, Jitao Sang, Chengpeng Fu, Zhengjia Wang, Tongwei Ren, Changsheng Xu. Metadata Connector: Exploiting Hashtag and Tag for Cross-OSN Event Search. IEEE Transactions on Multimedia, 2021, 23:510-523. `introduce a novel cross-OSN framework to help integrate these cross-OSN information regarding the same event and provide an immersive experience for information retrieval`
 
 # Prediction
 * {Meo13} Pasquale De Meo, Emilio Ferrara, Fabian Abel, Lora Aroyo, Geert-Jan Houben. Analyzing user behavior across social sharing environments. ACM Transactions on Intelligent Systems and Technology, 2013, 5(1):14:1-14:31.
@@ -44,3 +45,6 @@
 * {Zhu20} Yongchun Zhu, Dongbo Xi, Bowen Song, Fuzhen Zhuang, Shuai Chen, Xi Gu, and Qing He. Modeling Users’ Behavior Sequences with Hierarchical Explainable Network for Cross-domain Fraud Detection. Proceedings of The Web Conference 2020.
 * {Deng14} Zhengyu Deng, Ming Yan, Jitao Sang, Changsheng Xu. Twitter is Faster: Personalized Time-aware Video Recommendation from Twitter to YouTube. ACM Transactions on Multimedia Computing, Communications, and Applications, 2014, 11(2): 31:1-31:23, 2014. `a personalized time-aware video recommendation solution for multimedia sharing platforms (e.g. YouTube) based on cross-platform collaboration from the social textual stream-based platforms (e.g. Twitter)`
 * {Zhong14} Changtao Zhong, Mostafa Salehi, Sunil Shah, Marius Cobzarenco, Nishanth Sastry, and Meeyoung Cha. Social bootstrapping: how pinterest and last.fm social communities benefit by borrowing links from facebook. Proc. of WWW, 2014.
+* {Farseev17} A. Farseev, and T.-S. Chua. Tweet can be Fit: Integrating Data from Wearable Sensors and Multiple Social Networks for Wellness Profile Learning ACM Transactions on Information Systems (TOIS), 2017. 
+* {Farseev17} A. Farseev, I. Samborskii, A. Filchenkov, and T.-S. Chua. Cross-Domain Recommendation via Clustering on Multi-Layer Graphs. Proc. of ACM SIGIR, 2017.
+* {Wang17} Xiang Wang, Xiangnan He, Liqiang Nie, and Tat-Seng Chua. Item Silk Road: Recommending Items from Information Domains to Social Users. Proc. of ACM SIGIR, 2017.
