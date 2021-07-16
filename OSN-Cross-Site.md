@@ -1,14 +1,6 @@
 #CrossOSN linking
 
 
-* {Farseev15} A. Farseev, N. Liqiang, M. Akbari, and T.-S. Chua. Harvesting multiple sources for user profile learning: a Big data study. Proc. of ACM ICMR, 2015.
-* {Zhang15} Yutao Zhang, Jie Tang, Zhilin Yang, Jian Pei, and Philip S. Yu. COSNET: Connecting Heterogeneous Social Networks with Local and Global Consistency. Proc. of ACM KDD, 2015.
-* {Jain16} Paridhi Jain, Ponnurangam Kumaraguru, Anupam Joshi: Other times, other values: leveraging attribute history to link user profiles across online social networks. Social Netw. Analys. Mining, 2016, 6(1): 85:1-85:16.
-* {Farahbakhsh16} Reza Farahbakhsh, Ángel Cuevas, Noël Crespi: Characterization of cross-posting activity for professional users across Facebook, Twitter and Google+. Social Netw. Analys. Mining, 2016, 6(1): 33:1-33:14.
-* {Cao16} Xuezhi Cao, Yong Yu. BASS: A Bootstrapping Approach for Aligning Heterogenous Social Networks. Proc. of ECML/PKDD, 2016.
-* {Shu16}  Kai Shu, Suhang Wang, Jiliang Tang, Reza Zafarani and Huan Liu. User Identity Linkage across Online Social Networks: A Review. To appear: ACM SIGKDD Explorations Newsletter.
-* {Cao16b} Xuezhi Cao, Yong Yu. ASNets : A Benchmark Dataset of Aligned Social Networks for Cross-Platform User Modeling. Proc. of ACM CIKM, 2016. `Aligning the social networks is beneficial for users, service providers and also researchers; Cross-Platform User Modeling; Anonymity-Protecting Strategy; Multi-Network Analysis`
-* {Farseev17} A. Farseev and T.-S. Chua. TweetFit: Fusing Multiple Social Media and Sensor Data for Wellness Profile Learning. Proc. of AAAI, 2017.
 * {Zhong17} Changtao Zhong, Hau-wen Chan, Dmytro Karamshu, Dongwon Lee, Nishanth Sastry. Wearing Many (Social) Hats: How Different are Your Different Social Network Personae? Proc. of AAAI ICWSM, 2017. `different norms on different networks; profile classification; gender and age differences`
 * {Farseev17} A. Farseev, and T.-S. Chua. Tweet can be Fit: Integrating Data from Wearable Sensors and Multiple Social Networks for Wellness Profile Learning ACM Transactions on Information Systems (TOIS), 2017. 
 * {Farseev17} A. Farseev, I. Samborskii, A. Filchenkov, and T.-S. Chua. Cross-Domain Recommendation via Clustering on Multi-Layer Graphs. Proc. of ACM SIGIR, 2017.
@@ -28,6 +20,11 @@
 * {Kong13} Xiangnan Kong, Jiawei Zhang and Philip S. Yu. Inferring Anchor Links across Heterogeneous Social Networks. Proc. of ACM CIKM, 2013. `Mna method can effectively infer the anchor links w.r.t. one-to-one constraint`
 * {Goga15} O. Goga, P. Loiseau, R. Sommer, R. Teixeira, K. Gummadi. On the Reliability of Profile Matching Across Large Online Social Networks. Proc. of ACM KDD, 2015.
 
+* {Cao16} Xuezhi Cao, Yong Yu. BASS: A Bootstrapping Approach for Aligning Heterogenous Social Networks. Proc. of ECML/PKDD, 2016.
+* {Shu16}  Kai Shu, Suhang Wang, Jiliang Tang, Reza Zafarani and Huan Liu. User Identity Linkage across Online Social Networks: A Review. To appear: ACM SIGKDD Explorations Newsletter.
+
+* {Jain16} Paridhi Jain, Ponnurangam Kumaraguru, Anupam Joshi: Other times, other values: leveraging attribute history to link user profiles across online social networks. Social Netw. Analys. Mining, 2016, 6(1): 85:1-85:16.
+
 # Cross-Site User Behavior Analysis
 * {Zhang17} Peng Zhang, Haiyi Zhu, Tun Lu, Hansu Gu, Wenjian Huang, and Ning Gu. Understanding Relationship Overlapping on Social Network Sites: A Case Study of Weibo and Douban. Proc. ACM Hum.-Comput. Interact., 2017, 1(CSCW), 120:1-120:18.
 * {Irani11} Danesh Irani, Steve Webb, Calton Pu, Kang Li. Modeling Unintended Personal-Information Leakage from Multiple Online Social Networks. IEEE Internet Computing, 2011, 15(3): 13-19.
@@ -37,10 +34,18 @@
 * {Ottoni14} Raphael Ottoni, Diego Las Casas, et al. Of Pins and Tweets: Investigating how users behave across image- and text-based social networks. Proc. of AAAI ICWSM, 2014. `Pinterest-Twitter links`
 * {Wang14} P. Wang, W. He, and J. Zhao. A Tale of Three Social Networks: User Activity Comparisons across Facebook, Twitter, and Foursquare. IEEE Internet Computing, 18(2):10–15, 2014.
 
+* {Farseev15} A. Farseev, N. Liqiang, M. Akbari, and T.-S. Chua. Harvesting multiple sources for user profile learning: a Big data study. Proc. of ACM ICMR, 2015.
+* {Zhang15} Yutao Zhang, Jie Tang, Zhilin Yang, Jian Pei, and Philip S. Yu. COSNET: Connecting Heterogeneous Social Networks with Local and Global Consistency. Proc. of ACM KDD, 2015.
+
+* {Farahbakhsh16} Reza Farahbakhsh, Ángel Cuevas, Noël Crespi: Characterization of cross-posting activity for professional users across Facebook, Twitter and Google+. Social Netw. Analys. Mining, 2016, 6(1): 33:1-33:14.
+
+* {Cao16b} Xuezhi Cao, Yong Yu. ASNets : A Benchmark Dataset of Aligned Social Networks for Cross-Platform User Modeling. Proc. of ACM CIKM, 2016. `Aligning the social networks is beneficial for users, service providers and also researchers; Cross-Platform User Modeling; Anonymity-Protecting Strategy; Multi-Network Analysis`
+
 # Prediction
 * {Meo13} Pasquale De Meo, Emilio Ferrara, Fabian Abel, Lora Aroyo, Geert-Jan Houben. Analyzing user behavior across social sharing environments. ACM Transactions on Intelligent Systems and Technology, 2013, 5(1):14:1-14:31.
 * {Venkatadri16} G. Venkatadri, O. Goga, C, Zhong, B.Viswanath, K. Gummadi, N. Sastry. Strengthening Weak Identities through Inter-Domain Trust Transfer. Proc. of WWW, 2016.
 * {Sang18} Jitao Sang, Ming Yan, Changsheng Xu. Understanding Dynamic Cross-OSN Associations for Cold-Start Recommendation. IEEE Transactions on Multimedia, 2018, 20(12):3439-3451. `propose a dynamic association mining framework to connect between different OSNs; learning of a transfer matrix W between different OSNs and continu- ously updating it with time.`
+* {Farseev17} A. Farseev and T.-S. Chua. TweetFit: Fusing Multiple Social Media and Sensor Data for Wellness Profile Learning. Proc. of AAAI, 2017.
 * {Zhu20} Yongchun Zhu, Dongbo Xi, Bowen Song, Fuzhen Zhuang, Shuai Chen, Xi Gu, and Qing He. Modeling Users’ Behavior Sequences with Hierarchical Explainable Network for Cross-domain Fraud Detection. Proceedings of The Web Conference 2020.
 * {Deng14} Zhengyu Deng, Ming Yan, Jitao Sang, Changsheng Xu. Twitter is Faster: Personalized Time-aware Video Recommendation from Twitter to YouTube. ACM Transactions on Multimedia Computing, Communications, and Applications, 2014, 11(2): 31:1-31:23, 2014. `a personalized time-aware video recommendation solution for multimedia sharing platforms (e.g. YouTube) based on cross-platform collaboration from the social textual stream-based platforms (e.g. Twitter)`
 
