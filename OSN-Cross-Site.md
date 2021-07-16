@@ -1,9 +1,6 @@
 #CrossOSN linking
 
 
-* {Kong13} Xiangnan Kong, Jiawei Zhang and Philip S. Yu. Inferring Anchor Links across Heterogeneous Social Networks. Proc. of ACM CIKM, 2013. `Mna method can effectively infer the anchor links w.r.t. one-to-one constraint`
-* {Yuan13} Nicholas Jing Yuan, Fuzheng Zhang, Defu Lian, Kai Zheng, Siyu Yu, Xing Xie. We Know How You Live: Exploring the Spectrum of Urban Lifestyles. Proc. of ACM COSN, 2013. `a tree-structured hierarchy summarizing the living patterns`
-* {Deng14} Zhengyu Deng, Ming Yan, Jitao Sang, Changsheng Xu. Twitter is Faster: Personalized Time-aware Video Recommendation from Twitter to YouTube. ACM Transactions on Multimedia Computing, Communications, and Applications, 2014, 11(2): 31:1-31:23, 2014. `a personalized time-aware video recommendation solution for multimedia sharing platforms (e.g. YouTube) based on cross-platform collaboration from the social textual stream-based platforms (e.g. Twitter)`
 * {Ottoni14} Raphael Ottoni, Diego Las Casas, et al. Of Pins and Tweets: Investigating how users behave across image- and text-based social networks. Proc. of AAAI ICWSM, 2014. `Pinterest-Twitter links`
 * {Wang14} P. Wang, W. He, and J. Zhao. A Tale of Three Social Networks: User Activity Comparisons across Facebook, Twitter, and Foursquare. IEEE Internet Computing, 18(2):10–15, 2014.
 * {Zhong14} Changtao Zhong, Mostafa Salehi, Sunil Shah, Marius Cobzarenco, Nishanth Sastry, and Meeyoung Cha. Social bootstrapping: how pinterest and last.fm social communities benefit by borrowing links from facebook. Proc. of WWW, 2014.
@@ -32,15 +29,18 @@
 * {Chen18} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Xiaofang Zhou. Effective and Efficient User Account Linkage Across Location Based Social Networks. Proc. of ICDE, 2018. `propose a general method to perform user account linkage with location data by considering both effectiveness and efficiency simultaneously`
 * {Jiao19} Yizhu Jiao, Yun Xiong, Jiawei Zhang, Yangyong Zhu. Collective Link Prediction Oriented Network Embedding with Hierarchical Graph Attention. Proc. of ACM CIKM, 2019. `predict both the intra-network social links as well as the inter-network anchor links across multiple aligned social networks`
 * {Zhou20} Fan Zhou, Kunpeng Zhang, Shuying Xie, Xucheng Luo. Learning to Correlate Accounts Across Online Social Networks: An Embedding-Based Approach. INFORMS Journal on Computing, 2020, 32(3):714–729. `correlate accounts with high accuracy by exploiting the semantic information among accounts through random walks`
+* {Kong13} Xiangnan Kong, Jiawei Zhang and Philip S. Yu. Inferring Anchor Links across Heterogeneous Social Networks. Proc. of ACM CIKM, 2013. `Mna method can effectively infer the anchor links w.r.t. one-to-one constraint`
 
 # Cross-Site User Behavior Analysis
 * {Zhang17} Peng Zhang, Haiyi Zhu, Tun Lu, Hansu Gu, Wenjian Huang, and Ning Gu. Understanding Relationship Overlapping on Social Network Sites: A Case Study of Weibo and Douban. Proc. ACM Hum.-Comput. Interact., 2017, 1(CSCW), 120:1-120:18.
 * {Irani11} Danesh Irani, Steve Webb, Calton Pu, Kang Li. Modeling Unintended Personal-Information Leakage from Multiple Online Social Networks. IEEE Internet Computing, 2011, 15(3): 13-19.
 * {Chen12} T. Chen, M. A. Kaafar, and et al. Is More Always Merrier? A Deep Dive Into Online Social Footprints. In Proc. of ACM WOSN, 2012.
 * {Goga13} O. Goga, G. Friedland, and et al. Exploiting Innocuous Activity for Correlating Users Across Sites. In Proc. of WWW, 2013. `a user’s location profile as a histogram that records how often we observe each location in her posts`
+* {Yuan13} Nicholas Jing Yuan, Fuzheng Zhang, Defu Lian, Kai Zheng, Siyu Yu, Xing Xie. We Know How You Live: Exploring the Spectrum of Urban Lifestyles. Proc. of ACM COSN, 2013. `a tree-structured hierarchy summarizing the living patterns`
 
 # Prediction
 * {Meo13} Pasquale De Meo, Emilio Ferrara, Fabian Abel, Lora Aroyo, Geert-Jan Houben. Analyzing user behavior across social sharing environments. ACM Transactions on Intelligent Systems and Technology, 2013, 5(1):14:1-14:31.
 * {Venkatadri16} G. Venkatadri, O. Goga, C, Zhong, B.Viswanath, K. Gummadi, N. Sastry. Strengthening Weak Identities through Inter-Domain Trust Transfer. Proc. of WWW, 2016.
 * {Sang18} Jitao Sang, Ming Yan, Changsheng Xu. Understanding Dynamic Cross-OSN Associations for Cold-Start Recommendation. IEEE Transactions on Multimedia, 2018, 20(12):3439-3451. `propose a dynamic association mining framework to connect between different OSNs; learning of a transfer matrix W between different OSNs and continu- ously updating it with time.`
 * {Zhu20} Yongchun Zhu, Dongbo Xi, Bowen Song, Fuzhen Zhuang, Shuai Chen, Xi Gu, and Qing He. Modeling Users’ Behavior Sequences with Hierarchical Explainable Network for Cross-domain Fraud Detection. Proceedings of The Web Conference 2020.
+* {Deng14} Zhengyu Deng, Ming Yan, Jitao Sang, Changsheng Xu. Twitter is Faster: Personalized Time-aware Video Recommendation from Twitter to YouTube. ACM Transactions on Multimedia Computing, Communications, and Applications, 2014, 11(2): 31:1-31:23, 2014. `a personalized time-aware video recommendation solution for multimedia sharing platforms (e.g. YouTube) based on cross-platform collaboration from the social textual stream-based platforms (e.g. Twitter)`
