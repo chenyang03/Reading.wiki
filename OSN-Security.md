@@ -30,7 +30,7 @@
 * {Zhan18} Qing Zhan and Hang Yin. A loan application fraud detection method based on knowledge graph and neural network. Proc. of the 2nd International Conference on Innovation in Artificial Intelligence (ICIAI), 2018.
 * {Cheng19} Dawei Cheng, Yiyi Zhang, Fangzhou Yang, Yi Tu, Zhibin Niu, and Liqing Zhang. A Dynamic Default Prediction Framework for Networked-guarantee Loans. Proc. of ACM CIKM 2019. `propose a dynamic default prediction framework (DDPF), which preserves temporal network structures and loan behavior sequences in an end-to-end model. In particular, we design a gated recursive and attention mechanism to integrate both the loan behavior and network information.`
 
-#Others
+# Others
 * {Gao10} Hongyu Gao, Jun Hu, Christo Wilson, Zhichun Li, Yan Chen and Ben Y. Zhao. Detecting and Characterizing Social Spam Campaigns. In Proc. of ACM IMC, 2010.
 * {Makridakis10} Andreas Makridakis, Elias Athanasopoulos, Spiros Antonatos, Demetres Antoniades, Sotiris Ioannidis, and Evangelos P. Markatos. Understanding the behavior of malicious applications in social networks. IEEE Network, 2010, 24(5):14-19.
 * {Ghosh12} Saptarshi Ghosh, Bimal Viswanath, et al. Understanding and combating link farming in the twitter social network. Proc. of WWW, 2012. `link farming / social capitalists / top link farmers are not spammers but active contributors`
@@ -45,4 +45,5 @@
 * {Yao17} Yuanshun Yao, Bimal Viswanath, Jenna Cryan, Haitao Zheng and Ben Y. Zhao. Automated Crowdturfing Attacks and Defenses in Online Review Systems. Proc. of ACM CCS, 2017.
 * {Kumar17} S. Kumar, J. Cheng, J. Leskovec, V.S. Subrahmanian. An Army of Me: Sockpuppets in Online Discussion Communities. Proc. of WWW, 2017. `Sockpuppets tend to start fewer discussions, write shorter posts, use more personal pronouns such as "I", and have more clustered ego-networks. Further, pairs of sockpuppets controlled by the same individual are more likely to interact on the same discussion at the same time than pairs of ordinary users`
 * {Zheng18} Haizhong Zheng, Minhui Xue, Hao Lu, Shuang Hao, Haojin Zhu, Xiaohui Liang, Keith Ross. Smoke Screener or Straight Shooter: Detecting Elite Sybil Attacks in User-Review Social Networks. Proc. of NDSS, 2018.
+* {Xu18} Fengli Xu, Guozhen Zhang, Zhilong Chen, Jiaxin Huang, Yong Li, Diyi Yang, Ben Y. Zhao, and Fanchao Meng. Understanding Motivations behind Inaccurate Check-ins. Proc. ACM Hum.-Comput. Interact., 2018, 2(CSCW):Article 188 (November 2018), 22 pages. `conduct a data-driven analysis using an empirical check-in data trace of more than 276,000 users from WeChat Moments, with matching traces of their physical mobility; there are surprisingly high amount of inaccurate check-ins even in the absence of rewards: 43% of total check-ins are inaccurate and 61% of survey participants report they have misrepresented their check-ins`
 
