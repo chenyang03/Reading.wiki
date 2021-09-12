@@ -15,3 +15,4 @@
 * {Aiello17} Luca Maria Aiello, Nicola Barbieri. Evolution of Ego-networks in Social Media with Link Recommendations. Proc. of ACM WSDM, 2017. `evolution of ego-networks is bursty, community-driven, and character- ized by subsequent phases of explosive diameter increase, slight shrinking, and stabilization`
 * {Gu17} Yupeng Gu, Yizhou Sun, Jiaxi Gao. The Co-Evolution Model for Social Network Evolving and Opinion Migration. Proc. of ACM KDD, 2017.
 * {Buß20} Sebastian Buß, Hendrik Molter, Rolf Niedermeier, and Maciej Rymar. Algorithmic Aspects of Temporal Betweenness. Proc. of ACM KDD, 2020.
+* {Shukla20} Kshitij Shukla, Sai Charan Regunta, Sai Harsh Tondomker, and Kishore Kothapalli. Efficient parallel algorithms for betweenness- and closeness-centrality in dynamic graphs. Proc. of ACM ICS, 2020.
