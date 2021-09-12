@@ -29,3 +29,4 @@
 * {Gjoka10} Minas Gjoka, Maciej Kurant, Carter T Butts, Athina Markopoulou. Walking in Facebook: A Case Study of Unbiased Sampling of OSNs. In Proc. of IEEE Infocom, 2010. `MHRW`
 * {Ribeiro10} Bruno Ribeiro and Don Towsley. Estimating and Sampling Graphs with Multidimensional Random Walks. In Proc. of ACM IMC, 2010.
 * {Kurant11} Maciej Kurant, Minas Gjoka, Carter T. Butts, Athina Markopoulou. Walking on a Graph with a Magnifying Glass. In Proc. of ACM SIGMETRICS, 2011.
+* {Gjoka11} Minas Gjoka, Maciej Kurant, Carter T. Butts, Athina Markopoulou. Practical Recommendations on Crawling Online Social Networks. IEEE Journal on Selected Areas in Communications, 2011, 29(9):1872-1892.
