@@ -20,6 +20,7 @@
 * {Cao20} Hancheng Cao, Zhilong Chen,Fengli Xu, Tao Wang, Yujian Xu, Lianglun Zhang, Yong Li. When Your Friends Become Sellers:An Empirical Study of Social Commerce Site Beidian. Proc. of AAAI ICSWM, 2020. `We first analyzed the topological structure of the Beidian platform and highlighted its decentralized nature. We then studied the site’s rapid growth and its growth mechanism via invitation cascade. Finally, we investigated purchasing behav-ior on Beidian, where we focused on user proximity and loyalty, which contributes to the site's high conversion rate`
 # Ego networks
 * {Everett05} Martin Everett, Stephen P. Borgatti. Ego network betweenness. Social Networks, 2005, 27(1):31-38. [PDF](http://www.analytictech.com/borgatti/papers/egobet.pdf)
+* {Hsu20} Bay-Yuan Hsu, Chih-Ya Shen, and Ming-Yi Chang. WMEgo: Willingness Maximization for Ego Network Data Extraction in Online Social Networks. Proc. of ACM CIKM, 2020.
 # Community
 * {Newman06} M. E. J. Newman. Modularity and community structure in networks. PNAS, 2006, 103(23):8577-8582. `modularity`
 * {Yang15} Jaewon Yang and Jure Leskovec. Defining and evaluating network communities based on ground-truth. Knowledge and Information Systems, 2015, 42(1):181-213.
