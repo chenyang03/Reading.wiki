@@ -16,11 +16,12 @@
 * {Zhang15} Jing Zhang, Jie Tang, Cong Ma, Hanghang Tong, Yu Jing, Juanzi Li. Panther: Fast Top-k Similarity Search on Large Networks. Proc. of ACM KDD, 2015. `obtain top-k similar vertices for any vertex in a large network`
 * {Han16} Wentao Han, Xiaowei Zhu, Ziyan Zhu, Wenguang Chen, Weimin Zheng, and Jianguo Lu. A comparative analysis on Weibo and Twitter. Tsinghua Science and Technology, 2016, 21(1):1-16. `Weibo users have a higher diversity index, higher Gini index, but a lower reciprocity and clustering coefficient for most of the nodes`
 * {Leskovec16} Jure Leskovec and Rok Sosič. SNAP: A General-Purpose Network Analysis and Graph-Mining Library. ACM Trans. Intell. Syst. Technol. 8, 1, Article 1 (July 2016), 20 page.
-* {Schocha17} David Schocha, Thomas W. Valente, Ulrik Brandes. Correlations among centrality indices and a class of uniquely ranked graphs. Social Networks, 2017, 50:46-54.
 * {Shin18} Kijung Shin, Tina Eliassi-Rad, Christos Faloutsos. Patterns and anomalies in k-cores of real-world graphs with applications. Knowledge and Information Systems, 2018, 54(3):677-710. `k-cores of real-world graphs` [PDF](https://link.springer.com/article/10.1007/s10115-017-1077-6)
 * {Chen18} Xiaowei Chen, John C.S. Lui. Mining Graphlet Counts in Online Social Networks. ACM Transactions on Knowledge Discovery from Data, 2018, 12(4): Article 41. 
-* {Fan19} Changjun Fan, Li Zeng, Yuhui Ding, Muhao Chen, Yizhou Sun, and Zhong Liu. Learning to Identify High Betweenness Centrality Nodes from Scratch: A Novel Graph Neural Network Approach. Proc. of ACM CIKM, 2019.
 * {Cao20} Hancheng Cao, Zhilong Chen,Fengli Xu, Tao Wang, Yujian Xu, Lianglun Zhang, Yong Li. When Your Friends Become Sellers:An Empirical Study of Social Commerce Site Beidian. Proc. of AAAI ICSWM, 2020. `We first analyzed the topological structure of the Beidian platform and highlighted its decentralized nature. We then studied the site’s rapid growth and its growth mechanism via invitation cascade. Finally, we investigated purchasing behav-ior on Beidian, where we focused on user proximity and loyalty, which contributes to the site's high conversion rate`
+# Centrality
+* {Schocha17} David Schocha, Thomas W. Valente, Ulrik Brandes. Correlations among centrality indices and a class of uniquely ranked graphs. Social Networks, 2017, 50:46-54.
+* {Fan19} Changjun Fan, Li Zeng, Yuhui Ding, Muhao Chen, Yizhou Sun, and Zhong Liu. Learning to Identify High Betweenness Centrality Nodes from Scratch: A Novel Graph Neural Network Approach. Proc. of ACM CIKM, 2019.
 # Ego networks
 * {Everett05} Martin Everett, Stephen P. Borgatti. Ego network betweenness. Social Networks, 2005, 27(1):31-38. [PDF](http://www.analytictech.com/borgatti/papers/egobet.pdf)
 * {Hsu20} Bay-Yuan Hsu, Chih-Ya Shen, and Ming-Yi Chang. WMEgo: Willingness Maximization for Ego Network Data Extraction in Online Social Networks. Proc. of ACM CIKM, 2020.
