@@ -14,3 +14,4 @@
 * {Lo17} C. Lo, J. Cheng, J. Leskovec. Understanding Online Collection Growth Over Time: A Case Study of Pinterest. Proc. of WWW, 2017. `board growth can be characterized by short-term fast-paced sprees of activity, and longer breaks between these sprees | a model that can predict whether a board of a given size will grow past its expected median size`
 * {Aiello17} Luca Maria Aiello, Nicola Barbieri. Evolution of Ego-networks in Social Media with Link Recommendations. Proc. of ACM WSDM, 2017. `evolution of ego-networks is bursty, community-driven, and character- ized by subsequent phases of explosive diameter increase, slight shrinking, and stabilization`
 * {Gu17} Yupeng Gu, Yizhou Sun, Jiaxi Gao. The Co-Evolution Model for Social Network Evolving and Opinion Migration. Proc. of ACM KDD, 2017.
+* {Buß20} Sebastian Buß, Hendrik Molter, Rolf Niedermeier, and Maciej Rymar. Algorithmic Aspects of Temporal Betweenness. Proc. of ACM KDD, 2020.
