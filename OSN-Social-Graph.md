@@ -26,6 +26,7 @@
 # Community
 * {Newman06} M. E. J. Newman. Modularity and community structure in networks. PNAS, 2006, 103(23):8577-8582. `modularity`
 * {Yang15} Jaewon Yang and Jure Leskovec. Defining and evaluating network communities based on ground-truth. Knowledge and Information Systems, 2015, 42(1):181-213.
+* {Ahajjam18} Sara Ahajjam, Mohamed El Haddad, Hassan Badir. A new scalable leader-community detection approach for community detection in social networks. Social Networks, 2018, 54:41-49.
 # Graph Sampling
 * {Gjoka10} Minas Gjoka, Maciej Kurant, Carter T Butts, Athina Markopoulou. Walking in Facebook: A Case Study of Unbiased Sampling of OSNs. In Proc. of IEEE Infocom, 2010. `MHRW`
 * {Ribeiro10} Bruno Ribeiro and Don Towsley. Estimating and Sampling Graphs with Multidimensional Random Walks. In Proc. of ACM IMC, 2010.
