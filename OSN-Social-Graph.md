@@ -21,6 +21,7 @@
 * {Cao20} Hancheng Cao, Zhilong Chen,Fengli Xu, Tao Wang, Yujian Xu, Lianglun Zhang, Yong Li. When Your Friends Become Sellers:An Empirical Study of Social Commerce Site Beidian. Proc. of AAAI ICSWM, 2020. `We first analyzed the topological structure of the Beidian platform and highlighted its decentralized nature. We then studied the site’s rapid growth and its growth mechanism via invitation cascade. Finally, we investigated purchasing behav-ior on Beidian, where we focused on user proximity and loyalty, which contributes to the site's high conversion rate`
 # Centrality
 * {Schocha17} David Schocha, Thomas W. Valente, Ulrik Brandes. Correlations among centrality indices and a class of uniquely ranked graphs. Social Networks, 2017, 50:46-54.
+* {Das18} Kousik Das, Sovan Samanta, Madhumangal Pal. Study on centrality measures in social networks: a survey. Social Network Analysis and Mining, 2018, 8:Article 13.
 * {Fan19} Changjun Fan, Li Zeng, Yuhui Ding, Muhao Chen, Yizhou Sun, and Zhong Liu. Learning to Identify High Betweenness Centrality Nodes from Scratch: A Novel Graph Neural Network Approach. Proc. of ACM CIKM, 2019.
 # Ego networks
 * {Everett05} Martin Everett, Stephen P. Borgatti. Ego network betweenness. Social Networks, 2005, 27(1):31-38. [PDF](http://www.analytictech.com/borgatti/papers/egobet.pdf)
