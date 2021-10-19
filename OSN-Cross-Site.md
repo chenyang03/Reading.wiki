@@ -1,20 +1,14 @@
 #CrossOSN linking
 
 
-
-
-
-
 # User Linkage
-
-
 
 * {Kong13} Xiangnan Kong, Jiawei Zhang and Philip S. Yu. Inferring Anchor Links across Heterogeneous Social Networks. Proc. of ACM CIKM, 2013. `Mna method can effectively infer the anchor links w.r.t. one-to-one constraint`
 * {Liu14} S. Liu, S. Wang, and et al. HYDRA: Large-scale Social Identity Linkage via Heterogeneous Behavior Modeling. In Proc. of ACM SIGMOD, 2014.
 * {Goga15} O. Goga, P. Loiseau, R. Sommer, R. Teixeira, K. Gummadi. On the Reliability of Profile Matching Across Large Online Social Networks. Proc. of ACM KDD, 2015.
 * {Riederer16} Christopher Riederer, Yunsung Kim, Augustin Chaintreau, Nitish Korula, and Silvio Lattanzi. Linking Users Across Domains with Location Data: Theory and Validation. Proc. of WWW, 2016. `link accounts of the same user across datasets using just location data`
 * {Cao16} Xuezhi Cao, Yong Yu. BASS: A Bootstrapping Approach for Aligning Heterogenous Social Networks. Proc. of ECML/PKDD, 2016.
-* {Shu16}  Kai Shu, Suhang Wang, Jiliang Tang, Reza Zafarani and Huan Liu. User Identity Linkage across Online Social Networks: A Review. To appear: ACM SIGKDD Explorations Newsletter.
+* {Shu16} Kai Shu, Suhang Wang, Jiliang Tang, Reza Zafarani and Huan Liu. User Identity Linkage across Online Social Networks: A Review. To appear: ACM SIGKDD Explorations Newsletter.
 * {Jain16} Paridhi Jain, Ponnurangam Kumaraguru, Anupam Joshi: Other times, other values: leveraging attribute history to link user profiles across online social networks. Social Netw. Analys. Mining, 2016, 6(1): 85:1-85:16.
 * {Zhong17} Changtao Zhong, Hau-wen Chan, Dmytro Karamshu, Dongwon Lee, Nishanth Sastry. Wearing Many (Social) Hats: How Different are Your Different Social Network Personae? Proc. of AAAI ICWSM, 2017. `different norms on different networks; profile classification; gender and age differences`
 * {Chen17} Wei Chen, Hongzhi Yin, Weiqing Wang, Lei Zhao, Wen Hua, and Xiaofang Zhou. Exploiting Spatio-Temporal User Behaviors for User Linkage. Proc. of ACM CIKM, 2017. `exploit the spatio-temporal behaviors in a continuous way to achieve user linkage`
@@ -22,10 +16,8 @@
 * {Feng19} Jie Feng, Mingyang Zhang, Huandong Wang, Zeyu Yang, Chao Zhang, Yong Li, and Depeng Jin. DPLink: User Identity Linkage via Deep Neural Network From Heterogeneous Mobility Data. Proc. of WWW, 2019. `DPLink, an end-to-end deep learning based framework, to complete the user identity linkage task for heterogeneous mobility data collected from different services with different properties`
 * {Jiao19} Yizhu Jiao, Yun Xiong, Jiawei Zhang, Yangyong Zhu. Collective Link Prediction Oriented Network Embedding with Hierarchical Graph Attention. Proc. of ACM CIKM, 2019. `predict both the intra-network social links as well as the inter-network anchor links across multiple aligned social networks`
 * {Zhou20} Fan Zhou, Kunpeng Zhang, Shuying Xie, Xucheng Luo. Learning to Correlate Accounts Across Online Social Networks: An Embedding-Based Approach. INFORMS Journal on Computing, 2020, 32(3):714–729. `correlate accounts with high accuracy by exploiting the semantic information among accounts through random walks`
-* {} Chen, Hongxu, Yin, Hongzhi, Sun, Xiangguo, Chen, Tong, Gabrys, Bogdan and Musial, Katarzyna. Multi-level graph convolutional networks for cross-platform Anchor Link Prediction. ACM SIGKDD International Conference on Knowledge Discovery & Data Mining, Virtual Event, CA, United States, 23-27 August 2020. New York, NY, United States: Association for Computing Machinery. doi: 10.1145/3394486.3403201 
-
-
-
+* {Chen20} Chen, Hongxu, Yin, Hongzhi, Sun, Xiangguo, Chen, Tong, Gabrys, Bogdan and Musial, Katarzyna. Multi-level graph convolutional networks for cross-platform Anchor Link Prediction. ACM SIGKDD International Conference on Knowledge Discovery & Data Mining, Virtual Event, CA, United States, 23-27 August 2020. New York, NY, United States: Association for Computing Machinery. doi: 10.1145/3394486.3403201 
+* {Li21} Yongjun Li, Wenli Ji, Xing Gao, Yao Deng, Wei Dong, Dongxu Li. Matching user accounts with spatio-temporal awareness across social networks. Information Sciences, 2021, 570:1-15.
 
 
 # Cross-Site User Behavior Analysis
