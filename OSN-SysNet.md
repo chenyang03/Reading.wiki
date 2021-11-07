@@ -1,1 +1,1 @@
-* {Yang20} Juncheng Yang, Yao Yue, K. V. Rashmi. A large scale analysis of hundreds of in-memory cache clusters at Twitter. Proc. of USENIX OSDI, 2020. [[PDF](https://www.usenix.org/system/files/osdi20-yang.pdf)]
+* {Yang20} Juncheng Yang, Yao Yue, K. V. Rashmi. A large scale analysis of hundreds of in-memory cache clusters at Twitter. Proc. of USENIX OSDI, 2020. [[PDF](https://www.usenix.org/system/files/osdi20-yang.pdf)] ``significantly further the understanding of real-world cache workloads by collecting production traces from 153 in-memory cache clusters at Twitter``
