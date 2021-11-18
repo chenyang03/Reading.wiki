@@ -23,3 +23,5 @@
 * {Gao20} Xin Gao, Jar-Der Luo, Kunhao Yang et al. Predicting Tie Strength of Chinese Guanxi by Using Big Data of Social Networks. Journal of Social Computing, 2020, 1(1): 40-52.
 * {Tang20} Xianfeng Tang, Yozen Liu, Neil Shah, Xiaolin Shi, Prasenjit Mitra, and Suhang Wang. Knowing your FATE: Friendship, Action and Temporal Explanations for User Engagement Prediction on Social Apps. Proc. of ACM KDD, 2020. `design an end-to-end neural framework, FATE, which incorporates three key factors that we identify to influence user engagement, namely friendships, user actions, and temporal dynamics
 to achieve explainable engagement predictions`
+# Cross-Site Prediction
+* {Bai17} Bai, T., Dou, HJ., Zhao, W.X. et al. An Experimental Study of Text Representation Methods for Cross-Site Purchase Preference Prediction Using the Social Text Data. Journal of Computer Science and Technology, 2017, 32:828–842. `focus on a specific task on cross-site information sharing, i.e., leveraging the text posted by a user on the social media platform (termed as social text) to infer his/her purchase preference of product categories on an e-commerce platform | Weibo=>JD` 
