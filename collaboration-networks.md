@@ -1,0 +1,1 @@
+* {Guimerà05} Guimerà R, Uzzi B, Spiro J, Amaral LA. Team assembly mechanisms determine collaboration network structure and team performance. Science, 2005, 308(5722):697-702. 
