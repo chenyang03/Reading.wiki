@@ -1,1 +1,2 @@
 * {Moody04} James Moody. The Structure of a Social Science Collaboration Network: Disciplinary Cohesion from 1963 to 1999. American Sociological Review, 2004, 69(2):213-238. [PDF](https://worldpece.org/sites/default/files/artifacts/media/pdf/000312240406900204.pdf) 
+* {Guan16} JianCheng Guan, KaiRui Zuo, KaiHua Chen, Richard C.M.Yam. Does country-level R&D efficiency benefit from the collaboration network structure? Research Policy, 2016, 45(4):770-784.
