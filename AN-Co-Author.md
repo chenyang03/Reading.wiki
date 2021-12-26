@@ -1,0 +1,1 @@
+* {Moody04} James Moody. The Structure of a Social Science Collaboration Network: Disciplinary Cohesion from 1963 to 1999. American Sociological Review, 2004, 69(2):213-238. [PDF](https://worldpece.org/sites/default/files/artifacts/media/pdf/000312240406900204.pdf) 
