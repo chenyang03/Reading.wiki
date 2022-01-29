@@ -23,6 +23,7 @@
 # Deep Learning
 * {Li19} Ao Li, Zhou Qin, Runshi Liu, Yiqun Yang, Dong Li. Spam Review Detection with Graph Convolutional Networks. Proc. of ACM CIKM, 2019. `GCN-based heterogeneous graph spam detection algorithm which works on a bipartite graph with edge attributes at Xianyu`
 * {Xia19} Zenghua Xia, Chang Liu, Neil Zhenqiang Gong, Qi Li, Yong Cui, Dawn Song. Characterizing and Detecting Malicious Accounts in Privacy-Centric Mobile Social Networks: A Case Study. Proc. of KDD, 2019. `We observe that both methods produce similar accuracy, but CNN delivers better runtime performance` [PDF](http://people.duke.edu/~zg70/papers/kdd19.pdf)
+* {Xu21} Teng Xu, Gerard Goossen, Huseyin Kerem Cevahir, Sara Khodeir, Yingyezhe Jin, Frank Li, Shawn Shan, Sagar Patel, David Freeman, and Paul Pearce. Deep Entity Classification: Abusive Account Detection for Online Social Networks. Proc. of USENIX Security Symposium, 2021. [PDF](https://frankli.ece.gatech.edu/papers/fb_dec_usenix2021.pdf)
 
 #Deep Learning (App/relevant)
 * {Liu18} Ziqi Liu, Chaochao Chen, Xinxing Yang, Jun Zhou, Xiaolong Li, and Le Song. Heterogeneous Graph Neural Networks for Malicious Account Detection. Proc. of ACM CIKM, 2018. `malicious account detection in Alipay; account-device graphs`
