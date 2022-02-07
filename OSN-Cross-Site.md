@@ -19,6 +19,7 @@
 Knowledge-Based Systems, 2020, 209:106435. [[PDF](https://www.sciencedirect.com/science/article/pii/S0950705120305645)] `we first conduct an empirical study to investigate the characteristics of users' content sharing practices in cross-site context, based on which we propose a more reliable cross-site UGC model named CrossSite-LDA (C-LDA)`
 * {Chen20} Chen, Hongxu, Yin, Hongzhi, Sun, Xiangguo, Chen, Tong, Gabrys, Bogdan and Musial, Katarzyna. Multi-level graph convolutional networks for cross-platform Anchor Link Prediction. ACM SIGKDD International Conference on Knowledge Discovery & Data Mining, Virtual Event, CA, United States, 23-27 August 2020. New York, NY, United States: Association for Computing Machinery. doi: 10.1145/3394486.3403201 
 * {Li21} Yongjun Li, Wenli Ji, Xing Gao, Yao Deng, Wei Dong, Dongxu Li. Matching user accounts with spatio-temporal awareness across social networks. Information Sciences, 2021, 570:1-15.
+* {Liang21} Zhehan Liang, Yu Rong, Chenxin Li, Yunlong Zhang, Yue Huang, Tingyang Xu, Xinghao Ding, and Junzhou Huang. Unsupervised Large-Scale Social Network Alignment via Cross Network Embedding. Proc. of ACM CIKM, 2021.
 
 
 # Cross-Site User Behavior Analysis
