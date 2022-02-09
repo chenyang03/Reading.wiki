@@ -16,4 +16,5 @@
 * {Linder14} Linder, R., Snodgrass, C., and Kerne, A. Everyday Ideation: All of My Ideas Are On Pinterest, Proc. CHI 2014. `interview-based study`
 * {Ma17} Xiao Ma, Jeff Hancock, Kenneth Lim Mingjie, and Mor Naaman. Self-disclosure and Perceived Trustworthiness of Airbnb Host Profiles. Proc. of ACM CSCW, 2017.
 * {Wang17} Haoyu Wang, Zhe Liu, Yao Guo, Xiangqun Chen, Miao Zhang, Guoai Xu, Jason Hong. An Explorative Study of the Mobile App Ecosystem from App Developers’ Perspective. Proc. of WWW, 2017.
+* {Eichstaedt18} Johannes C. Eichstaedt, Robert J. Smith, Raina M. Merchant, Lyle H. Ungar, Patrick Crutchley, Daniel Preoţiuc-Pietro, David A. Asch, H. Andrew Schwartz. Facebook language predicts depression in medical records. Proceedings of the National Academy of Sciences, 2018, 115(44):11203-11208. `the content shared by consenting users on Facebook can predict a future occurrence of depression in their medical records`
 
