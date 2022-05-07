@@ -12,3 +12,5 @@
 * {El-khatib14} Yehia El-khatib, Gareth Tyson, Michael Welzl. Can SPDY really make the web faster? Proc. of IFIP Networking, 2014.
 * {Sharma14} Abhigyan Sharma, Xiaozheng Tie, Hardeep Uppal, Arun Venkataramani, David Westbrook, Aditya Yadav. A Global Name Service For A Highly Mobile Internet. Proc. of ACM SIGCOMM, 2014.
 * {Nikravesh15} Ashkan Nikravesh, Hongyi Yao, Shichang Xu, David Choffnes, Z. Morley Mao. Mobilyzer: An Open Platform for Controllable Mobile Network Measurements. Proc. of ACM MobiSys, 2015.
+* {Kosek22} Mike Kosek, Hendrik Cech, Vaibhav Bajpai, Jörg Ott. Exploring Proxying QUIC and HTTP/3 for Satellite Communication. Proc. of IFIP Networking, 2022.
+
