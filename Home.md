@@ -21,6 +21,7 @@
 * [[Survey-based User Behavior Studies]]
 * [[General: Deep Learning Methods]]
 * [[General: Deep Learning Applications]]
+* [[General: Federated Learning Applications|FL-APP]]
 * [[Mobile Computing: Mobile Social Networks|MC-MSN]]
 * [[Mobile Computing: Mobile Cloud|MC-Mobile-Cloud]]
 * [[Mobile Computing: Mobility and Networking|MC-Mobile-Networking]]
