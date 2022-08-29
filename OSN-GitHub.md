@@ -24,3 +24,4 @@
 * {Vasilescu15} Bogdan Vasilescu,Yue Yu,Huaimin Wang,Premkumar Devanbu,Vladimir Filkov. Quality and Productivity Outcomes Relating to Continuous Integration in GitHub. Proc. of ESEC/FSE, 2015.
 * {Hilton16} Michael Hilton, Timothy Tunnell, Kai Huang, Darko Marinov, Danny Dig. Usage, costs, and benefits of continuous integration in open-source projects. Proc. of IEEE/ACM ASE, 2016.
 * {Zhao17} Yangyang Zhao, Alexander Serebrenik, Yuming Zhou, Vladimir Filkov, Bogdan Vasilescu. The impact of continuous integration on other software development practices: A large-scale empirical study. Proc. of IEEE/ACM ASE, 2017.
+* {Widder19} David Gray Widder, Michael Hilton, Christian Kästner, and Bogdan Vasilescu. A conceptual replication of continuous integration pain points in the context of Travis CI. Proc. of ESEC/FSE, 2019.
