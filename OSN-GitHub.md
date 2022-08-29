@@ -3,7 +3,6 @@
 * {Lima14} Antonio Lima, Luca Rossi, Mirco Musolesi. Coding Together at Scale: GitHub as a Collaborative Social Network. Proc. of AAAI ICWSM, 2014.
 * {Tsay14} Jason Tsay, Laura Dabbish, James Herbsleb. Influence of Social and Technical Factors for Evaluating Contribution in GitHub. Proc. of ICSE, 2014. `project managers made use of information signaling both good technical contribution practices for a pull request and the strength of the social connection between the submitter and project manager when evaluating pull requests`
 * {Tsay14} Jason Tsay, Laura Dabbish, James Herbsleb. Let's Talk About It: Evaluating Contributions through Discussion in GitHub. Proc. of ACM FSE, 2014. `how developers in open work environments evaluate and discuss pull requests`
-* {Vasilescu15} Bogdan Vasilescu,Yue Yu,Huaimin Wang,Premkumar Devanbu,Vladimir Filkov. Quality and Productivity Outcomes Relating to Continuous Integration in GitHub. Proc. of ESEC/FSE, 2015.
 * {Gousios16} Georgios Gousios, Margaret-Anne Storey, Alberto Bacchelli. Work Practices and Challenges in Pull-Based Development: The Contributor’s Perspective. Proc. of ICSE, 2016.
 * {Steinmacher18} Igor Steinmacher, Gustavo Pinto, Igor Scaliante Wiese, Marco Aurélio Gerosa. Almost there: a study on quasi-contributors in open source software projects. Proc. of ICSE, 2018. ``quasi-contributors``
 * {Claes18} Maëlick Claes, Mika V. Mäntylä, Miikka Kuutila, Bram Adams. Do Programmers Work at Night or During the Weekend? Proc. of ICSE, 2018. `the first large-scale study of software engineers' working hours by investigating the time stamps of commit activities of 86 large open source software projects`
@@ -22,5 +21,6 @@
 * {Golzadeh21} Mehdi Golzadeh, Alexandre Decan, Damien Legay, Tom Mens. A ground-truth dataset and classification model for detecting bots in GitHub issue and PR comments. Journal of Systems and Software, 2021, 175:110911.
 * {Xiao22} W. Xiao, H. He, W. Xu, X. Tan, J. Dong and M. Zhou. Recommending Good First Issues in GitHub OSS Projects. Proc. of IEEE/ACM ICSE, 2022. `propose RecGFI, an effective practical approach for the recommendation of good first issues to newcomers, which can be used to relieve maintainers’ burden and help newcomers onboard`
 # CI
+* {Vasilescu15} Bogdan Vasilescu,Yue Yu,Huaimin Wang,Premkumar Devanbu,Vladimir Filkov. Quality and Productivity Outcomes Relating to Continuous Integration in GitHub. Proc. of ESEC/FSE, 2015.
 * {Hilton16} Michael Hilton, Timothy Tunnell, Kai Huang, Darko Marinov, Danny Dig. Usage, costs, and benefits of continuous integration in open-source projects. Proc. of IEEE/ACM ASE, 2016.
 * {Zhao17} Yangyang Zhao, Alexander Serebrenik, Yuming Zhou, Vladimir Filkov, Bogdan Vasilescu. The impact of continuous integration on other software development practices: A large-scale empirical study. Proc. of IEEE/ACM ASE, 2017.
