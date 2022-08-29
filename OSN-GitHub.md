@@ -21,3 +21,6 @@
 * {Bao21} Lingfeng Bao, Xin Xia, David Lo and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE Transactions on Software Engineering, 2021, 47(6):1277-1298. `effectively predict newcomers in OSS projects to be LTCs based on their activity data that is collected from Github`
 * {Golzadeh21} Mehdi Golzadeh, Alexandre Decan, Damien Legay, Tom Mens. A ground-truth dataset and classification model for detecting bots in GitHub issue and PR comments. Journal of Systems and Software, 2021, 175:110911.
 * {Xiao22} W. Xiao, H. He, W. Xu, X. Tan, J. Dong and M. Zhou. Recommending Good First Issues in GitHub OSS Projects. Proc. of IEEE/ACM ICSE, 2022. `propose RecGFI, an effective practical approach for the recommendation of good first issues to newcomers, which can be used to relieve maintainers’ burden and help newcomers onboard`
+#CI
+* {Hilton16} M. Hilton, T. Tunnell, K. Huang, D. Marinov and D. Dig. Usage, costs, and benefits of continuous integration in open-source projects. Proc. of IEEE/ACM ASE, 2016.
+* {Zhao17} Y. Zhao, A. Serebrenik, Y. Zhou, V. Filkov and B. Vasilescu, "The impact of continuous integration on other software development practices: A large-scale empirical study. Proc. of IEEE/ACM ASE, 2017.
