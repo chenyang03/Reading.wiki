@@ -5,4 +5,4 @@
 # FL Applications
 * {Feng20} Jie Feng, Can Rong, Funing Sun, Diansheng Guo, and Yong Li. PMF: A Privacy-preserving Human Mobility Prediction Framework via Federated Learning. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol., 2020, 4(1):Article 10.
 * {Ouyang21} Xiaomin Ouyang, Zhiyuan Xie, Jiayu Zhou, Jianwei Huang, Guoliang Xing. ClusterFL: A Similarity-Aware Federated Learning System for Human Activity Recognition. Proc. of ACM MobiSys, 2021.
-
+* {Pfitzner21} Bjarne Pfitzner, Nico Steckhan, and Bert Arnrich. Federated Learning in a Medical Context: A Systematic Literature Review. ACM Trans. Internet Technol., 2021, 21, 2, Article 50 (June 2021).
