@@ -1,6 +1,7 @@
 # FL Systems
 * {Lu20} Y. Lu, X. Huang, K. Zhang, S. Maharjan and Y. Zhang, "Blockchain Empowered Asynchronous Federated Learning for Secure Data Sharing in Internet of Vehicles," in IEEE Transactions on Vehicular Technology, vol. 69, no. 4, pp. 4298-4311, April 2020
 * {Damaskinos22} Georgios Damaskinos, Rachid Guerraoui, Anne-Marie Kermarrec, Vlad Nitu, Rhicheek Patra, and Francois Taiani. FLeet: Online Federated Learning via Staleness Awareness and Performance Prediction. ACM Trans. Intell. Syst. Technol., 2022, 13(5):Article 79.
+* {Lai22} Fan Lai, Yinwei Dai, Sanjay S. Singapuram, Jiachen Liu, Xiangfeng Zhu, Harsha V. Madhyastha, Mosharaf Chowdhury. FedScale: Benchmarking Model and System Performance of Federated Learning at Scale. Proc. of ICML, 2022. `FedScale, a federated learning (FL) benchmarking suite with realistic datasets and a scalable runtime to enable reproducible FL research`
 * {Ottun23} Abdul-Rasheed Ottun, Pramod C. Mane, Zhigang Yin, Souvik Paul, Mohan Liyanage, Jason Pridmore, Aaron Yi Ding, Rajesh Sharma, Petteri Nurmi, Huber Flores. Social-aware Federated Learning: Challenges and Opportunities in Collaborative Data Training. IEEE Internet Computing, 2023. `contribute social-aware federated learning as a solution to boost the contributions of individuals by allowing outsourcing tasks to social connections`
 
 # FL Applications
