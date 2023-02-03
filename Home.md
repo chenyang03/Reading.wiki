@@ -29,6 +29,7 @@
 * [[Mobile Computing: Security and Privacy|MC-Sec-Privacy]]
 * [[Mobile Computing: Human Mobility Models|MC-Mobile-Models]]
 * [[Mobile Computing: Smart Cities|MC-Smart-Cities]]
+* [[Mobile Computing: Metaverse|MC-Meta]]
 * [[Computer Networks: AI for Networking]]
 * [[Sharing economy: Airbnb, Ofo, Mobike...|SE]]
 * [[Academic Network: Connecting the Authors |AN-Co-Author]]
