@@ -1,5 +1,6 @@
 # Metaverse
 
+* {Liang11} Ke Liang, Roger Zimmermann, and Wei Tsang Ooi. Peer-assisted texture streaming in metaverses. Proc. of ACM MM, 2011. `a peer-assisted texture streaming architecture to minimize the server bandwidth consumption without degrading the end-user satisfaction`
 * {Cheng22} Ruizhi Cheng, Nan Wu, Matteo Varvello, Songqing Chen, and Bo Han. Are we ready for metaverse? a measurement study of social virtual reality platforms. Proc. of ACM IMC, 2022.
 * {Sykownik22} Philipp Sykownik, Divine Maloney, Guo Freeman, and Maic Masuch. Something Personal from the Metaverse: Goals, Topics, and Contextual Factors of Self-Disclosure in Commercial Social VR. Proc. of ACM CHI, 2022.
 * {Chen22} Bing-Jyue Chen and De-Nian Yang. User Recommendation in Social Metaverse with VR. Proc. of ACM CIKM, 2022.
