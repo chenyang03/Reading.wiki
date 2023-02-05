@@ -12,8 +12,8 @@
 * {El-khatib14} Yehia El-khatib, Gareth Tyson, Michael Welzl. Can SPDY really make the web faster? Proc. of IFIP Networking, 2014.
 * {Sharma14} Abhigyan Sharma, Xiaozheng Tie, Hardeep Uppal, Arun Venkataramani, David Westbrook, Aditya Yadav. A Global Name Service For A Highly Mobile Internet. Proc. of ACM SIGCOMM, 2014.
 * {Nikravesh15} Ashkan Nikravesh, Hongyi Yao, Shichang Xu, David Choffnes, Z. Morley Mao. Mobilyzer: An Open Platform for Controllable Mobile Network Measurements. Proc. of ACM MobiSys, 2015.
-* {Balanuta20} Artur Balanuta, Nuno Pereira, Swarun Kumar, Swarun Kumar. A Cloud-Optimized Link Layer for Low-Power Wide-Area Networks. Proc. of ACM MobiSys, 2020. `present an approach called Opportunistic Packet
-Recovery (OPR) that targets the most likely corrupt bits across a set of packets that suffered failed CRCs at multiple LoRa LP-WAN base-stations`
+* {Balanuta20} Artur Balanuta, Nuno Pereira, Swarun Kumar, Swarun Kumar. A Cloud-Optimized Link Layer for Low-Power Wide-Area Networks. Proc. of ACM MobiSys, 2020. `present an approach called Opportunistic Packet Recovery (OPR) that targets the most likely corrupt bits across a set of packets that suffered failed CRCs at multiple LoRa LP-WAN base-stations`
+* {Galisteo20} Ander Galisteo, Ambuj Varshney, Domenico Giustiniano. Two to Tango: Hybrid Light and Backscatter Networks for Next Billion Devices. Proc. of ACM MobiSys, 2020. `a novel LiFi-RF communication system that addresses some of the fundamental roadblocks that impede the vision of battery-free communication`
 * {Chen22} Tuochao Chen, Justin Chan and Shyamnath Gollako. Underwater Messaging Using Mobile Devices. Proc. of ACM SIGCOMM, 2022. `we design a communication system that in real-time adapts to differences in frequency responses across mobile devices, changes in multipath and noise levels at different locations and dynamic channel changes due to mobility`
 * {Kosek22} Mike Kosek, Hendrik Cech, Vaibhav Bajpai, Jörg Ott. Exploring Proxying QUIC and HTTP/3 for Satellite Communication. Proc. of IFIP Networking, 2022.
 
