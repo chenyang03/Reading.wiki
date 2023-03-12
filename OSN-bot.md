@@ -18,3 +18,4 @@
 * {Feng21} Shangbin Feng, Herun Wan, Ningnan Wang, Jundong Li, Minnan Luo. SATAR: A Self-supervised Approach to Twitter Account Representation Learning and its Application in Bot Detection. Proc. of ACM CIKM, 2021.
 * {Feng22} Shangbin Feng, Zhaoxuan Tan, Rui Li, Minnan Luo. Heterogeneity-aware Twitter Bot Detection with Relational Graph Transformers. Proc. of AAAI, 2022. [[PDF](https://www.aaai.org/AAAI22Papers/AAAI-7549.FengS.pdf)]
 * {Feng22} [[Twibot22 Dataset]](https://twibot22.github.io/)
+* {Arin23} Efe Arin, Mucahid Kutlu. Deep Learning Based Social Bot Detection on Twitter. To appear: IEEE Transactions on Information Forensics and Security.
