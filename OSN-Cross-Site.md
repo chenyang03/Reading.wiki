@@ -51,3 +51,4 @@ Knowledge-Based Systems, 2020, 209:106435. [[PDF](https://www.sciencedirect.com/
 * {Farseev17} A. Farseev, and T.-S. Chua. Tweet can be Fit: Integrating Data from Wearable Sensors and Multiple Social Networks for Wellness Profile Learning ACM Transactions on Information Systems (TOIS), 2017. 
 * {Farseev17} A. Farseev, I. Samborskii, A. Filchenkov, and T.-S. Chua. Cross-Domain Recommendation via Clustering on Multi-Layer Graphs. Proc. of ACM SIGIR, 2017.
 * {Wang17} Xiang Wang, Xiangnan He, Liqiang Nie, and Tat-Seng Chua. Item Silk Road: Recommending Items from Information Domains to Social Users. Proc. of ACM SIGIR, 2017.
+* {Li23} Xinhang Li, Zhaopeng Qiu, Jiacheng Jiang, Yong Zhang, Chunxiao Xing, and Xian Wu. Conditional Cross-Platform User Engagement Prediction. To appear: ACM Trans. Inf. Syst. `a new task: estimating the user engagement score of a media on one platform given its popularity on other platform`
