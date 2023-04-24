@@ -31,6 +31,7 @@
 * [[Mobile Computing: Smart Cities|MC-Smart-Cities]]
 * [[Mobile Computing: Metaverse|MC-Meta]]
 * [[Computer Networks: AI for Networking]]
+* [[Computer Networks: IPFS]]
 * [[Sharing economy: Airbnb, Ofo, Mobike...|SE]]
 * [[Academic Network: Connecting the Authors |AN-Co-Author]]
 * [[Human Behavior & Prediction|behavior-prediction]]
