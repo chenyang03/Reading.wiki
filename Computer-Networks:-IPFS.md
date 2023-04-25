@@ -5,3 +5,5 @@
 ## Measurement
 * {Henningsen20} Sebastian Henningsen, Martin Florian, Sebastian Rust, Björn Scheuermann. Mapping the Interplanetary Filesystem. Proc. of IFIP Networking, 2020.
 * {Trautwein22} Dennis Trautwein, Aravindh Raman, Gareth Tyson, Ignacio Castro, Will Scott, Moritz Schubotz, Bela Gipp, and Yiannis Psaras. Design and evaluation of IPFS: a storage layer for the decentralized web. Proc. of ACM SIGCOMM, 2022.
+* {Prünster22} Bernd Prünster, Alexander Marsalek, Thomas Zefferer. Total Eclipse of the Heart – Disrupting the InterPlanetary File System. Proc. of USENIX Security, 2022.
+
