@@ -4,6 +4,7 @@
 * {Monteiro22} João Monteiro, Pedro Ákos Costa, João Leitão, Alfonso De la Rocha, Yiannis Psaras. Enriching Kademlia by Partitioning. Proc. of ICDCS Workshops, 2022.
 
 ## Measurement
+* {Shen19} Jiajie Shen, Yi Li, Yangfan Zhou, and Xin Wang. Understanding I/O Performance of IPFS Storage: A Client's Perspective. Proc. of IWQoS, 2019.
 * {Henningsen20a} Sebastian Henningsen, Martin Florian, Sebastian Rust, Björn Scheuermann. Mapping the Interplanetary Filesystem. Proc. of IFIP Networking, 2020.
 * {Henningsen20b} Sebastian Henningsen, Sebastian Rust, Martin Florian, Björn Scheuermann. Crawling the IPFS Network. Proc. of IFIP Networking, 2020.
 * {Lajam21} Omar Abdullah Lajam and Tarek Ahmed Helmy. Performance Evaluation of IPFS in Private Networks. Proc. of DSDE, 2021.
