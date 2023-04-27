@@ -1,4 +1,4 @@
-## DHT
+## KAD DHT
 * {Falkner07} Jarret Falkner, Michael Piatek, John P. John, Arvind Krishnamurthy, and Thomas Anderson. Profiling a million user DHT. Proc. of ACM IMC, 2007.
 * {Steiner09} Moritz Steiner, Taoufik En-Najjary, Ernst W. Biersack. Long Term Study of Peer Behavior in the kad DHT. IEEE/ACM Transactions on Networking, 2009, 17(5):1371-1384.
 * {Monteiro22} João Monteiro, Pedro Ákos Costa, João Leitão, Alfonso De la Rocha, Yiannis Psaras. Enriching Kademlia by Partitioning. Proc. of ICDCS Workshops, 2022.
