@@ -12,4 +12,5 @@
 
 ## Review
 * {Doan22} Trinh Viet Doan, Yiannis Psaras, Jörg Ott, Vaibhav Bajpai. Toward Decentralized Cloud Storage With IPFS: Opportunities, Challenges, and Future Considerations. IEEE Internet Computing, 2022, 26(6):7-15.
+* {Daniel22} Erik Daniel and Florian Tschorsch. IPFS and Friends: A Qualitative Comparison of Next Generation Peer-to-Peer Data Networks. IEEE Communications Surveys & Tutorials, 2022, 24(1):31-52.
 
