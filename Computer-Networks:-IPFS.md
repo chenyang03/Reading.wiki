@@ -4,8 +4,12 @@
 * {Monteiro22} João Monteiro, Pedro Ákos Costa, João Leitão, Alfonso De la Rocha, Yiannis Psaras. Enriching Kademlia by Partitioning. Proc. of ICDCS Workshops, 2022.
 
 ## Measurement
-* {Henningsen20} Sebastian Henningsen, Martin Florian, Sebastian Rust, Björn Scheuermann. Mapping the Interplanetary Filesystem. Proc. of IFIP Networking, 2020.
+* {Henningsen20a} Sebastian Henningsen, Martin Florian, Sebastian Rust, Björn Scheuermann. Mapping the Interplanetary Filesystem. Proc. of IFIP Networking, 2020.
+* {Henningsen20b} Sebastian Henningsen, Sebastian Rust, Martin Florian, Björn Scheuermann. Crawling the IPFS Network. Proc. of IFIP Networking, 2020.
 * {Lajam21} Omar Abdullah Lajam and Tarek Ahmed Helmy. Performance Evaluation of IPFS in Private Networks. Proc. of DSDE, 2021.
 * {Trautwein22} Dennis Trautwein, Aravindh Raman, Gareth Tyson, Ignacio Castro, Will Scott, Moritz Schubotz, Bela Gipp, and Yiannis Psaras. Design and evaluation of IPFS: a storage layer for the decentralized web. Proc. of ACM SIGCOMM, 2022.
 * {Prünster22} Bernd Prünster, Alexander Marsalek, Thomas Zefferer. Total Eclipse of the Heart – Disrupting the InterPlanetary File System. Proc. of USENIX Security, 2022.
+
+## Review
+* {Doan22} Trinh Viet Doan, Yiannis Psaras, Jörg Ott, Vaibhav Bajpai. Toward Decentralized Cloud Storage With IPFS: Opportunities, Challenges, and Future Considerations. IEEE Internet Computing, 2022, 26(6):7-15.
 
