@@ -10,6 +10,7 @@
 * {Lajam21} Omar Abdullah Lajam and Tarek Ahmed Helmy. Performance Evaluation of IPFS in Private Networks. Proc. of DSDE, 2021.
 * {Trautwein22} Dennis Trautwein, Aravindh Raman, Gareth Tyson, Ignacio Castro, Will Scott, Moritz Schubotz, Bela Gipp, and Yiannis Psaras. Design and evaluation of IPFS: a storage layer for the decentralized web. Proc. of ACM SIGCOMM, 2022.
 * {Prünster22} Bernd Prünster, Alexander Marsalek, Thomas Zefferer. Total Eclipse of the Heart – Disrupting the InterPlanetary File System. Proc. of USENIX Security, 2022.
+* {Daniel22} Erik Daniel, Florian Tschorsch. Passively Measuring IPFS Churn and Network Size. Proc. of IEEE ICDCS Workshops, 2022. 
 
 ## Review
 * {Doan22} Trinh Viet Doan, Yiannis Psaras, Jörg Ott, Vaibhav Bajpai. Toward Decentralized Cloud Storage With IPFS: Opportunities, Challenges, and Future Considerations. IEEE Internet Computing, 2022, 26(6):7-15.
