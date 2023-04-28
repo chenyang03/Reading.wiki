@@ -10,6 +10,7 @@
 * {Lajam21} Omar Abdullah Lajam and Tarek Ahmed Helmy. Performance Evaluation of IPFS in Private Networks. Proc. of DSDE, 2021.
 * {Trautwein22} Dennis Trautwein, Aravindh Raman, Gareth Tyson, Ignacio Castro, Will Scott, Moritz Schubotz, Bela Gipp, and Yiannis Psaras. Design and evaluation of IPFS: a storage layer for the decentralized web. Proc. of ACM SIGCOMM, 2022. `reveal presence in more than 2700 Autonomous Systems and 152 countries, the majority of which operate outside large central cloud providers like Amazon or Azure`
 * {Prünster22} Bernd Prünster, Alexander Marsalek, Thomas Zefferer. Total Eclipse of the Heart – Disrupting the InterPlanetary File System. Proc. of USENIX Security, 2022.
+* {Balduf22} Leonhard Balduf, Sebastian Henningsen, Martin Florian, Sebastian Rust, Björn Scheuermann. Monitoring Data Requests in Decentralized Data Storage Systems: A Case Study of IPFS. Proc. of IEEE ICDCS, 2022. `present a passive monitoring methodology that exploits this design for obtaining data requests from a significant and upscalable portion of nodes`
 * {Daniel22} Erik Daniel, Florian Tschorsch. Passively Measuring IPFS Churn and Network Size. Proc. of IEEE ICDCS Workshops, 2022. `passive measurement study of the IPFS network, investigating peer dynamics and curiosities of the network`
 
 ## Review
