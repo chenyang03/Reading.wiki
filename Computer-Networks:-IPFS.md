@@ -14,6 +14,9 @@
 * {Balduf22} Leonhard Balduf, Sebastian Henningsen, Martin Florian, Sebastian Rust, Björn Scheuermann. Monitoring Data Requests in Decentralized Data Storage Systems: A Case Study of IPFS. Proc. of IEEE ICDCS, 2022. `present a passive monitoring methodology that exploits this design for obtaining data requests from a significant and upscalable portion of nodes`
 * {Daniel22} Erik Daniel, Florian Tschorsch. Passively Measuring IPFS Churn and Network Size. Proc. of IEEE ICDCS Workshops, 2022. `passive measurement study of the IPFS network, investigating peer dynamics and curiosities of the network`
 
+##Applications
+* {Li22} Wenjuan Li, Weizhi Meng. BCTrustFrame: Enhancing Trust Management via Blockchain and IPFS in 6G Era. IEEE Network, 2022, 36(4):120-125. `discuss the challenges of deploying trust-based intrusion detection in 6G, and design BCTrustFrame, a framework of blockchain-based trust management with IPFS, which aims to enhance the effectiveness of trust evaluation via the collaboration of blockchain and IPFS technology`
+
 ## Review
 * {Doan22} Trinh Viet Doan, Yiannis Psaras, Jörg Ott, Vaibhav Bajpai. Toward Decentralized Cloud Storage With IPFS: Opportunities, Challenges, and Future Considerations. IEEE Internet Computing, 2022, 26(6):7-15.
 * {Daniel22} Erik Daniel and Florian Tschorsch. IPFS and Friends: A Qualitative Comparison of Next Generation Peer-to-Peer Data Networks. IEEE Communications Surveys & Tutorials, 2022, 24(1):31-52.
