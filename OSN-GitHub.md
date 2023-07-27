@@ -1,5 +1,6 @@
 # GitHub
 
+# Behavior
 * {Lima14} Antonio Lima, Luca Rossi, Mirco Musolesi. Coding Together at Scale: GitHub as a Collaborative Social Network. Proc. of AAAI ICWSM, 2014.
 * {Tsay14} Jason Tsay, Laura Dabbish, James Herbsleb. Influence of Social and Technical Factors for Evaluating Contribution in GitHub. Proc. of ICSE, 2014. `project managers made use of information signaling both good technical contribution practices for a pull request and the strength of the social connection between the submitter and project manager when evaluating pull requests`
 * {Tsay14} Jason Tsay, Laura Dabbish, James Herbsleb. Let's Talk About It: Evaluating Contributions through Discussion in GitHub. Proc. of ACM FSE, 2014. `how developers in open work environments evaluate and discuss pull requests`
@@ -17,6 +18,7 @@
 * {Tan20} Xin Tan, Minghui Zhou, Zeyu Sun. A First Look at Good First Issues on GitHub. Proc. of ESEC/FSE, 2020. `Newcomer onboarding is an important but challenging question in open source projects and our work enables a better understanding of GFI mechanism and its problems, as well as highlights ways in improving them`
 * {Shao20} Huajie Shao, Dachun Sun, Jiahao Wu, Zecheng Zhang, Aston Zhang, Shuochao Yao, Shengzhong Liu, Tianshi Wang, Chao Zhang, and Tarek Abdelzaher. Paper2repo: GitHub Repository Recommendation for Academic Papers. Proc. of WWW, 2020. `describe a novel item-item cross-platform recommender system, paper2repo, that recommends relevant repositories on GitHub that match a given paper in an academic search system such as Microsoft Academic`
 * {Zhang21} Jiayun Zhang, Yang Chen, Qingyuan Gong, Aaron Yi Ding, Yu Xiao, Xin Wang, Pan Hui. Understanding the Working Time of Developers in IT Companies in China and the United States. IEEE Software, 2021, 38(2):96-106.
+# Prediction
 * {Bao21} Lingfeng Bao, Xin Xia, David Lo and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE Transactions on Software Engineering, 2021, 47(6):1277-1298. `effectively predict newcomers in OSS projects to be LTCs based on their activity data that is collected from Github`
 * {Golzadeh21} Mehdi Golzadeh, Alexandre Decan, Damien Legay, Tom Mens. A ground-truth dataset and classification model for detecting bots in GitHub issue and PR comments. Journal of Systems and Software, 2021, 175:110911.
 * {Xiao22} W. Xiao, H. He, W. Xu, X. Tan, J. Dong and M. Zhou. Recommending Good First Issues in GitHub OSS Projects. Proc. of IEEE/ACM ICSE, 2022. `propose RecGFI, an effective practical approach for the recommendation of good first issues to newcomers, which can be used to relieve maintainers’ burden and help newcomers onboard`
