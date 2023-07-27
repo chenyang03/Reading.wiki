@@ -19,6 +19,7 @@
 * {Zhang21} Jiayun Zhang, Yang Chen, Qingyuan Gong, Aaron Yi Ding, Yu Xiao, Xin Wang, Pan Hui. Understanding the Working Time of Developers in IT Companies in China and the United States. IEEE Software, 2021, 38(2):96-106.
 # Prediction
 * {Han19} Junxiao Han, Shuiguang Deng, Xin Xia, Dongjing Wang and Jianwei Yin. Characterization and Prediction of Popular Projects on GitHub. Proc. of IEEE COMPSAC, 2019. `A random forest classifier is built based on these features to identify popular GitHub projects`
+* {Coelho20} Jailton Coelho, Marco Tulio Valente, Luciano Milen, Luciana L. Silva. Is this GitHub project maintained? Measuring the level of maintenance activity of open-source projects. Information and Software Technology, 2020, 122:106274.
 * {Golzadeh21} Mehdi Golzadeh, Alexandre Decan, Damien Legay, Tom Mens. A ground-truth dataset and classification model for detecting bots in GitHub issue and PR comments. Journal of Systems and Software, 2021, 175:110911.
 * {Bao21} Lingfeng Bao, Xin Xia, David Lo and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE Transactions on Software Engineering, 2021, 47(6):1277-1298. `effectively predict newcomers in OSS projects to be LTCs based on their activity data that is collected from Github`
 * {Golzadeh21} Mehdi Golzadeh, Alexandre Decan, Damien Legay, Tom Mens. A ground-truth dataset and classification model for detecting bots in GitHub issue and PR comments. Journal of Systems and Software, 2021, 175:110911.
