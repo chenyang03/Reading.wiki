@@ -17,3 +17,4 @@
 * {Bine22} Lailla M. S. Bine, Azzedine Boukerche, Linnyer B. Ruiz, and Antonio A. F. Loureiro. Leveraging Urban Computing with the Internet of Drones. IEEE Internet of Things Magazine, 2022, 5(1):160-165.
 * {Wölk23} Fabian Wölk, Tingting Yuan, Krisztina Kis-Katos, Xiaoming Fu. A temporal–spatial analysis on the socioeconomic development of rural villages in Thailand and Vietnam based on satellite image data. Computer Communications, 2023, 203:146-162, Elsevier.
 * {Zheng23} Yu Zheng, Yuming Lin, Liang Zhao, Tinghai Wu, Depeng Jin, Yong Li. Spatial Planning of Urban Communities via Deep Reinforcement Learning. Nature Computational Science, 2023, 3:748-762. 
+* {Yabe23} Takahiro Yabe, Bernardo García Bulle Bueno, Xiaowen Dong, Alex Pentland, Esteban Moro. Behavioral changes during the COVID-19 pandemic decreased income diversity of urban encounters. Nature Communications, 2023, 14:2310.
