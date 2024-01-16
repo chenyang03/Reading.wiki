@@ -20,6 +20,8 @@
 ## Applications
 * {Li22} Wenjuan Li, Weizhi Meng. BCTrustFrame: Enhancing Trust Management via Blockchain and IPFS in 6G Era. IEEE Network, 2022, 36(4):120-125. `discuss the challenges of deploying trust-based intrusion detection in 6G, and design BCTrustFrame, a framework of blockchain-based trust management with IPFS, which aims to enhance the effectiveness of trust evaluation via the collaboration of blockchain and IPFS technology`
 * {Li23} Ying Li, Yaxin Yu, Xingwei Wang. Three-tier Storage Framework Based on TBchain and IPFS for Protecting IoT Security and Privacy. To appear: ACM Transactions on Internet Technology. `the IoT framework based on TBchain and IPFS realizes the user’s access control right to personal data by verifying in advance to ensure the confidentiality and security of shared data, and improves the security and privacy of IoT data and transactions`
+* {Balduf23} Leonhard Balduf, Maciej Korczyński, Onur Ascigil, Navin Keizer, George Pavlou, Björn Scheuermann, Michał Król. The Cloud Strikes Back: Investigating the Decentralization of IPFS. Proc. of ACM IMC, 2023.
+
 
 ## Review
 * {Doan22} Trinh Viet Doan, Yiannis Psaras, Jörg Ott, Vaibhav Bajpai. Toward Decentralized Cloud Storage With IPFS: Opportunities, Challenges, and Future Considerations. IEEE Internet Computing, 2022, 26(6):7-15.
