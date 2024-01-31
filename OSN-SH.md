@@ -1,6 +1,7 @@
 # Structural Hole Theory & Metrics
 * {Kleinberg08} Jon Kleinberg, Siddharth Suri, Éva Tardos, Tom Wexler. Strategic Network Formation with Structural Holes. Proc. of ACM EC, 2008.
 * {Burt13} Ronald S. Burt, Martin Kilduff, and Stefano Tasselli. Social Network Analysis: Foundations and Frontiers on Advantage. Annual Review of Psychology, 2013, 64:527-547.
+* {Li16} Ping Li, Xian Sun, Kai Zhang, Jie Zhang, Juergen Kurths. Role of structural holes in containing spreading processes. Physical Review E, 2016, 93:032312. ` Based on the distribution of the structural hole numbers associated with each node, we propose a simple yet effective approach for choosing the most influential nodes to immunize in containing the spreading processes`
 * {Everett20} Martin G. Everett, Stephen P. Borgatti. Unpacking Burt’s constraint measure. Social Networks, 2020, 62:50-57.
 # Structural Hole Spanner Discovery
 * {Lou13} Tiancheng Lou and Jie Tang. Mining Structural Hole Spanners Through Information Diffusion in Social Networks. Proc. of WWW, 2013. `1% of Twitter users who span structural holes control 25% of the information diffusion on Twitter` [[Code](https://www.aminer.cn/structural-hole)]
