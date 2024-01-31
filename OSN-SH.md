@@ -40,7 +40,7 @@
 
 # Miscellaneous
 * {Huang15} Hong Huang, Jie Tang, Lu Liu, JarDer Luo, Xiaoming Fu. Triadic Closure Pattern Analysis and Prediction in Social Networks. IEEE Transactions on Knowledge and Data Engineering, 2015, 27(12):3374-3389. `Structural hole spanner is eager to close an open triad for more social resources  (>10×higher than that of three ordinary users). On the other hand, they are also reluctant to have two disconnected friends to be linked together.`
-* Yaojing Wang, Yuan Yao, Hanghang Tong, Feng Xu, and Jian Lu. Auditing Network Embedding: An Edge Influence Based Approach. IEEE Transactions on Knowledge and Data Engineering, 2022, 34(11):5211-5224. `the structural hole is perhaps the most indicative property for high edge influence; the structural hole property has a relatively large impact on the learned embeddings for skip-gram model, i.e., when a few such edges are deleted, the performance of the learned emebddings would significantly decrease`
+* {Wang22} Yaojing Wang, Yuan Yao, Hanghang Tong, Feng Xu, and Jian Lu. Auditing Network Embedding: An Edge Influence Based Approach. IEEE Transactions on Knowledge and Data Engineering, 2022, 34(11):5211-5224. `the structural hole is perhaps the most indicative property for high edge influence; the structural hole property has a relatively large impact on the learned embeddings for skip-gram model, i.e., when a few such edges are deleted, the performance of the learned emebddings would significantly decrease`
 
 # Links
 [[ego networks]](https://faculty.ucr.edu/~hanneman/nettext/C9_Ego_networks.html#holes)
