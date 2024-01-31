@@ -3,6 +3,8 @@
 * {Burt13} Ronald S. Burt, Martin Kilduff, and Stefano Tasselli. Social Network Analysis: Foundations and Frontiers on Advantage. Annual Review of Psychology, 2013, 64:527-547.
 * {Li16} Ping Li, Xian Sun, Kai Zhang, Jie Zhang, Juergen Kurths. Role of structural holes in containing spreading processes. Physical Review E, 2016, 93:032312. `Based on the distribution of the structural hole numbers associated with each node, we propose a simple yet effective approach for choosing the most influential nodes to immunize in containing the spreading processes`
 * {Everett20} Martin G. Everett, Stephen P. Borgatti. Unpacking Burt’s constraint measure. Social Networks, 2020, 62:50-57.
+* {Chen24} Bo Chen, Panling Jiang, Zhengtao Xiang, Xiue Gao, and Yufeng Chen. Novel Approach to Edge Importance Ranking: Balancing Network Structure and Transmission Performance. To appear: IEEE Systems Journal. ``the novel edge importance ranking method based on the combination of the improved
+structure hole and information entropy is proposed``
 # Structural Hole Spanner Discovery
 * {Lou13} Tiancheng Lou and Jie Tang. Mining Structural Hole Spanners Through Information Diffusion in Social Networks. Proc. of WWW, 2013. `1% of Twitter users who span structural holes control 25% of the information diffusion on Twitter` [[Code](https://www.aminer.cn/structural-hole)]
 * {Rezvani15} Mojtaba Rezvani, Weifa Liang, Wenzheng Xu, Chengfei Liu. Identifying Top-k Structural Hole Spanners in Large-Scale Social Networks. Proc. of ACM CIKM, 2015. `consider the structural hole spanners problem as a set of vertices whose removal will result in the maximum increase on the mean distance of the network`
