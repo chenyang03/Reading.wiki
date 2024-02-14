@@ -34,3 +34,4 @@
 
 ## Influence-Based Prediction 
 * {Liu20} Haobing Liu, Yanmin Zhu, Tianzi Zang, Jiadi Yu, Haibin Cai. Jointly Modeling Individual Student Behaviors and Social Influence for Prediction Tasks. Proc. of ACM CIKM, 2020. `propose a general deep neural network which can jointly model student heterogeneous daily behaviors generated from digital footprints and social influence to deal with prediction tasks`
+* {Wang20} Hongyang Wang, Qingfei Meng, Ju Fan, Yuchen Li, Laizhong Cui, Xiaoman Zhao, Chong Peng, Gong Chen, Xiaoyong Du. Social Influence Does Matter: User Action Prediction for In-Feed Advertising. Proc. of AAAI, 2020. `introduces an end-to-end approach that leverages social influence for action prediction, and focuses on addressing the high sparsity challenge for in-feed ads`
