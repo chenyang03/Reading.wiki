@@ -29,5 +29,5 @@
 * {Qiu18} Jiezhong Qiu, Jian Tang, Hao Ma, Yuxiao Dong, Kuansan Wang, and Jie Tang. DeepInf: Social Influence Prediction with Deep Learning. Proc. of ACM KDD, 2018. `DeepInf takes a user’s local network as the input to a graph neural network for learning her latent social representation`
 * {Cao20} Qi Cao, Huawei Shen, Jinhua Gao, Bingzheng Wei, Xueqi Cheng. Popularity Prediction on Social Platforms with Coupled Graph Neural Networks. Proc. of ACM WSDM, 2020. `propose a novel method, namely CoupledGNN, which uses two coupled graph neural networks to capture the interplay between node activation states and the spread of influence`
 
-##Influence-Based Prediction 
+## Influence-Based Prediction 
 * {Liu20} Haobing Liu, Yanmin Zhu, Tianzi Zang, Jiadi Yu, Haibin Cai. Jointly Modeling Individual Student Behaviors and Social Influence for Prediction Tasks. Proc. of ACM CIKM, 2020. `propose a general deep neural network which can jointly model student heterogeneous daily behaviors generated from digital footprints and social influence to deal with prediction tasks`
