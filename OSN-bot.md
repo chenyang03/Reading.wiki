@@ -1,6 +1,9 @@
-# Bot Behavior 
+# Bot Overview
 * {Ferrara16} Emilio Ferrara, Onur Varol, Clayton Davis, Filippo Menczer, Alessandro Flammini. The Rise of Social Bots. Communications of the ACM, July 2016, Vol. 59 No. 7, Pages 96-104. `Today’s social bots are sophisticated and sometimes menacing. Indeed, their presence can endanger online ecosystems as well as our society`
 * {Salge17} Carolina Alves de Lima Salge and Nicholas Berente. Is that social bot behaving unethically? Commun. ACM, 2017, 60(9):29–31.
+* {Abulaish20} Muhammad Abulaish, Mohd Fazi. Socialbots: Impacts, Threat-Dimensions, and Defense Challenges. IEEE Technology and Society Magazine, 2020, 39(3):52-61. `Socialbots are program-controlled online social network profiles that imitate human behavior to camouflage their identity and project themselves as human beings`
+
+# Bot Behavior
 * {Varol17} Onur Varol, Emilio Ferrara, Clayton A. Davis, Filippo Menczer, Alessandro Flammini. Online Human-Bot Interactions: Detection, Estimation, and Characterization. Proc. of AAAI ICWSM, 2017. `simple bots tend to interactwith bots that exhibit more human-like behaviors`
 * {Schuchard19} Ross Schuchard, Andrew T. Crooks, Anthony Stefanidis and Arie Croitoru. Bot stamina: examining the influence and staying power of bots in online social networks. Appl Netw Sci, 2019, 4:Article 55. `employ a methodological framework that aggregates and fuses data from multiple global Twitter conversations with an available bot detection platform and ultimately classifies the relative importance and persistence of social bots in online social networks (OSNs)`
 * {Kim20} Taewan Kim, Mintra Ruensuk, and Hwajung Hong. 2020. In Helping a Vulnerable Bot, You Help Yourself: Designing a Social Bot as a Care-Receiver to Promote Mental Health and Reduce Stigma. Proc. of ACM CHI, 2020. `proposed a Facebook-based social bot displaying depressive symptoms and disclosing vulnerable experiences that allows users to practice providing reactions online`
