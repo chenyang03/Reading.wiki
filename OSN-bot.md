@@ -6,6 +6,10 @@
 * {Kim20} Taewan Kim, Mintra Ruensuk, and Hwajung Hong. 2020. In Helping a Vulnerable Bot, You Help Yourself: Designing a Social Bot as a Care-Receiver to Promote Mental Health and Reduce Stigma. Proc. of ACM CHI, 2020. `proposed a Facebook-based social bot displaying depressive symptoms and disclosing vulnerable experiences that allows users to practice providing reactions online`
 * {Iacopo20} Pozzana Iacopo, Ferrara Emilio. Measuring Bot and Human Behavioral Dynamics. Frontiers in Physics, 2020, 8:Article 125. `study the behavioral dynamics that bots exhibit over the course of an activity session, and highlight if and how these differ from human activity signatures`
 * {Wischnewski21} Magdalena Wischnewski, Rebecca Bernemann, Thao Ngo, and Nicole Krämer. 2021. Disagree? You Must be a Bot! How Beliefs Shape Twitter Profile Perceptions. Proc. of ACM CHI, 2021. `Accounts that are opinion-incongruent are evaluated as relatively more bot-like than accounts that are opinion-congruent`
+* {Le22} Thai Le, Long Tran-Thanh, and Dongwon Lee. Socialbots on Fire: Modeling Adversarial Behaviors of Socialbots via Multi-Agent Hierarchical
+Reinforcement Learning. Proc. of WWW, 2022. `we successfully demonstrate that indeed it is possible for adversaries to exploit computational
+learning mechanism such as reinforcement learning (RL) to maximize the influence of socialbots while avoiding being detected`
+* {Na23} Seung Ho Na, Sumin Cho, and Seungwon Shin. Evolving Bots: The New Generation of Comment Bots and their Underlying Scam Campaigns in YouTube. Proc. of ACM IMC, 2023. `presents a pioneering investigation into a novel form of scam advertising method on YouTube, termed "social scam bots" (SSBs). These bots have evolved to emulate benign user behavior by posting comments and engaging with other users, oftentimes appearing prominently among the top rated comment`
 
 # Bot detection
 * {Cresci19} Stefano Cresci, Marinella Petrocchi, Angelo Spognardi, Stefano Tognazzi. Better Safe Than Sorry: An Adversarial Approach to Improve Social Bot Detection. Proc. of ACM WebSci, 2019. `manipulate generationsof Twitter social bots, to obtain - and study - their possible future evolutions, with the aim of eventually deriving more effective detection techniques`
@@ -18,4 +22,6 @@
 * {Feng21} Shangbin Feng, Herun Wan, Ningnan Wang, Jundong Li, Minnan Luo. SATAR: A Self-supervised Approach to Twitter Account Representation Learning and its Application in Bot Detection. Proc. of ACM CIKM, 2021.
 * {Feng22} Shangbin Feng, Zhaoxuan Tan, Rui Li, Minnan Luo. Heterogeneity-aware Twitter Bot Detection with Relational Graph Transformers. Proc. of AAAI, 2022. [[PDF](https://www.aaai.org/AAAI22Papers/AAAI-7549.FengS.pdf)]
 * {Feng22} [[Twibot22 Dataset]](https://twibot22.github.io/)
+* {Zhou23} Ming Zhou, Dan Zhang, Yuandong Wang, Yangli-ao Geng, and Jie Tang. Detecting Social Bot on the Fly using Contrastive Learning. Proc. of ACM CIKM, 2023. `propose a Contrastive Learning-driven Social Bot Detection framework (CBD)`
+* {Li23} Shilong Li, Boyu Qiao, Kun Li, Qianqian Lu, Meng Lin, and Wei Zhou. Multi-modal Social Bot Detection: Learning Homophilic and Heterophilic Connections Adaptively. Proc. of ACM MM, 2023. `propose a multi-modal social bot detection method with learning homophilic and heterophilic connections adaptively (BothH for short)` 
 * {Arin23} Efe Arin, Mucahid Kutlu. Deep Learning Based Social Bot Detection on Twitter. To appear: IEEE Transactions on Information Forensics and Security.
