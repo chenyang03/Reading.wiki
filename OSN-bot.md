@@ -2,6 +2,7 @@
 * {Ferrara16} Emilio Ferrara, Onur Varol, Clayton Davis, Filippo Menczer, Alessandro Flammini. The Rise of Social Bots. Communications of the ACM, July 2016, Vol. 59 No. 7, Pages 96-104. `Today’s social bots are sophisticated and sometimes menacing. Indeed, their presence can endanger online ecosystems as well as our society`
 * {Salge17} Carolina Alves de Lima Salge and Nicholas Berente. Is that social bot behaving unethically? Commun. ACM, 2017, 60(9):29–31.
 * {Abulaish20} Muhammad Abulaish, Mohd Fazi. Socialbots: Impacts, Threat-Dimensions, and Defense Challenges. IEEE Technology and Society Magazine, 2020, 39(3):52-61. `Socialbots are program-controlled online social network profiles that imitate human behavior to camouflage their identity and project themselves as human beings`
+* {Kaund22} Tuja Khaund, Baris Kirdemir, Nitin Agarwal, Huan Liu, and Fred Morstatter. Social Bots and Their Coordination During Online Campaigns: A Survey. IEEE Transactions on Computational Social Systems, 2022, 9(2):530-545. `presents a detailed survey of social bots, their types and behaviors, and how they impact social media, identification algorithms, and their coordination strategies in OSNs`
 
 # Bot Behavior
 * {Varol17} Onur Varol, Emilio Ferrara, Clayton A. Davis, Filippo Menczer, Alessandro Flammini. Online Human-Bot Interactions: Detection, Estimation, and Characterization. Proc. of AAAI ICWSM, 2017. `simple bots tend to interactwith bots that exhibit more human-like behaviors`
