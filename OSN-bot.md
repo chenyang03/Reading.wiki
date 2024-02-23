@@ -18,6 +18,7 @@
 * {Na23} Seung Ho Na, Sumin Cho, and Seungwon Shin. Evolving Bots: The New Generation of Comment Bots and their Underlying Scam Campaigns in YouTube. Proc. of ACM IMC, 2023. `presents a pioneering investigation into a novel form of scam advertising method on YouTube, termed "social scam bots" (SSBs). These bots have evolved to emulate benign user behavior by posting comments and engaging with other users, oftentimes appearing prominently among the top rated comment`
 
 # Bot detection
+* {Beskow19} David M. Beskow, Kathleen M. Carley. Its all in a name: detecting and labeling bots by their name. Computational and Mathematical Organization Theory, 2019, 25:24–35
 * {Cresci19} Stefano Cresci, Marinella Petrocchi, Angelo Spognardi, Stefano Tognazzi. Better Safe Than Sorry: An Adversarial Approach to Improve Social Bot Detection. Proc. of ACM WebSci, 2019. `manipulate generationsof Twitter social bots, to obtain - and study - their possible future evolutions, with the aim of eventually deriving more effective detection techniques`
 * {Yao20} Tianjun Yao, Qing Li, Shangsong Liang, and Yadong Zhu. 2020. BotSpot: A Hybrid Learning Framework to Uncover Bot Install Fraud in Mobile Advertising. Proc. of ACM CIKM, 2020.
 * {Yang20} Kai-Cheng Yang, Onur Varol, Pik-Mai Hui, Filippo Menczer. Scalable and Generalizable Social Bot Detection through Data Selection. Proc. of AAAI, 2020. `propose a frameworkthat uses minimal account metadata, enabling efficient analy-sis that scales up to handle the full stream of public tweets ofTwitter in real time`
