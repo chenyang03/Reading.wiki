@@ -44,4 +44,4 @@ bots and legitimate users with high accuracy. The method learns a joint represen
 
 
 # Bot detection (unsupervised)
-* {Giorgi21} Salvatore Giorgi, Lyle H. Ungar, H. Andrew Schwartz. Characterizing Social Spambots by their Human Traits. Proc. of ACL/IJCNLP (Findings), 2021.
+* {Giorgi21} Salvatore Giorgi, Lyle H. Ungar, H. Andrew Schwartz. Characterizing Social Spambots by their Human Traits. Proc. of ACL/IJCNLP (Findings), 2021. `even an unsupervised clustering using the same 17 attributes could yield nearly as accurate of social bot identification (F1 = 0:925).`
