@@ -6,6 +6,7 @@
 
 # Bot Behavior
 * {Varol17} Onur Varol, Emilio Ferrara, Clayton A. Davis, Filippo Menczer, Alessandro Flammini. Online Human-Bot Interactions: Detection, Estimation, and Characterization. Proc. of AAAI ICWSM, 2017. `simple bots tend to interactwith bots that exhibit more human-like behaviors`
+* {Chavoshi17} Nikan Chavoshi, Hossein Hamooni, Abdullah Mueen. Temporal Patterns in Bot Activities. Proc. of WWW, 2017. `perform temporal pattern mining on bot activities in Twitter`
 * {Stella18} Massimo Stella, Emilio Ferrara, and Manlio De Domenico. Bots increase exposure to negative and inflammatory content in online social systems. Proceedings of the National Academy of Sciences, 2018, 115(49):12435-12440.
 * {Kim20} Taewan Kim, Mintra Ruensuk, and Hwajung Hong. 2020. In Helping a Vulnerable Bot, You Help Yourself: Designing a Social Bot as a Care-Receiver to Promote Mental Health and Reduce Stigma. Proc. of ACM CHI, 2020. `proposed a Facebook-based social bot displaying depressive symptoms and disclosing vulnerable experiences that allows users to practice providing reactions online`
 * {Iacopo20} Pozzana Iacopo, Ferrara Emilio. Measuring Bot and Human Behavioral Dynamics. Frontiers in Physics, 2020, 8:Article 125. `study the behavioral dynamics that bots exhibit over the course of an activity session, and highlight if and how these differ from human activity signatures`
