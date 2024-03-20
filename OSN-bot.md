@@ -59,3 +59,7 @@
 * {Pastor-Galindo22} Javier Pastor-Galindo, Félix Gómez Mármol, Gregorio Martínez Pérez. Profiling users and bots in Twitter through social media analysis. Information Sciences, 2022, 613:161–183. `profile groups of users and bots of Twitter from seven perspectives; semi-automated accounts would be more threatening than fully automated ones`
 * {Chang22} Ho-Chun Herbert Chang, Emilio Ferrara. Comparative analysis of social bots and humans during the COVID-19 pandemic. Journal of Computational Social Science, 2022, 5:1409–1425. `compares the behavior of humans and bots politically and semantically during the pandemic`
 * {Bruno22} Matteo Bruno, Renaud Lambiotte, Fabio Saracco. Brexit and bots: characterizing the behaviour of automated accounts on Twitter during the UK election. EPJ Data Science, 2022, 11:Article number: 17.
+
+# Dataset
+* [Fox8-23 Dataset](https://zenodo.org/records/8035290)
+* [IU Bot Repository](https://botometer.osome.iu.edu/bot-repository/datasets.html)
