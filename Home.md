@@ -18,6 +18,7 @@
 * [[Online Social Networks: Structural Hole|OSN-SH]]
 * [[Online Social Networks: Social Science Theory|OSN-SP]]
 * [[Online Social Networks: Bot|OSN-bot]]
+* [[Online Social Networks: Interdisciplinary|OSN-interdisciplinary]]
 * [[Survey-based User Behavior Studies]]
 * [[General: Deep Learning Methods]]
 * [[General: Deep Learning Applications]]
