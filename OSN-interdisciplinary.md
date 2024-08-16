@@ -3,3 +3,4 @@
 * {Chetty22a} Raj Chetty, Matthew O. Jackson, Theresa Kuchler, et al. Social capital I: measurement and associations with economic mobility. Nature 608, 108–121 (2022).
 * {Chetty22b} Raj Chetty, Matthew O. Jackson, Theresa Kuchler, et al. Social capital II: determinants of economic connectedness. Nature 608, 122–134 (2022).
 * {Xie21} Jiarong Xie, Fanhui Meng, Jiachen Sun, Xiao Ma, Gang Yan, and Yanqing Hu. Detecting and modelling real percolation and phase transitions of information on social media. Nature Human Behaviour, 2021, 5, 1161–116. `through an analysis of 100 million Weibo and 40 million Twitter users, we identify percolation-like spread and find that it happens more readily than current theoretical models would predict`
+* {Ginsberg09} Jeremy Ginsberg, Matthew H. Mohebbi, Rajan S. Patel, Lynnette Brammer, Mark S. Smolinski & Larry Brilliant. Detecting influenza epidemics using search engine query data. Nature, 2009, 457:1012–1014.
