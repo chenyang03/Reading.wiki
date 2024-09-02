@@ -16,6 +16,7 @@
 
 ## Systems
 * {Yang23} ChengHao Ryan Yang, Zhengyu Wu, Santiago Vargas, Aruna Balasubramanian. Is IPFS Ready for Decentralized Video Streaming? Proc. of WWW, 2023.
+* {Wei24} Yiluo Wei, Dennis Trautwein, Yiannis Psaras, Ignacio Castro, Will Scott, Aravindh Raman, Gareth Tyson. The Eternal Tussle: Exploring the Role of Centralization in IPFS. Proc. of NSDI, 2024.
 
 ## Applications
 * {Li22} Wenjuan Li, Weizhi Meng. BCTrustFrame: Enhancing Trust Management via Blockchain and IPFS in 6G Era. IEEE Network, 2022, 36(4):120-125. `discuss the challenges of deploying trust-based intrusion detection in 6G, and design BCTrustFrame, a framework of blockchain-based trust management with IPFS, which aims to enhance the effectiveness of trust evaluation via the collaboration of blockchain and IPFS technology`
