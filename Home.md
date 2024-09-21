@@ -12,6 +12,7 @@
 * [[Online Social Networks: Recommendation|OSN-Recommendation]]
 * [[Online Social Networks: Prediction|OSN-Prediction]]
 * [[Online Social Networks: Cross-Site Linking|OSN-Cross-Site]]
+* [[Online Social Networks: Decentralized OSNs|OSN-DOSN]]
 * [[Online Social Networks: Systems and Networking Issues|OSN-SysNet]]
 * [[Online Social Networks: 10 Selected Papers|OSN_10]]
 * [[Online Social Networks: GitHub|OSN-GitHub]]
