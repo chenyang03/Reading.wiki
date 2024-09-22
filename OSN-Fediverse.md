@@ -10,6 +10,9 @@
 * {Jeong24a} Ujun Jeong, Paras Sheth, Anique Tahir, Faisal Alatawi, H. Russell Bernard, Huan Liu. Exploring Platform Migration Patterns between Twitter and Mastodon: A User Behavior Study. Proc. of AAAI ICWSM, 2024. `elaborate on how we investigate these questions by collecting data over 10,000 users who migrated from Twitter to Mastodon within the first ten weeks following the ownership change of Twitter`
 * {Jeong24b} Ujun Jeong, Ayushi Nirmal, Kritshekhar Jha, Susan Xu Tang, H. Russell Bernard, Huan Liu. User Migration across Multiple Social Media Platforms. Proc. of SIAM International Conference on Data Mining (SDM), 2024. `We curated a dataset of 14,000+ users migrating from Twitter to Bluesky, Threads, and Mastodon, following those platforms’ terms of service. To our knowledge, this is the first study to exam- ine the differences among multiple migrant groups (based on their chosen platforms) and contrast them with non-migrants` [[Code](https://github.com/ujeong1/SDM24_user_migration_across_multiple_platforms)]
 
+# UGCs
+* {Zia22} Haris Bin Zia, Aravindh Raman, Ignacio Castro, Ishaku Hassan Anaobi, Emiliano De Cristofaro, Nishanth Sastry, and Gareth Tyson. 2022. Toxicity in the Decentralized Web and the Potential for Model Sharing. Proc. ACM Meas. Anal. Comput. Syst. 6, 2, Article 35 (June 2022), 25 pages.
+
 # Policy, Governancy & Privacy
 * {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
 * {Hassan21} Anaobi Ishaku Hassan, Aravindh Raman, Ignacio Castro, Haris Bin Zia, Emiliano De Cristofaro, Nishanth Sastry, and Gareth Tyson. Exploring Content Moderation in the Decentralised Web: The Pleroma Case. Proc. of CoNEXT, 2021.
