@@ -11,12 +11,11 @@
 * {Jeong24} Ujun Jeong, Paras Sheth, Anique Tahir, Faisal Alatawi, H. Russell Bernard, Huan Liu. Exploring Platform Migration Patterns between Twitter and Mastodon: A User Behavior Study. Proc. of AAAI ICWSM, 2024. `elaborate on how we investigate these questions by collecting data over 10,000 users who migrated from Twitter to Mastodon within the first ten weeks following the ownership change of Twitter`
 
 # Policy & Privacy
+* {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
 * {Anaobi23} Ishaku Hassan Anaobi, Aravindh Raman, Ignacio Castro, Haris Bin Zia, Damilola Ibosiola, Gareth Tyson. Will Admins Cope? Decentralized Moderation in the Fediverse. Proc. of WWW, 2023. `We observe a diversity of administrator strategies, with evidence that administrators on larger instances struggle to fnd sufcient resources. We then propose a tool, WatchGen, to semi-automate the process.`
 * {Tosch24} Emma Tosch, Luis Garcia, Cynthia Li, Chris Martens. Privacy Policies on the Fediverse: A Case Study of Mastodon Instances. Proceedings on Privacy Enhancing Technologies, 2024, 4:700-733.
 
-
-
-* {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
+# Others
 * {Nguyen22} Hoang H. Nguyen, Dmytro Bozhkov, Zahra Ahmadi, Nhat-Minh Nguyen, and Thanh-Nam Doan. SoChainDB: A Database for Storing and Retrieving Blockchain-Powered Social Network Data. Proc. of SIGIR, 2022.
 * {Cava22} Lucio La Cava, Sergio Greco, Andrea Tagarelli. Information consumption and boundary spanning in Decentralized Online Social Networks: The case of Mastodon users. Online Social Networks and Media, 2022, 30:100220.
 * {Logas22} Jacob Logas, Ari Schlesinger, Zhouyu Li, and Sauvik Das. Image DePO: Towards Gradual Decentralization of Online Social Networks using Decentralized Privacy Overlays. Proc. ACM Hum.-Comput. Interact., 2022, 6(CSCW1):Article 60.
