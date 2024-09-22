@@ -4,6 +4,7 @@
 # Social Structure
 * {Zignani18} Matteo Zignani, Sabrina Gaito, Gian Paolo Rossi. Follow the “Mastodon”: Structure and Evolution of a Decentralized Online Social Network. Proc. of ICWSM, 2018.
 * {Raman19} Aravindh Raman, Sagar Joglekar, Emiliano De Cristofaro, Nishanth Sastry, Gareth Tyson. Challenges in the Decentralised Web: The Mastodon Case. Proc. of IMC, 2019. `We found that Mastodon’s design decision of giving everyone the ability to establish an independent instance of their own has led to an active ecosystem, with instances covering a wide variety of topics. However, a common theme in our work has been the discovery of apparent forms of centralisation within Mastodon. For example, 10% of instances host almost half of the users, and certain categories exhibit remarkable reliance on a small set of instances.`
+* {Cava22} Lucio La Cava, Sergio Greco, Andrea Tagarelli. Information consumption and boundary spanning in Decentralized Online Social Networks: The case of Mastodon users. Online Social Networks and Media, 2022, 30:100220.
 
 # Migration from Twitter
 * {He23} Jiahui He, Haris Bin Zia, Ignacio Castro, Aravindh Raman, Nishanth Sastry and Gareth Tyson. Flocking to Mastodon: Tracking the Great Twitter Migration. Proc. of ACM IMC, 2023. `content of tweets as well as the number of URLs, the number of likes, and the length of tweets are effective metrics for the prediction of user migration`
@@ -17,7 +18,6 @@
 
 # Others
 * {Nguyen22} Hoang H. Nguyen, Dmytro Bozhkov, Zahra Ahmadi, Nhat-Minh Nguyen, and Thanh-Nam Doan. SoChainDB: A Database for Storing and Retrieving Blockchain-Powered Social Network Data. Proc. of SIGIR, 2022.
-* {Cava22} Lucio La Cava, Sergio Greco, Andrea Tagarelli. Information consumption and boundary spanning in Decentralized Online Social Networks: The case of Mastodon users. Online Social Networks and Media, 2022, 30:100220.
 * {Logas22} Jacob Logas, Ari Schlesinger, Zhouyu Li, and Sauvik Das. Image DePO: Towards Gradual Decentralization of Online Social Networks using Decentralized Privacy Overlays. Proc. ACM Hum.-Comput. Interact., 2022, 6(CSCW1):Article 60.
 * {Gehl23} Robert W. Gehl & Diana Zulli. The digital covenant: non-centralized platform governance on the mastodon social network, Information, Communication & Society, 2023, 26(16):3275-3291.
 * {Zuo23} Wenrui Zuo, Aravindh Raman, Raul Mondragon and Gareth Tyson. Set in Stone: Analysis of an Immutable Web3 Social Media Platform. Prof. of WWW, 2023. `particularly unique feature is that users must pay BCH tokens for each interaction (e.g., posting, following). We study how this may impact the social makeup of the platform. We therefore study memo.cash as both a social network and a transaction platform.`
