@@ -8,12 +8,12 @@
 * {Cava23} Lucio La Cava, Luca Maria Aiello & Andrea Tagarelli. Drivers of social influence in the Twitter migration to Mastodon. Scientific Reports, 2023, volume 13, Article number: 21626. `analyzed the social network and the public conversations of about 75,000 migrated users and observed that the temporal trace of their migrations is compatible with a phenomenon of social influence, as described by a compartmental epidemic model of information diffusion`
 * {Jeong24} Ujun Jeong, Paras Sheth, Anique Tahir, Faisal Alatawi, H. Russell Bernard, Huan Liu. Exploring Platform Migration Patterns between Twitter and Mastodon: A User Behavior Study. Proc. of AAAI ICWSM, 2024. `elaborate on how we investigate these questions by collecting data over 10,000 users who migrated from Twitter to Mastodon within the first ten weeks following the ownership change of Twitter`
 
-# Policy & Privacy
+# Policy, Governancy & Privacy
 * {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
 * {Anaobi23} Ishaku Hassan Anaobi, Aravindh Raman, Ignacio Castro, Haris Bin Zia, Damilola Ibosiola, Gareth Tyson. Will Admins Cope? Decentralized Moderation in the Fediverse. Proc. of WWW, 2023. `We observe a diversity of administrator strategies, with evidence that administrators on larger instances struggle to fnd sufcient resources. We then propose a tool, WatchGen, to semi-automate the process.`
+* {Gehl23} Robert W. Gehl & Diana Zulli. The digital covenant: non-centralized platform governance on the mastodon social network, Information, Communication & Society, 2023, 26(16):3275-3291.
 * {Tosch24} Emma Tosch, Luis Garcia, Cynthia Li, Chris Martens. Privacy Policies on the Fediverse: A Case Study of Mastodon Instances. Proceedings on Privacy Enhancing Technologies, 2024, 4:700-733.
 
 # Others
-* {Gehl23} Robert W. Gehl & Diana Zulli. The digital covenant: non-centralized platform governance on the mastodon social network, Information, Communication & Society, 2023, 26(16):3275-3291.
 * {Agarwal24} Vibhor Agarwal, Aravindh Raman, Nishanth Sastry, Ahmed M. Abdelmoniem, Gareth Tyson, Ignacio Castro Decentralised Moderation for Interoperable Social Networks: A Conversation-based Approach for Pleroma and the Fediverse. Proc. of AAAI ICWSM, 2024. `Thus, each server only has a partial view of an entire conversation because conversations are often federated across servers in a non-synchronized fashion. To address this, we propose a decentralised conversation-aware content moderation approach suitable for the fediverse.`
 * {Zia24} Haris Bin Zia, Jiahui He, Ignacio Castro and Gareth Tyson. Fediverse Migrations: A Study of User Account Portability on the Mastodon Social Network. Proc. of ACM IMC, 2024.
