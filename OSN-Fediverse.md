@@ -12,6 +12,7 @@
 
 # Policy, Governancy & Privacy
 * {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
+* {Hassan21} Anaobi Ishaku Hassan, Aravindh Raman, Ignacio Castro, Haris Bin Zia, Emiliano De Cristofaro, Nishanth Sastry, and Gareth Tyson. Exploring Content Moderation in the Decentralised Web: The Pleroma Case. Proc. of CoNEXT, 2021.
 * {Anaobi23} Ishaku Hassan Anaobi, Aravindh Raman, Ignacio Castro, Haris Bin Zia, Damilola Ibosiola, Gareth Tyson. Will Admins Cope? Decentralized Moderation in the Fediverse. Proc. of WWW, 2023. `We observe a diversity of administrator strategies, with evidence that administrators on larger instances struggle to fnd sufcient resources. We then propose a tool, WatchGen, to semi-automate the process.`
 * {Gehl23} Robert W. Gehl & Diana Zulli. The digital covenant: non-centralized platform governance on the mastodon social network, Information, Communication & Society, 2023, 26(16):3275-3291.
 * {Tosch24} Emma Tosch, Luis Garcia, Cynthia Li, Chris Martens. Privacy Policies on the Fediverse: A Case Study of Mastodon Instances. Proceedings on Privacy Enhancing Technologies, 2024, 4:700-733.
