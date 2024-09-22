@@ -15,6 +15,7 @@
 * {Tosch24} Emma Tosch, Luis Garcia, Cynthia Li, Chris Martens. Privacy Policies on the Fediverse: A Case Study of Mastodon Instances. Proceedings on Privacy Enhancing Technologies, 2024, 4:700-733.
 
 
+
 * {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
 * {Nguyen22} Hoang H. Nguyen, Dmytro Bozhkov, Zahra Ahmadi, Nhat-Minh Nguyen, and Thanh-Nam Doan. SoChainDB: A Database for Storing and Retrieving Blockchain-Powered Social Network Data. Proc. of SIGIR, 2022.
 * {Cava22} Lucio La Cava, Sergio Greco, Andrea Tagarelli. Information consumption and boundary spanning in Decentralized Online Social Networks: The case of Mastodon users. Online Social Networks and Media, 2022, 30:100220.
