@@ -13,6 +13,7 @@
 # UGCs & Applications
 * {Cerisara18} Christophe Cerisara, Somayeh Jafaritazehjani, Adedayo Oluokun, Hoa T. Le. Multi-task dialog act and sentiment recognition on Mastodon. Proc. of COLING, 2018. [[Corpus and Code](https://github.com/cerisara/DialogSentimentMastodon)]
 * {Zia22} Haris Bin Zia, Aravindh Raman, Ignacio Castro, Ishaku Hassan Anaobi, Emiliano De Cristofaro, Nishanth Sastry, and Gareth Tyson. 2022. Toxicity in the Decentralized Web and the Potential for Model Sharing. Proc. ACM Meas. Anal. Comput. Syst. 6, 2, Article 35 (June 2022), 25 pages.
+* {Radivojevic24} Kristina Radivojevic, Nicholas Clark, Paul Brenner. LLMs Among Us: Generative AI Participating in Digital Discourse. Proc. of AAAI Spring Symposium Series, 2024. 
 
 # Policy, Governancy & Privacy
 * {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
