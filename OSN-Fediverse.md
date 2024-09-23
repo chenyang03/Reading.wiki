@@ -11,6 +11,7 @@
 * {Jeong24b} Ujun Jeong, Ayushi Nirmal, Kritshekhar Jha, Susan Xu Tang, H. Russell Bernard, Huan Liu. User Migration across Multiple Social Media Platforms. Proc. of SIAM International Conference on Data Mining (SDM), 2024. `We curated a dataset of 14,000+ users migrating from Twitter to Bluesky, Threads, and Mastodon, following those platforms’ terms of service. To our knowledge, this is the first study to exam- ine the differences among multiple migrant groups (based on their chosen platforms) and contrast them with non-migrants` [[Code](https://github.com/ujeong1/SDM24_user_migration_across_multiple_platforms)]
 
 # UGCs
+* {Cerisara18} Christophe Cerisara, Somayeh Jafaritazehjani, Adedayo Oluokun, Hoa T. Le. Multi-task dialog act and sentiment recognition on Mastodon. Proc. of COLING, 2018
 * {Zia22} Haris Bin Zia, Aravindh Raman, Ignacio Castro, Ishaku Hassan Anaobi, Emiliano De Cristofaro, Nishanth Sastry, and Gareth Tyson. 2022. Toxicity in the Decentralized Web and the Potential for Model Sharing. Proc. ACM Meas. Anal. Comput. Syst. 6, 2, Article 35 (June 2022), 25 pages.
 
 # Policy, Governancy & Privacy
