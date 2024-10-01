@@ -15,6 +15,7 @@
 * {Cerisara18} Christophe Cerisara, Somayeh Jafaritazehjani, Adedayo Oluokun, Hoa T. Le. Multi-task dialog act and sentiment recognition on Mastodon. Proc. of COLING, 2018. [[Corpus and Code](https://github.com/cerisara/DialogSentimentMastodon)]
 * {Zia22} Haris Bin Zia, Aravindh Raman, Ignacio Castro, Ishaku Hassan Anaobi, Emiliano De Cristofaro, Nishanth Sastry, and Gareth Tyson. 2022. Toxicity in the Decentralized Web and the Potential for Model Sharing. Proc. ACM Meas. Anal. Comput. Syst. 6, 2, Article 35 (June 2022), 25 pages.
 * {Radivojevic24} Kristina Radivojevic, Nicholas Clark, Paul Brenner. LLMs Among Us: Generative AI Participating in Digital Discourse. Proc. of AAAI Spring Symposium Series, 2024. 
+* {Agarwal24} Vibhor Agarwal, Aravindh Raman, Nishanth Sastry, Ahmed M. Abdelmoniem, Gareth Tyson, Ignacio Castro Decentralised Moderation for Interoperable Social Networks: A Conversation-based Approach for Pleroma and the Fediverse. Proc. of AAAI ICWSM, 2024. `Thus, each server only has a partial view of an entire conversation because conversations are often federated across servers in a non-synchronized fashion. To address this, we propose a decentralised conversation-aware content moderation approach suitable for the fediverse.`
 
 # Policy, Governancy & Privacy
 * {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
@@ -23,7 +24,6 @@
 * {Gehl23} Robert W. Gehl & Diana Zulli. The digital covenant: non-centralized platform governance on the mastodon social network, Information, Communication & Society, 2023, 26(16):3275-3291.
 * {Tosch24} Emma Tosch, Luis Garcia, Cynthia Li, Chris Martens. Privacy Policies on the Fediverse: A Case Study of Mastodon Instances. Proceedings on Privacy Enhancing Technologies, 2024, 4:700-733.
 * {Colglazier24} Carl Colglazier, Nathan TeBlunthuis, Aaron Shaw. The Effects of Group Sanctions on Participation and Toxicity: Quasi-experimental Evidence from the Fediverse. Proc. of AAAI ICWSM, 2024. `We investigate the effects of defederation in the context of the Fediverse, a set of decentralized, interconnected social networks with independent governance. Mastodon and Pleroma, the most popular software powering the Fediverse, allow administrators on one server to defederate from another`
-* {Agarwal24} Vibhor Agarwal, Aravindh Raman, Nishanth Sastry, Ahmed M. Abdelmoniem, Gareth Tyson, Ignacio Castro Decentralised Moderation for Interoperable Social Networks: A Conversation-based Approach for Pleroma and the Fediverse. Proc. of AAAI ICWSM, 2024. `Thus, each server only has a partial view of an entire conversation because conversations are often federated across servers in a non-synchronized fashion. To address this, we propose a decentralised conversation-aware content moderation approach suitable for the fediverse.`
 
 # Others
 * {Zia24} Haris Bin Zia, Jiahui He, Ignacio Castro and Gareth Tyson. Fediverse Migrations: A Study of User Account Portability on the Mastodon Social Network. Proc. of ACM IMC, 2024.
