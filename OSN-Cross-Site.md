@@ -20,7 +20,7 @@ Knowledge-Based Systems, 2020, 209:106435. [[PDF](https://www.sciencedirect.com/
 * {Chen20} Hongxu Chen, Hongzhi Yin, Xiangguo Sun, Tong Chen, Bogdan Gabrys, and Katarzyna Musial. Multi-level graph convolutional networks for cross-platform Anchor Link Prediction. Proc. of ACM KDD, 2020. `propose a novel framework that considers multi-level graph convolutions on both local network structure and hypergraph structure in a unified manner` 
 * {Li21} Yongjun Li, Wenli Ji, Xing Gao, Yao Deng, Wei Dong, Dongxu Li. Matching user accounts with spatio-temporal awareness across social networks. Information Sciences, 2021, 570:1-15.
 * {Liang21} Zhehan Liang, Yu Rong, Chenxin Li, Yunlong Zhang, Yue Huang, Tingyang Xu, Xinghao Ding, and Junzhou Huang. Unsupervised Large-Scale Social Network Alignment via Cross Network Embedding. Proc. of ACM CIKM, 2021.
-* {Zhang24} Peng Zhang, Qi Zhou, Tun Lu, Hansu Gu, Ning Gu. DeLink: An Adversarial Framework for Defending against Cross-site User Identity Linkage. To appear: ACM Transactions on the Web. `build an adversarial framework - DeLink based on the thoughts of adversarial text generation to help people improve their social media screen names to defend against cross-site UIL`
+* {Zhang24} Peng Zhang, Qi Zhou, Tun Lu, Hansu Gu, Ning Gu. DeLink: An Adversarial Framework for Defending against Cross-site User Identity Linkage. ACM Transactions on the Web, 2024, 18(2):Article 29. `build an adversarial framework - DeLink based on the thoughts of adversarial text generation to help people improve their social media screen names to defend against cross-site UIL`
 
 # Cross-Site User Behavior Analysis
 
