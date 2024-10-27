@@ -29,4 +29,7 @@ graph reduces from 92% of all users to 46% by outages in five ASes.`
 * {Colglazier24} Carl Colglazier, Nathan TeBlunthuis, Aaron Shaw. The Effects of Group Sanctions on Participation and Toxicity: Quasi-experimental Evidence from the Fediverse. Proc. of AAAI ICWSM, 2024. `We investigate the effects of defederation in the context of the Fediverse, a set of decentralized, interconnected social networks with independent governance. Mastodon and Pleroma, the most popular software powering the Fediverse, allow administrators on one server to defederate from another | Accounts on blocked servers reduce their activity, but not accounts on blocking servers. By contrast, we find that defederation has no effects on post toxicity on either the blocked or blocking servers.`
 
 # Others
-* {Zia24} Haris Bin Zia, Jiahui He, Ignacio Castro and Gareth Tyson. Fediverse Migrations: A Study of User Account Portability on the Mastodon Social Network. Proc. of ACM IMC, 2024.
+* {Zia24a} Haris Bin Zia, Jiahui He, Ignacio Castro and Gareth Tyson. Fediverse Migrations: A Study of User Account Portability on the Mastodon Social Network. Proc. of ACM IMC, 2024.
+
+# Crawler 
+* {Zia24b} Haris Bin Zia, Ignacio Castro, and Gareth Tyson. 2024. Mastodoner: A Command-line Tool and Python Library for Public Data Collection from Mastodon. Proc. of ACM CIKM, 2024. [[Code](https://github.com/harisbinzia/mastodoner)]
