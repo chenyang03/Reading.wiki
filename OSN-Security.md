@@ -15,6 +15,7 @@
 * {Wang13} G. Wang, T. Konolige, et al. You are How You Click: Clickstream Analysis for Sybil Detection, Usenix Security 2013. `Clickstream-based sybil detection`
 * {Al-Qurishi18} M. Al-Qurishi, M. S. Hossain, M. Alrubaian, S. M. M. Rahman and A. Alamri. Leveraging Analysis of User Behavior to Identify Malicious Activities in Large-Scale Social Networks. IEEE Transactions on Industrial Informatics, 2018, 14(2):799-813.
 * {Yuan19} Dong Yuan, Yuanli Miao, Neil Zhenqiang Gong, Zheng Yang, Qi Li, Dawn Song, Qian Wang, and Xiao Liang. Detecting Fake Accounts in Online Social Networks at the Time of Registrations. Proc. of ACM CCS, 2019. `Ianus can detect around 400K per million new registered accountseach day and achieve a precision of over 96% on average` [PDF](http://people.duke.edu/~zg70/papers/Ianus.pdf)
+* {Shen23} Xingfa Shen, Wentao Lv, Jianhui Qiu, Achhardeep Kaur, Fengjun Xiao, Feng Xia. Trust-Aware Detection of Malicious Users in Dating Social Networks. IEEE Transactions on Computational Social Systems, 2023, vol. 10, no. 5, pp. 2587-2598. `develop a user trust model to distinguish between malicious and legitimate users`
 
 # Semi-supervised
 * {Gong14} Neil Zhenqiang Gong, Mario Frank, Prateek Mittal. SybilBelief: A Semi-Supervised Learning Approach for Structure-Based Sybil Detection. IEEE Transactions on Information Forensics and Security, 2014, 9(6):976-987. `recast the problem of finding Sybil users as a semi-supervised learning problem, where the goal is to propagate reputations from a small set of known benign and/or Sybil users to other users along the social connections between them`
@@ -26,7 +27,7 @@
 * {Xia19} Zenghua Xia, Chang Liu, Neil Zhenqiang Gong, Qi Li, Yong Cui, Dawn Song. Characterizing and Detecting Malicious Accounts in Privacy-Centric Mobile Social Networks: A Case Study. Proc. of KDD, 2019. `We observe that both methods produce similar accuracy, but CNN delivers better runtime performance` [PDF](http://people.duke.edu/~zg70/papers/kdd19.pdf)
 * {Xu21} Teng Xu, Gerard Goossen, Huseyin Kerem Cevahir, Sara Khodeir, Yingyezhe Jin, Frank Li, Shawn Shan, Sagar Patel, David Freeman, and Paul Pearce. Deep Entity Classification: Abusive Account Detection for Online Social Networks. Proc. of USENIX Security Symposium, 2021. [PDF](https://frankli.ece.gatech.edu/papers/fb_dec_usenix2021.pdf)
 
-#Deep Learning (App/relevant)
+# Deep Learning (App/relevant)
 * {Liu18} Ziqi Liu, Chaochao Chen, Xinxing Yang, Jun Zhou, Xiaolong Li, and Le Song. Heterogeneous Graph Neural Networks for Malicious Account Detection. Proc. of ACM CIKM, 2018. `malicious account detection in Alipay; account-device graphs`
 * {Babaev19} Dmitrii Babaev, Maxim Savchenko, Alexander Tuzhilin, and Dmitrii Umerenkov. E.T.-RNN: Applying Deep Learning to Credit Loan Applications. Proc. of ACM KDD, 2019. `used RNNs on fine grained transnational data to compute credit scores for the loan applicants`
 * {Zhan18} Qing Zhan and Hang Yin. A loan application fraud detection method based on knowledge graph and neural network. Proc. of the 2nd International Conference on Innovation in Artificial Intelligence (ICIAI), 2018.
