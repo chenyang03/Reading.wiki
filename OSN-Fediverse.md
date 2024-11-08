@@ -36,4 +36,4 @@ graph reduces from 92% of all users to 46% by outages in five ASes.`
 
 
 # Crawler 
-* {Zia24b} Haris Bin Zia, Ignacio Castro, and Gareth Tyson. 2024. Mastodoner: A Command-line Tool and Python Library for Public Data Collection from Mastodon. Proc. of ACM CIKM, 2024. [[Code](https://github.com/harisbinzia/mastodoner)]
+* {Zia24b} Haris Bin Zia, Ignacio Castro, and Gareth Tyson. Mastodoner: A Command-line Tool and Python Library for Public Data Collection from Mastodon. Proc. of ACM CIKM, 2024. [[Code](https://github.com/harisbinzia/mastodoner)]
