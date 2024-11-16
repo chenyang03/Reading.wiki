@@ -7,6 +7,10 @@ graph reduces from 92% of all users to 46% by outages in five ASes.`
 * {Sabo24} Eduard Sabo, Tim Gesthuizen, Kelvin J. A. Bouma, Dimka Karastoyanova, Mirela Riveni. An analysis of mastodon adoption dynamics based on instance types. Social Network Analysis and Mining, 2024, 14:184. `we conduct a time-based dynamics analysis of various Mastodon instances, from popular ones to country-specific servers | Upon evaluating the communities within multiple mastodon instances, we found that the accounts from a single instance interacted with accounts on more than 18.000 unique instances.`
 * {Zhang24} Zhilin Zhang, Jun Zhao, Ge Wang, Samantha-Kaye Johnston, George Chalhoub, Tala Ross, Diyi Liu, Claudine Tinsman, Rui Zhao, Max Van Kleek, Nigel Shadbolt. Trouble in Paradise? Understanding Mastodon Admin’s Motivations, Experiences, and Challenges Running Decentralised Social Media. Proceedings of the ACM on Human-Computer Interaction, 2024, 8(CSCW2):Article No. 520.
 
+# UGCs & Applications
+* {Cerisara18} Christophe Cerisara, Somayeh Jafaritazehjani, Adedayo Oluokun, Hoa T. Le. Multi-task dialog act and sentiment recognition on Mastodon. Proc. of COLING, 2018. [[Corpus and Code](https://github.com/cerisara/DialogSentimentMastodon)] `We manually annotate both dialogues and sentiments on this corpus, and train a multi-task hierarchical recurrent network on joint sentiment and dialog act recognition.`
+* {Radivojevic24} Kristina Radivojevic, Nicholas Clark, Paul Brenner. LLMs Among Us: Generative AI Participating in Digital Discourse. Proc. of AAAI Spring Symposium Series, 2024. `We developed the “LLMs Among Us” experimentalframework on top of the Mastodon social media platform forbot and human participants to communicate without knowingthe ratio or nature of bot and human participants`
+
 # Migration from Twitter / between instances
 * {Kupferschmidt22} Kai Kupferschmidt. As Musk reshapes Twitter, academics ponder taking flight. Science, 2022, 378(6620):583-584.
 * {He23} Jiahui He, Haris Bin Zia, Ignacio Castro, Aravindh Raman, Nishanth Sastry and Gareth Tyson. Flocking to Mastodon: Tracking the Great Twitter Migration. Proc. of ACM IMC, 2023. `content of tweets as well as the number of URLs, the number of likes, and the length of tweets are effective metrics for the prediction of user migration`
@@ -22,19 +26,11 @@ graph reduces from 92% of all users to 46% by outages in five ASes.`
 * {Agarwal24} Vibhor Agarwal, Aravindh Raman, Nishanth Sastry, Ahmed M. Abdelmoniem, Gareth Tyson, Ignacio Castro Decentralised Moderation for Interoperable Social Networks: A Conversation-based Approach for Pleroma and the Fediverse. Proc. of AAAI ICWSM, 2024. `Thus, each server only has a partial view of an entire conversation because conversations are often federated across servers in a non-synchronized fashion. To address this, we propose a decentralised conversation-aware content moderation approach suitable for the fediverse.`
 * {Bono24} Carlo Bono, Lucio La Cava, Luca Luceri, and Francesco. An Exploration of Decentralized Moderation on Mastodon. Proc. of ACM WebSci, 2024.
 
-# UGCs & Applications
-* {Cerisara18} Christophe Cerisara, Somayeh Jafaritazehjani, Adedayo Oluokun, Hoa T. Le. Multi-task dialog act and sentiment recognition on Mastodon. Proc. of COLING, 2018. [[Corpus and Code](https://github.com/cerisara/DialogSentimentMastodon)] `We manually annotate both dialogues and sentiments on this corpus, and train a multi-task hierarchical recurrent network on joint sentiment and dialog act recognition.`
-* {Radivojevic24} Kristina Radivojevic, Nicholas Clark, Paul Brenner. LLMs Among Us: Generative AI Participating in Digital Discourse. Proc. of AAAI Spring Symposium Series, 2024. `We developed the “LLMs Among Us” experimentalframework on top of the Mastodon social media platform forbot and human participants to communicate without knowingthe ratio or nature of bot and human participants`
-
-
 # Policy, Governancy & Privacy
 * {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
 * {Gehl23} Robert W. Gehl & Diana Zulli. The digital covenant: non-centralized platform governance on the mastodon social network, Information, Communication & Society, 2023, 26(16):3275-3291.
 * {Tosch24} Emma Tosch, Luis Garcia, Cynthia Li, Chris Martens. Privacy Policies on the Fediverse: A Case Study of Mastodon Instances. Proceedings on Privacy Enhancing Technologies, 2024, 4:700-733.
 * {Colglazier24} Carl Colglazier, Nathan TeBlunthuis, Aaron Shaw. The Effects of Group Sanctions on Participation and Toxicity: Quasi-experimental Evidence from the Fediverse. Proc. of AAAI ICWSM, 2024. `We investigate the effects of defederation in the context of the Fediverse, a set of decentralized, interconnected social networks with independent governance. Mastodon and Pleroma, the most popular software powering the Fediverse, allow administrators on one server to defederate from another | Accounts on blocked servers reduce their activity, but not accounts on blocking servers. By contrast, we find that defederation has no effects on post toxicity on either the blocked or blocking servers.`
-
-# Others
-
 
 # Crawler 
 * {Zia24b} Haris Bin Zia, Ignacio Castro, and Gareth Tyson. Mastodoner: A Command-line Tool and Python Library for Public Data Collection from Mastodon. Proc. of ACM CIKM, 2024. [[Code](https://github.com/harisbinzia/mastodoner)]
