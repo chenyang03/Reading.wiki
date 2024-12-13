@@ -7,6 +7,7 @@
 * {Wang19} Binghui Wang, Jinyuan Jia, Le Zhang, Neil Zhenqiang Gong. Structure-based Sybil Detection in Social Networks via Local Rule-based Propagation. IEEE Transactions on Network Science and Engineering, 2019, 6(3):523-537.
 * {Li19} Ang Li, Tao Li, Yan Zhang, Lili Zhang, and Yanchao Zhang. SocialDistance: how far are you from verified users in online social media? Proc. of IWQoS, 2019. `online interactions initiated from verified users towards unverified users can translate into some sort of trustworthiness`
 * {Li22} Siyu Li, Jin Yang, Gang Liang, Tianrui Li, Kui Zhao. SybilFlyover: Heterogeneous graph-based fake account detection model on social networks. Knowledge-Based Systems, 2022.  `content-based social network information is injected into the model using a method based on prompt learning to achieve more accurate modeling of the real state of an OSN`
+* {Amira24} Abdelouahab Amira, Abdelouahid Derhab, Samir Hadjar, Mustapha Merazka, Md. Golam Rabiul Alam, and Mohammad Mehedi Hassan. Detection and Analysis of Fake News Users’ Communities in Social Media. IEEE Transactions on Computational Social Systems, 2024, 11(4):5050-5059. `propose a spatial–temporal similarity graph, a novel graph structure that connects social accounts that participate in the early stage of similar fake news campaigns`
 
 # Supervised ML
 * {Yang11} Zhi Yang, Christo Wilson, et al. Uncovering Social Network Sybils in the Wild. Proc. of ACM IMC, 2011. `SVM, ground truth from renren, Sybils are not connected`
