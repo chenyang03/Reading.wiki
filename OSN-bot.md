@@ -24,6 +24,7 @@ and personality traits that are statistically indistinguishable from a random hu
 * {Na23} Seung Ho Na, Sumin Cho, and Seungwon Shin. Evolving Bots: The New Generation of Comment Bots and their Underlying Scam Campaigns in YouTube. Proc. of ACM IMC, 2023. `presents a pioneering investigation into a novel form of scam advertising method on YouTube, termed "social scam bots" (SSBs). These bots have evolved to emulate benign user behavior by posting comments and engaging with other users, oftentimes appearing prominently among the top rated comment`
 * {Cai23} Meng Cai, Han Luo, Xiao Meng, Ying Cui, Wei Wang. Network distribution and sentiment interaction: Information diffusion mechanisms between social bots and human users on social media. Information Processing and Management, 2023, 60:103197. `social bots tend to transmit information with negative sentiments more than positive sentiments; XGBoost-based detection model`
 * {Mouronte-López24} Mary Luz Mouronte-López, Javier Gómez Sánchez-Seco & Rosa M. Benito. Patterns of human and bots behaviour on Twitter conversations about sustainability. Scientific Reports, 2024, 14: Article 3223.
+* {Baudier25} Patricia Baudier, Elodie de Boissieu. Are social media robot influencers credible? A cross-continental analysis in a fashion context. Computers in Human Behavior, 2025, 162:108447.
 
 # Bot detection
 * {Beskow19} David M. Beskow, Kathleen M. Carley. Its all in a name: detecting and labeling bots by their name. Computational and Mathematical Organization Theory, 2019, 25:24–35.
