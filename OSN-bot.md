@@ -94,5 +94,6 @@ Aware Mixtures of Modal-Specific Experts. Proc. of SIGIR, 2023. `we propose BotM
 # Dataset
 * {Feng21a} Shangbin Feng, Herun Wan, Ningnan Wang, Jundong Li, Minnan Luo. TwiBot-20: A Comprehensive Twitter Bot Detection Benchmark. Proc. of ACM CIKM, 2021. `TwiBot-20, a massive Twitter bot detection benchmark, which contains 229,573 users, 33,488,192 tweets, 8,723,736 user property items and 455,958 follow relationships`
 * {Feng22b} Shangbin Feng, Zhaoxuan Tan, Herun Wan, et al. TwiBot-22: Towards Graph-Based Twitter Bot Detection. Proc. of NeurIPS, 2022. [[Twibot22 Dataset]](https://twibot22.github.io/)
-* [Fox8-23 Dataset](https://zenodo.org/records/8035290)
+* {Yang24} Kai-Cheng Yang and Filippo Menczer. Anatomy of an AI-powered malicious social botnet. Journal of Quantitative Description: Digital Media, 2024, 4:1-36. `This paper presents a case study about a Twitter botnet that appears to employ ChatGPT to generate human-like content. Through heuristics, we identify 1,140 accounts and validate them via manual annotation. These accounts form a dense cluster of fake personas
+that exhibit similar behaviors, including posting machine-generated content and stolen images, and engage with each other through replies and retweets.` [[Fox8-23 Dataset](https://zenodo.org/records/8035290)]
 * [IU Bot Repository](https://botometer.osome.iu.edu/bot-repository/datasets.html)
