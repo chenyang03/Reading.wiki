@@ -36,3 +36,4 @@ graph reduces from 92% of all users to 46% by outages in five ASes.`
 
 # Crawler 
 * {Zia24b} Haris Bin Zia, Ignacio Castro, and Gareth Tyson. Mastodoner: A Command-line Tool and Python Library for Public Data Collection from Mastodon. Proc. of ACM CIKM, 2024. [[Code](https://github.com/harisbinzia/mastodoner)]
+* {Min25} Shaojie Min, Shaobin Wang, Yaxiao Luo, Min Gao, Qingyuan Gong, Yu Xiao, Yang Chen. FediLive: A Framework for Collecting and Preprocessing Snapshots of Decentralized Online Social Networks. Proc. of the Web Conference (WWW’25), Resource Track, Sydney, Australia, Apr.-May 2025.
