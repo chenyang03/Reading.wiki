@@ -19,6 +19,7 @@
 * {Radivojevic24} Kristina Radivojevic, Nicholas Clark, Paul Brenner. LLMs Among Us: Generative AI Participating in Digital Discourse. Proc. of AAAI Spring Symposium Series, 2024. `We developed the “LLMs Among Us” experimentalframework on top of the Mastodon social media platform forbot and human participants to communicate without knowingthe ratio or nature of bot and human participants`
 * {Gassmann24} Luke Gassmann, Ryan McConville, Matthew Edwards. Leading the Mastodon Herd: Analysing the Traits of Influential Leaders on a Decentralised Social Media Platform. Proc. of IEEE BigData, 2024. `Our analysis finds a strong correlation between influence and negative traits at every network resolution, with positive and neutral traits in some cases being negatively correlated with influence`
 * {Liu25} Yuhan Liu, Emmy Song, Owen Xingjian Zhang, Jewel Merriman, Lei Zhang, Andrés Monroy-Hernández. Understanding Decentralized Social Feed Curation on Mastodon. Proc. of ACM CSCW, 2025. `presents findings from a two-part interview study with 21 Mastodon users, exploring how they perceive, interact with, and manage their current feeds, and how we can better empower users to personalize their feeds on Mastodon`
+* {Guan25} Maggie Yongqi Guan, Yaman Yu, and Kanye Ye Wang. 2025. Using Affordance to Understand Usability of Web3 Social Media. Proc. of ACM CHI, 2025,
 
 # Migration from Twitter / between instances
 * {Kupferschmidt22} Kai Kupferschmidt. As Musk reshapes Twitter, academics ponder taking flight. Science, 2022, 378(6620):583-584.
