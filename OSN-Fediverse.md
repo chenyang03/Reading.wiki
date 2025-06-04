@@ -13,6 +13,7 @@
 * {Jeong24} Ujun Jeong, Bohan Jiang, Zhen Tan, H. Russell Bernard and Huan Liu. Descriptor: A Temporal Multi-network Dataset of Social Interactions in Bluesky Social (BlueTempNet). IEEE Data Descriptions, 2024, 1:71-79.
 * {Quelle25} Dorian Quelle, Alexandre Bovet. Bluesky: Network topology, polarization, and algorithmic curation. Plos ONE, 2025, 20(2): e0318034.
 * {Balduf25} Leonhard Balduf, Saidu Sokoto, Onur Ascigil, Gareth Tyson, Ignacio Castro, Andrea Baronchelli, George Pavlou, Bjorn Scheuermann and Michal Krol. Bootstrapping Social Networks: Lessons from Bluesky Starter Packs. Proc. of AAAI ICWSM, 2025. `we asses whether starter packs have been indeed helpful in supporting Bluesky growth`
+* {Brauweiler25} Michael Brauweiler, Meher Chaitanya Pindiprolu, Jürgen Pfeffer, and Ulrik Brandes. Decentralized Discourse: Interaction Dynamics on Mastodon. Proc. of ACM WebSci, 2025. `explore the communication dynamics between Mastodon instances and the distribution of user communities, emphasizing their effects on cross-server communication – a critical scalability issue as the Fediverse continues to expand`
 
 # UGCs & Applications
 * {Cerisara18} Christophe Cerisara, Somayeh Jafaritazehjani, Adedayo Oluokun, Hoa T. Le. Multi-task dialog act and sentiment recognition on Mastodon. Proc. of COLING, 2018. [[Corpus and Code](https://github.com/cerisara/DialogSentimentMastodon)] `We manually annotate both dialogues and sentiments on this corpus, and train a multi-task hierarchical recurrent network on joint sentiment and dialog act recognition.`
