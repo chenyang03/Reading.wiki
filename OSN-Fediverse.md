@@ -52,3 +52,6 @@
 # Crawler 
 * {Zia24b} Haris Bin Zia, Ignacio Castro, and Gareth Tyson. Mastodoner: A Command-line Tool and Python Library for Public Data Collection from Mastodon. Proc. of ACM CIKM, 2024. [[Code](https://github.com/harisbinzia/mastodoner)]
 * **{Min25}** Shaojie Min, Shaobin Wang, Yaxiao Luo, Min Gao, Qingyuan Gong, Yu Xiao, Yang Chen. FediLive: A Framework for Collecting and Preprocessing Snapshots of Decentralized Online Social Networks. Proc. of the Web Conference (WWW’25), Resource Track, Sydney, Australia, Apr.-May 2025. [[Code](https://github.com/FDUDataNET/FediLive)]
+
+# ArXiv
+* {Zia25} Haris Bin Zia, Aravindh Raman, Ignacio Castro, Gareth Tyson. Collaborative Content Moderation in the Fediverse.  [[PDF](https://arxiv.org/pdf/2501.05871)]
