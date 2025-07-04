@@ -57,3 +57,4 @@
 
 # ArXiv
 * {Zia25} Haris Bin Zia, Aravindh Raman, Ignacio Castro, Gareth Tyson. Collaborative Content Moderation in the Fediverse.  [[PDF](https://arxiv.org/pdf/2501.05871)]
+* {Jeong25} Ujun Jeong, Lynnette Hui Xian Ng, Kathleen M. Carley, Huan Liu. Navigating Decentralized Online Social Networks: An Overview of Technical and Societal Challenges in Architectural Choices. [[PDF](https://arxiv.org/abs/2504.00071)]
