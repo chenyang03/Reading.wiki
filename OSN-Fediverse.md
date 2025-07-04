@@ -24,7 +24,7 @@
 * {Liu25} Yuhan Liu, Emmy Song, Owen Xingjian Zhang, Jewel Merriman, Lei Zhang, Andrés Monroy-Hernández. Understanding Decentralized Social Feed Curation on Mastodon. Proc. of ACM CSCW, 2025. `presents findings from a two-part interview study with 21 Mastodon users, exploring how they perceive, interact with, and manage their current feeds, and how we can better empower users to personalize their feeds on Mastodon`
 * {Guan25} Maggie Yongqi Guan, Yaman Yu, and Kanye Ye Wang. 2025. Using Affordance to Understand Usability of Web3 Social Media. Proc. of ACM CHI, 2025,
 
-# Migration from Twitter / between instances
+# Migration from Twitter / between instances / Cross-Site Linking
 * {Kupferschmidt22} Kai Kupferschmidt. As Musk reshapes Twitter, academics ponder taking flight. Science, 2022, 378(6620):583-584.
 * **{He23}** Jiahui He, Haris Bin Zia, Ignacio Castro, Aravindh Raman, Nishanth Sastry and Gareth Tyson. Flocking to Mastodon: Tracking the Great Twitter Migration. Proc. of ACM IMC, 2023. `content of tweets as well as the number of URLs, the number of likes, and the length of tweets are effective metrics for the prediction of user migration`
 * {Cava23} Lucio La Cava, Luca Maria Aiello & Andrea Tagarelli. Drivers of social influence in the Twitter migration to Mastodon. Scientific Reports, 2023, volume 13, Article number: 21626. `analyzed the social network and the public conversations of about 75,000 migrated users and observed that the temporal trace of their migrations is compatible with a phenomenon of social influence, as described by a compartmental epidemic model of information diffusion`
@@ -33,6 +33,7 @@
 * **{Zia24a}** Haris Bin Zia, Jiahui He, Ignacio Castro and Gareth Tyson. Fediverse Migrations: A Study of User Account Portability on the Mastodon Social Network. Proc. of ACM IMC, 2024. `we have explored user switching between Mastodon instances and made several key observations`
 * {Radivojevic25} Kristina Radivojevic, D.J. Adams, Griffin Laszlo, Felixander Kery and Tim Weninger. User migration in the Twitter diaspora. EPJ Data Science, 2025, 14:36. `Surprisingly, our findings indicate that users with larger followings on X/Twitter are more likely to migrate`
 * {Ng25} Yee Man Margaret Ng and Rik Ray. The journalists’ exodus: Navigating the transition from Twitter to Mastodon and other alternative platforms. To appear: New Media & Society. `the practical reliance on Twitter’s functionalities, audience base, and professional obligations made total abandonment challenging`
+* {Jeong25} Ujun Jeong, Alimohammad Beigi, Anique Tahir, Susan Xu Tang, H. Russell Bernard, Huan Liu. Fediverse Sharing: Cross-Platform Interaction Dynamics between Threads and Mastodon Users. Proc. of ASONAM, 2025. `we introduce FediverseSharing, the first dataset capturing interactions between 20,000+ Threads users and 20,000+ Mastodon users over a ten-month period. This dataset serves as a foundation for studying cross-platform interactions and the impact of federation as two separate platforms integrate.`
 
 # Moderation
 * **{Hassan21}** Anaobi Ishaku Hassan, Aravindh Raman, Ignacio Castro, Haris Bin Zia, Emiliano De Cristofaro, Nishanth Sastry, and Gareth Tyson. Exploring Content Moderation in the Decentralised Web: The Pleroma Case. Proc. of CoNEXT, 2021.
