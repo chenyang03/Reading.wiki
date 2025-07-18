@@ -33,6 +33,7 @@
 * [[Mobile Computing: Human Mobility Models|MC-Mobile-Models]]
 * [[Mobile Computing: Smart Cities|MC-Smart-Cities]]
 * [[Mobile Computing: Metaverse|MC-Meta]]
+* [[Mobile Computing: Large Language Models|MC-LLM]]
 * [[Computer Networks: AI for Networking]]
 * [[Computer Networks: IPFS]]
 * [[Sharing economy: Airbnb, Ofo, Mobike...|SE]]
