@@ -20,7 +20,7 @@
 * [[Online Social Networks: Social Science Theory|OSN-SP]]
 * [[Online Social Networks: Bot|OSN-bot]]
 * [[Online Social Networks: Interdisciplinary|OSN-interdisciplinary]]
-* [[Collaboration Networks & Citation Patterns|collaboration-networks-and-citation-patterns]]
+* [[Science of Science: Collaboration Networks & Citation Patterns|collaboration-networks-and-citation-patterns]]
 * [[Survey-based User Behavior Studies]]
 * [[General: Deep Learning Methods]]
 * [[General: Deep Learning Applications]]
@@ -36,7 +36,6 @@
 * [[Computer Networks: AI for Networking]]
 * [[Computer Networks: IPFS]]
 * [[Sharing economy: Airbnb, Ofo, Mobike...|SE]]
-* [[Academic Network: Connecting the Authors |AN-Co-Author]]
 * [[Human Behavior & Prediction|behavior-prediction]]
 
 
