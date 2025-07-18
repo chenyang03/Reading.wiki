@@ -2,3 +2,4 @@
 * {Zhang25} Han Zhang, Akram Bin Sediq, Ali Afana, Melike Erol-Kantarci. Mobile Traffic Prediction using LLMs with Efficient In-context Demonstration Selection. To appear: IEEE Transactions on Communications.
 * {Chen25} Daihang Chen, Yonghui Liu, Mingyi Zhou, Yanjie Zhao, Haoyu Wang, Shuai Wang, Xiao Chen, Tegawendé F. Bissyandé, Jacques Klein, and Li Li. LLM for Mobile: An Initial Roadmap. ACM Trans. Softw. Eng. Methodol., 2025, 34(5):Article 128.
 * {Rong25} Yi Rong, Yingchi Mao, Xiaoming He, Mingkai Chen. Large-Scale Traffic Flow Forecast with Lightweight LLM in Edge Intelligence. IEEE Internet of Things Magazine, 2025, 8(1):12-18.
+* {Movahedi25} Mohammad Movahedi, Juyeong Choi. The Crossroads of LLM and Traffic Control: A Study on Large Language Models in Adaptive Traffic Signal Control. IEEE Transactions on Intelligent Transportation Systems, 2025, 26(2):1701-1716.
