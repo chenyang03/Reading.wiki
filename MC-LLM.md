@@ -1,0 +1,1 @@
+* {Zhang25} Han Zhang, Akram Bin Sediq, Ali Afana, Melike Erol-Kantarci. Mobile Traffic Prediction using LLMs with Efficient In-context Demonstration Selection. To appear: IEEE Transactions on Communications.
