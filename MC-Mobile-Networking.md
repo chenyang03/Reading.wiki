@@ -18,4 +18,10 @@
 * {Zhu20} Xiao Zhu, Xiao Zhu, Xumiao Zhang, Y. Ethan Guo, Feng Qian, Z. Morley Mao. MPBond: Efficient Network-level Collaboration Among Personal Mobile Devices. Proc. of ACM MobiSys, 2020. `MPBond applies the concept of distributed multipath transport where multiple subflows can traverse different devices`
 * {Chen22} Tuochao Chen, Justin Chan and Shyamnath Gollako. Underwater Messaging Using Mobile Devices. Proc. of ACM SIGCOMM, 2022. `we design a communication system that in real-time adapts to differences in frequency responses across mobile devices, changes in multipath and noise levels at different locations and dynamic channel changes due to mobility`
 * {Kosek22} Mike Kosek, Hendrik Cech, Vaibhav Bajpai, Jörg Ott. Exploring Proxying QUIC and HTTP/3 for Satellite Communication. Proc. of IFIP Networking, 2022.
+* {Yuan22} Xinjie Yuan, Mingzhou Wu, Zhi Wang, Yifei Zhu, Ming Ma, Junjian Guo, Zhi-Li Zhang, and Wenwu Zhu. Understanding 5G Performance for Real-world Services: a Content Provider’s Perspective. Proc. of ACM SIGCOMM, 2022. 
+* {Yang22} Xinlei Yang, Hao Lin, Zhenhua Li, Feng Qian, Xingyao Li, Zhiming He, Xudong Wu, Xianlong Wang, Yunhao Liu, Zhi Liao, Daqiang Hu, Tianyin Xu. Mobile Access Bandwidth in Practice: Measurement, Analysis, and Implications. Proc. of ACM SIGCOMM, 2022. 
+* {Zanella23} André Felipe Zanella, Antonio Bazco-Nogueras, Cezary Ziemlicki, and Marco Fiore. Characterizing and Modeling Session-Level Mobile Traffic Demands from Large-Scale Measurements. Proc. of ACM IMC, 2023.
+* {Zhang23} Zhibo Zhang, Huiqiang Wang, Hongwu Lv, Jiayu Sun, Guodong Li, Xin Han. CHAT: Accurate Network Latency Measurement for 5G E2E Networks. IEEE/ACM Transactions on Networking, 2023, 31(6):2854 - 2869.
+* {Ye24} Wei Ye, Xinyue Hu, Steven Sleder, Anlan Zhang, Udhaya Kumar Dayalan, Ahmad Hassan, Rostand A. K. Fezeu, Akshay Jajoo, Myungjin Lee, Eman Ramadan, Feng Qian, Zhi-Li Zhang. Dissecting Carrier Aggregation in 5G Networks: Measurement, QoE Implications and Prediction. Proc. of ACM SIGCOMM, 2024. 
+
 
