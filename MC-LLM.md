@@ -7,3 +7,4 @@
 * {Rong25} Yi Rong, Yingchi Mao, Xiaoming He, Mingkai Chen. Large-Scale Traffic Flow Forecast with Lightweight LLM in Edge Intelligence. IEEE Internet of Things Magazine, 2025, 8(1):12-18.
 * {Movahedi25} Mohammad Movahedi, Juyeong Choi. The Crossroads of LLM and Traffic Control: A Study on Large Language Models in Adaptive Traffic Signal Control. IEEE Transactions on Intelligent Transportation Systems, 2025, 26(2):1701-1716.
 * {Xu25} Daliang Xu, Wangsong Yin, Hao Zhang, Xin Jin, Ying Zhang, Shiyun Wei. EdgeLLM: Fast On-Device LLM Inference With Speculative Decoding. IEEE Transactions on Mobile Computing, 2025, 24(4):3256-3273.
+* {Xue25} Nan Xue, Yaping Sun, Zhiyong Chen, Meixia Tao, Xiaodong Xu, Liang Qian, Shuguang Cui, Wenjun Zhang, and Ping Zhang. WDMoE: Wireless Distributed Mixture of Experts for Large Language Models. IEEE Transactions on Wireless Communications.
