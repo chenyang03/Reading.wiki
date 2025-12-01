@@ -1,4 +1,4 @@
-# collaboration netwokrs
+# collaboration networks
 * {Moody04} James Moody. The Structure of a Social Science Collaboration Network: Disciplinary Cohesion from 1963 to 1999. American Sociological Review, 2004, 69(2):213-238. [PDF](https://worldpece.org/sites/default/files/artifacts/media/pdf/000312240406900204.pdf) 
 * {Guimerà05} Roger Guimerà, Brian Uzzi, Jarrett Spiro, and Luís A. Nunes Amaral. Team assembly mechanisms determine collaboration network structure and team performance. Science, 2005, 308(5722):697-702. `develop a model for the assembly of teams of creative agents in which the selection of the members of a team is controlled by three parameters: (i) the number, m, of team members; (ii) the probability, p, of selecting incumbents, that is, agents already belonging to the network; and (iii) the propensity, q, of incumbents to select past collaborators.`
 * {Tang08} Jie Tang, Jing Zhang, Limin Yao, Juanzi Li, Li Zhang, and Zhong Su. ArnetMiner: extraction and mining of academic social networks. Proc. of ACM KDD, 2008.
