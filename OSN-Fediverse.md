@@ -49,11 +49,11 @@
 * **{Cava25}** Lucio La Cava , Andrea Tagarelli. Safeguarding Decentralized Social Media: LLM Agents for Automating Community Rule Compliance. Online Social Networks and Media, 2025, 48:100319. `By analyzing over 50,000 posts from hundreds of Mastodon servers, we find that AI-agents effectively detect non-compliant content, grasp linguistic subtleties, and adapt to diverse community contexts. Most agents also show high inter-rater reliability and consistency in score justification and suggestions for compliance`
 * {Hwang25} Sohyeon Hwang, Priyanka Nanayakkara, and Yan Shvartzshnaider. Trust and Friction: Negotiating How Information Flows Through Decentralized Social Media. 2025, 9(7):Article CSCW335. `To better understand how community governance shapes privacy expectations on decentralized social media, we conducted a semi-structured interview with 23 users of the Fediverse, a decentralized social media network. Our findings illustrate important factors that shape a community’s understandings of information flows, such as rules and proactive efforts from admins who are perceived as trustworthy`
 
-# Policy, Governancy & Privacy
+# Policy, Politics, Governancy & Privacy
 * {Zulli20} Diana Zulli, Miao Liu, Robert Gehl. Rethinking the “social” in “social media”: Insights into topology, abstraction, and scale on the Mastodon social network. New Media & Society, 2020, 22(7):1188–1205.
 * {Gehl23} Robert W. Gehl & Diana Zulli. The digital covenant: non-centralized platform governance on the mastodon social network, Information, Communication & Society, 2023, 26(16):3275-3291.
 * **{Tosch24}** Emma Tosch, Luis Garcia, Cynthia Li, Chris Martens. Privacy Policies on the Fediverse: A Case Study of Mastodon Instances. Proceedings on Privacy Enhancing Technologies, 2024, 4:700-733.
-
+* {Tkacz25} Nathaniel Tkacz and Robert W. Gehl. After Twitter: Fragmentation, Platform Polities and Protective Sociality. Social Media + Society, 2025, 11(3). `By way of an overview of alternatives and competitors including Bluesky, Mastodon, Threads, Truth Social and more, we observe a social media fragmentation. Such fragmentation is not solely driven by economic forces or technological development and instead is understood along explicitly political lines`
 
 # Crawler 
 * {Zia24b} Haris Bin Zia, Ignacio Castro, and Gareth Tyson. Mastodoner: A Command-line Tool and Python Library for Public Data Collection from Mastodon. Proc. of ACM CIKM, 2024. [[Code](https://github.com/harisbinzia/mastodoner)]
