@@ -28,6 +28,8 @@ and personality traits that are statistically indistinguishable from a random hu
 * {Mouronte-López24} Mary Luz Mouronte-López, Javier Gómez Sánchez-Seco & Rosa M. Benito. Patterns of human and bots behaviour on Twitter conversations about sustainability. Scientific Reports, 2024, 14: Article 3223.
 * {Baudier25} Patricia Baudier, Elodie de Boissieu. Are social media robot influencers credible? A cross-continental analysis in a fashion context. Computers in Human Behavior, 2025, 162:108447. `The impact on attitude of expertise, physical attractiveness, content attractiveness, and trustworthiness is demonstrated. The anthropomorphic appearance of the robot influencer is considered a key element.`
 * {Piao25} Jinghua Piao, Zhihong Lu, Chen Gao, and Yong Li. Social Bots Meet Large Language Model: Political Bias and Social Learning Inspired Mitigation Strategies. Proc. of WWW, 2025. `we systematically assess political bias in LLM-driven social agents, by examining how it emerges as these agents self-reflect, communicate, and understand others during social interactions | Inspired by the social learning theory, we propose to mitigate political bias by guiding these agents to emulate how humans learn to behave`
+* {Wan25} Herun Wan, Minnan Luo, Zihan Ma, Guang Dai, Xiang Zhao. How Do Social Bots Participate in Misinformation Spread? A Comprehensive Dataset and Analysis. Proc. of EMNLP, 2025. `We construct a large-scale dataset that includes annotations for both misinformation and social
+bots` [[Data](https://github.com/whr000001/MisBot)]
 
 # Bot detection
 * {Beskow19} David M. Beskow, Kathleen M. Carley. Its all in a name: detecting and labeling bots by their name. Computational and Mathematical Organization Theory, 2019, 25:24–35.
