@@ -105,6 +105,7 @@ Aware Mixtures of Modal-Specific Experts. Proc. of SIGIR, 2023. `we propose BotM
 * {Unlu24} Ali Unlu, Sophie Truong, Nitin Sawhney, Jonas Sivelä, Tuukka Tammi. Long-term assessment of social amplification of risk during COVID-19: challenges to public health agencies amid misinformation and vaccine stance. Journal of Computational Social Science, 2024, 7:809–836. `underscores the need to understand social media dynamics to counter misinformation and foster accurate public communication on COVID-19 and vaccination`
 * {Wan25} Herun Wan, Minnan Luo, Zihan Ma, Guang Dai, Xiang Zhao. How Do Social Bots Participate in Misinformation Spread? A Comprehensive Dataset and Analysis. Proc. of EMNLP, 2025. `We construct a large-scale dataset that includes annotations for both misinformation and social
 bots` [[Data](https://github.com/whr000001/MisBot)]
+* {Qiao25} Boyu Qiao, Kun Li, Wei Zhou, Songlin Hu. Dynamic Simulation Framework for Disinformation Dissemination and Correction With Social Bots. Proc. of EMNLP Findings, 2025. `propose MADD, a Multi-Agent-based framework for Disinformation Dissemination`
 
 # Dataset
 * {Feng21a} Shangbin Feng, Herun Wan, Ningnan Wang, Jundong Li, Minnan Luo. TwiBot-20: A Comprehensive Twitter Bot Detection Benchmark. Proc. of ACM CIKM, 2021. `TwiBot-20, a massive Twitter bot detection benchmark, which contains 229,573 users, 33,488,192 tweets, 8,723,736 user property items and 455,958 follow relationships`
