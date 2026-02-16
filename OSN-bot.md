@@ -108,6 +108,7 @@ that exhibit similar behaviors, including posting machine-generated content and 
 * {Unlu24} Ali Unlu, Sophie Truong, Nitin Sawhney, Jonas Sivelä, Tuukka Tammi. Long-term assessment of social amplification of risk during COVID-19: challenges to public health agencies amid misinformation and vaccine stance. Journal of Computational Social Science, 2024, 7:809–836. `underscores the need to understand social media dynamics to counter misinformation and foster accurate public communication on COVID-19 and vaccination`
 * {Wan25} Herun Wan, Minnan Luo, Zihan Ma, Guang Dai, Xiang Zhao. How Do Social Bots Participate in Misinformation Spread? A Comprehensive Dataset and Analysis. Proc. of EMNLP, 2025. `We construct a large-scale dataset that includes annotations for both misinformation and social
 bots` [[Data](https://github.com/whr000001/MisBot)]
+* {Minici25} Marco Minici, Luca Luceri, Francesco Fabbri, Emilio Ferrara. IOHunter: Graph Foundation Model to Uncover Online Information Operations. Proc. of AAAI, 2025. `IO coordination extends beyond automated bots, highlighting the role of human-operated trolls in these operations`
 * {Qiao25} Boyu Qiao, Kun Li, Wei Zhou, Songlin Hu. Dynamic Simulation Framework for Disinformation Dissemination and Correction With Social Bots. Proc. of EMNLP Findings, 2025. `propose MADD, a Multi-Agent-based framework for Disinformation Dissemination`
 
 # Dataset
