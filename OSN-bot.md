@@ -124,4 +124,5 @@ bots` [[Data](https://github.com/whr000001/MisBot)]
 * {Feng22b} Shangbin Feng, Zhaoxuan Tan, Herun Wan, et al. TwiBot-22: Towards Graph-Based Twitter Bot Detection. Proc. of NeurIPS, 2022. [[Twibot22 Dataset]](https://twibot22.github.io/)
 * {Yang24} Kai-Cheng Yang and Filippo Menczer. Anatomy of an AI-powered malicious social botnet. Journal of Quantitative Description: Digital Media, 2024, 4:1-36. [[Fox8-23 Dataset](https://zenodo.org/records/8035290)]
 * [IU Bot Repository](https://botometer.osome.iu.edu/bot-repository/datasets.html)
+* {Shi25} Shuhao Shi, Kai Qiao, Zihao Liu, Jie Yang, Chen Chen, Jian Chen, Bin Yan. MGTAB: A Multi-Relational Graph-Based Twitter Account Detection Benchmark. Neurocomputing, 2025, 647:130490. [[Dataset](https://github.com/GraphDetec/MGTAB)]
 * {Qiao25} Boyu Qiao, Kun Li, Wei Zhou, Shilong Li, Qianqian Lu, Songlin Hu. BotSim: LLM-Powered Malicious Social Botnet Simulation. Proc. of AAAI, 2025. [[Dataset](https://github.com/QQQQQQBY/BotSim/)]
