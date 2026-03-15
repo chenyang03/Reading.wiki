@@ -1,4 +1,8 @@
-# Graph-based
+# Fake News
+* {Wu24} Jiaying Wu, Jiafeng Guo, and Bryan Hooi. Fake News in Sheep’s Clothing: Robust Fake News Detection Against LLM-Empowered Style
+Attacks. Proc. of ACM KDD, 2024. `LLM-camouflaged fake news content significantly undermines the effectiveness of state-of-the-art text-based detectors `
+
+# Malicious accounts: Graph-based
 * {Viswanath10} Bimal Viswanath, Ansley Post, Krishna P. Gummadi, Alan Mislove. An Analysis of Social Network-Based Sybil Defenses. In Proc. of ACM SIGCOMM, 2010. `community detection`
 * {Sirivianos11} Michael Sirivianos, Kyungbaek Kim, and Xiaowei Yang. Introducing Social Trust to Collaborative Spam Mitigation. In Proc. of IEEE INFOCOM, 2011.
 * {Cao12} Qiang Cao, Michael Sirivianos, Xiaowei Yang, and Tiago Pregueiro. Aiding the Detection of Fake Accounts in Large Scale Social Online Services. Proc. of USENIX/ACM NSDI, 2012. `Social graph-based sybil detection, deployment in Tuenti`
@@ -23,7 +27,7 @@
 * {Li18}  Chaozhuo Li, Senzhang Wang, Lifang He, Philip S. Yu, Yanbo Liang, Zhoujun Li. SSDMV: Semi-Supervised Deep Social Spammer Detection by Multi-view Data Fusion. Proc. of IEEE ICDM, 2018. `a semi-supervised deep learning model for social spammer detection` 
 * {Sedhai18} Surendra Sedhai and Aixin Sun. Semi-Supervised Spam Detection in Twitter Stream. IEEE Transactions on Computational Social Systems, 2018, 5(1):169-175. `adaptively learns patterns of new spam activities and maintain good accuracy for spam detection in a tweet stream`
 
-# Deep Learning
+# Malicious accounts: Deep Learning
 * {Li19} Ao Li, Zhou Qin, Runshi Liu, Yiqun Yang, Dong Li. Spam Review Detection with Graph Convolutional Networks. Proc. of ACM CIKM, 2019. `GCN-based heterogeneous graph spam detection algorithm which works on a bipartite graph with edge attributes at Xianyu`
 * {Xia19} Zenghua Xia, Chang Liu, Neil Zhenqiang Gong, Qi Li, Yong Cui, Dawn Song. Characterizing and Detecting Malicious Accounts in Privacy-Centric Mobile Social Networks: A Case Study. Proc. of KDD, 2019. `We observe that both methods produce similar accuracy, but CNN delivers better runtime performance` [PDF](http://people.duke.edu/~zg70/papers/kdd19.pdf)
 * {Xu21} Teng Xu, Gerard Goossen, Huseyin Kerem Cevahir, Sara Khodeir, Yingyezhe Jin, Frank Li, Shawn Shan, Sagar Patel, David Freeman, and Paul Pearce. Deep Entity Classification: Abusive Account Detection for Online Social Networks. Proc. of USENIX Security Symposium, 2021. [PDF](https://frankli.ece.gatech.edu/papers/fb_dec_usenix2021.pdf)
@@ -31,7 +35,7 @@
 * {Gong23} Qingyuan Gong, Yushan Liu, Jiayun Zhang, Yang Chen, Qi Li, Yu Xiao, Xin Wang, Pan Hui. Detecting Malicious Accounts in Online Developer Communities Using Deep Learning. IEEE Transactions on Knowledge and Data Engineering, 2023, 35(10):10633-10649.
 * {Sánchez-Corcuera24} Rubén Sánchez-Corcuera, Arkaitz Zubiaga, Aitor Almeida. Early Detection and Prevention of Malicious User Behavior on Twitter Using Deep Learning Techniques. IEEE Transactions on Computational Social Systems, 2024, 11(5):6649-6661. `advocate for a forward-thinking methodology, which utilizes user data to foresee and mitigate potential threats before their realization, thereby cultivating more secure, equitable, and unbiased online communities` 
 
-# Deep Learning (App/relevant)
+# Malicious accounts: Deep Learning (App/relevant)
 * {Liu18} Ziqi Liu, Chaochao Chen, Xinxing Yang, Jun Zhou, Xiaolong Li, and Le Song. Heterogeneous Graph Neural Networks for Malicious Account Detection. Proc. of ACM CIKM, 2018. `malicious account detection in Alipay; account-device graphs`
 * {Babaev19} Dmitrii Babaev, Maxim Savchenko, Alexander Tuzhilin, and Dmitrii Umerenkov. E.T.-RNN: Applying Deep Learning to Credit Loan Applications. Proc. of ACM KDD, 2019. `used RNNs on fine grained transnational data to compute credit scores for the loan applicants`
 * {Zhan18} Qing Zhan and Hang Yin. A loan application fraud detection method based on knowledge graph and neural network. Proc. of the 2nd International Conference on Innovation in Artificial Intelligence (ICIAI), 2018.
