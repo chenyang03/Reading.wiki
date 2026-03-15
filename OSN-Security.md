@@ -5,6 +5,7 @@ Attacks. Proc. of ACM KDD, 2024. `LLM-camouflaged fake news content significantl
 
 # Rumor
 * {Sun22} Mengzhu Sun, Xi Zhang, Jiaqi Zheng, Guixiang Ma. DDGCN: Dual Dynamic Graph Convolutional Networks for Rumor Detection on Social Media. Proc. of AAAI, 2022. `model the dynamics of messages in propagation as well as the dynamics of the background knowledge from Knowledge graphs in one unified framework`
+* {He25} Qiang He, Zelin Zhang, Tingting Bi, Hui Fang, Xiushuang Yi, and Keping Yu. Adaptive Rumor Suppression on Social Networks: A Multi-Round Hybrid Approach. ACM Trans. Knowl. Discov. Data., 2025, 19(2):Article 31. `introduce the concept of Adaptive Rumor Suppression (ARS), which aims to dynamically counter rumors by taking into account the nuances of propagation dynamics and the surrounding environmental context`
 * {Zeng26} Fengzhu Zeng, Qian Shao, Ling Cheng, Wei Gao, Shih-Fen Cheng, Jing Ma, and Cheng Niu. LLM-based Few-Shot Early Rumor Detection with Imitation Agent. Proc. of ACM KDD, 2026. `propose a novel EARD framework that combines an autonomous agent and an LLM-based detection model, where the agent acts as a reliable decision-maker for early time point determination, while the LLM serves as a powerful rumor detector.` 
 
 # Malicious accounts: Graph-based
