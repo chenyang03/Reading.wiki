@@ -1,4 +1,5 @@
 # Fake News
+* {Wang23} Haoran Wang, Yingtong Dou, Canyu Chen, Lichao Sun, Philip S. Yu, and Kai Shu. Attacking Fake News Detectors via Manipulating News Social Engagement. Proc. of WWW, 2023. `first adversarial attack framework against Graph Neural Network (GNN)-based fake news detectors to probe their robustness.` 
 * {Wu24} Jiaying Wu, Jiafeng Guo, and Bryan Hooi. Fake News in Sheep’s Clothing: Robust Fake News Detection Against LLM-Empowered Style
 Attacks. Proc. of ACM KDD, 2024. `LLM-camouflaged fake news content significantly undermines the effectiveness of state-of-the-art text-based detectors `
 
