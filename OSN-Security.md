@@ -5,6 +5,7 @@ Attacks. Proc. of ACM KDD, 2024. `LLM-camouflaged fake news content significantl
 
 # Rumor
 * {Sun22} Mengzhu Sun, Xi Zhang, Jiaqi Zheng, Guixiang Ma. DDGCN: Dual Dynamic Graph Convolutional Networks for Rumor Detection on Social Media. Proc. of AAAI, 2022. `model the dynamics of messages in propagation as well as the dynamics of the background knowledge from Knowledge graphs in one unified framework`
+* {Huang22} Zhen Huang, Zhilong Lv, Xiaoyun Han, Binyang Li, Menglong Lu, Dongsheng Li. Social Bot-Aware Graph Neural Network for Early Rumor Detection. Proc. of COLING, 2022. `aims at early rumor detection by accounting for social bots’ behavior, and presents a Social Bot-Aware Graph Neural Network, named SBAG.` 
 * {Hu23} Xuming Hu, Zhijiang Guo, Junzhe Chen, Lijie Wen, and Philip S. Yu. MR2: A Benchmark for Multimodal Retrieval-Augmented Rumor Detection in Social Media. Proc. of ACM SIGIR, 2023. `a multimodal multilingual retrieval-
 augmented dataset for rumor detection.`
 * {Yang23} Chang Yang, Peng Zhang,  Wenbo Qiao, Hui Gao, Jiaming Zhao. Rumor Detection on Social Media with Crowd Intelligence and ChatGPT-Assisted Networks. Proc. of EMNLP, 2023. `propose a Crowd Intelligence and ChatGPT-Assisted Network(CICAN) for rumor classification`
