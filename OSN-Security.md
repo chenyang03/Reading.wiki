@@ -3,6 +3,9 @@
 * {Wu24} Jiaying Wu, Jiafeng Guo, and Bryan Hooi. Fake News in Sheep’s Clothing: Robust Fake News Detection Against LLM-Empowered Style
 Attacks. Proc. of ACM KDD, 2024. `LLM-camouflaged fake news content significantly undermines the effectiveness of state-of-the-art text-based detectors `
 
+# Rumor
+* {Zeng26} Fengzhu Zeng, Qian Shao, Ling Cheng, Wei Gao, Shih-Fen Cheng, Jing Ma, and Cheng Niu. LLM-based Few-Shot Early Rumor Detection with Imitation Agent. Proc. of ACM KDD, 2026. `propose a novel EARD framework that combines an autonomous agent and an LLM-based detection model, where the agent acts as a reliable decision-maker for early time point determination, while the LLM serves as a powerful rumor detector.` 
+
 # Malicious accounts: Graph-based
 * {Viswanath10} Bimal Viswanath, Ansley Post, Krishna P. Gummadi, Alan Mislove. An Analysis of Social Network-Based Sybil Defenses. In Proc. of ACM SIGCOMM, 2010. `community detection`
 * {Sirivianos11} Michael Sirivianos, Kyungbaek Kim, and Xiaowei Yang. Introducing Social Trust to Collaborative Spam Mitigation. In Proc. of IEEE INFOCOM, 2011.
