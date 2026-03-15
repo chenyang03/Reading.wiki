@@ -22,7 +22,7 @@ augmented dataset for rumor detection.`
 * {Li22} Siyu Li, Jin Yang, Gang Liang, Tianrui Li, Kui Zhao. SybilFlyover: Heterogeneous graph-based fake account detection model on social networks. Knowledge-Based Systems, 2022.  `content-based social network information is injected into the model using a method based on prompt learning to achieve more accurate modeling of the real state of an OSN`
 * {Amira24} Abdelouahab Amira, Abdelouahid Derhab, Samir Hadjar, Mustapha Merazka, Md. Golam Rabiul Alam, and Mohammad Mehedi Hassan. Detection and Analysis of Fake News Users’ Communities in Social Media. IEEE Transactions on Computational Social Systems, 2024, 11(4):5050-5059. `propose a spatial–temporal similarity graph, a novel graph structure that connects social accounts that participate in the early stage of similar fake news campaigns`
 
-# Supervised ML
+# Malicious accounts: Supervised ML
 * {Yang11} Zhi Yang, Christo Wilson, et al. Uncovering Social Network Sybils in the Wild. Proc. of ACM IMC, 2011. `SVM, ground truth from renren, Sybils are not connected`
 * {Chu12} Zi Chu, Steven Gianvecchio, Haining Wang, and Sushil Jajodia. Detecting Automation of Twitter Accounts: Are You a Human, Bot, or Cyborg? IEEE Transactions on Dependable and Secure Computing, 9(6):811–824.
 `difference among human, bot and cyborg / entropy - tweeting interval - automation`
