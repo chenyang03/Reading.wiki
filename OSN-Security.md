@@ -4,6 +4,7 @@
 Attacks. Proc. of ACM KDD, 2024. `LLM-camouflaged fake news content significantly undermines the effectiveness of state-of-the-art text-based detectors `
 
 # Rumor
+### Rumor Detection
 * {Sun22} Mengzhu Sun, Xi Zhang, Jiaqi Zheng, Guixiang Ma. DDGCN: Dual Dynamic Graph Convolutional Networks for Rumor Detection on Social Media. Proc. of AAAI, 2022. `model the dynamics of messages in propagation as well as the dynamics of the background knowledge from Knowledge graphs in one unified framework`
 * {Naumzik22} Christof Naumzik and Stefan Feuerriegel. Detecting False Rumors from Retweet Dynamics on Social Media. Proc. of WWW, 2022. `develop a novel probabilistic mixture model that classifies true vs. false rumors
 based on the underlying spreading process`
@@ -12,9 +13,11 @@ based on the underlying spreading process`
 augmented dataset for rumor detection.`
 * {Yang23} Chang Yang, Peng Zhang,  Wenbo Qiao, Hui Gao, Jiaming Zhao. Rumor Detection on Social Media with Crowd Intelligence and ChatGPT-Assisted Networks. Proc. of EMNLP, 2023. `propose a Crowd Intelligence and ChatGPT-Assisted Network(CICAN) for rumor classification`
 * {Zhang24} Huaiwen Zhang, Xinxin Liu, Qing Yang, Yang Yang, Fan Qi, Shengsheng Qian, and Changsheng Xu. T3RD: Test-Time Training for Rumor Detection on Social Media. Proc. of WWW, 2024. `introduce the Test-Time Training for Rumor Detection (T3RD) to enhance the performance of rumor detection models on low-resource datasets` 
-* {Gao24} Fei Gao, Qiang He, Xingwei Wang, Lin Qiu, Min Huang. An Efficient Rumor Suppression Approach With Knowledge Graph Convolutional Network in Social Network. IEEE Transactions on Computational Social Systems, 2024, 11(5):6254-6267. `propose the two-stage user opinion rumor propagation model (TSUORP), which fully incorporates the timing of official releases of rumor-refuting information and their influence on the generation of rumors propagation`
-* {He25} Qiang He, Zelin Zhang, Tingting Bi, Hui Fang, Xiushuang Yi, and Keping Yu. Adaptive Rumor Suppression on Social Networks: A Multi-Round Hybrid Approach. ACM Trans. Knowl. Discov. Data., 2025, 19(2):Article 31. `introduce the concept of Adaptive Rumor Suppression (ARS), which aims to dynamically counter rumors by taking into account the nuances of propagation dynamics and the surrounding environmental context`
 * {Zeng26} Fengzhu Zeng, Qian Shao, Ling Cheng, Wei Gao, Shih-Fen Cheng, Jing Ma, and Cheng Niu. LLM-based Few-Shot Early Rumor Detection with Imitation Agent. Proc. of ACM KDD, 2026. `propose a novel EARD framework that combines an autonomous agent and an LLM-based detection model, where the agent acts as a reliable decision-maker for early time point determination, while the LLM serves as a powerful rumor detector.` 
+### Rumor Suppression
+* {Gao24} Fei Gao, Qiang He, Xingwei Wang, Lin Qiu, Min Huang. An Efficient Rumor Suppression Approach With Knowledge Graph Convolutional Network in Social Network. IEEE Transactions on Computational Social Systems, 2024, 11(5):6254-6267. `propose the two-stage user opinion rumor propagation model (TSUORP), which fully incorporates the timing of official releases of rumor-refuting information and their influence on the generation of rumors propagation`
+* {Gao24} Fei Gao, Xingwei Wang, Qiang He. Multi-Feature Rumor Suppression Mechanism Based on Community Division in Social Networks. IEEE Transactions on Network Science and Engineering, 2024, 11(2):2047-2061. `proposes the Multi-feature Rumor Propagation Model (MFRPM) and defines the problem of minimizing the influence of multi-feature rumors`
+* {He25} Qiang He, Zelin Zhang, Tingting Bi, Hui Fang, Xiushuang Yi, and Keping Yu. Adaptive Rumor Suppression on Social Networks: A Multi-Round Hybrid Approach. ACM Trans. Knowl. Discov. Data., 2025, 19(2):Article 31. `introduce the concept of Adaptive Rumor Suppression (ARS), which aims to dynamically counter rumors by taking into account the nuances of propagation dynamics and the surrounding environmental context`
 
 # Malicious accounts: Graph-based
 * {Viswanath10} Bimal Viswanath, Ansley Post, Krishna P. Gummadi, Alan Mislove. An Analysis of Social Network-Based Sybil Defenses. In Proc. of ACM SIGCOMM, 2010. `community detection`
