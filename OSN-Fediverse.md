@@ -60,6 +60,9 @@
 * **{Tosch24}** Emma Tosch, Luis Garcia, Cynthia Li, Chris Martens. Privacy Policies on the Fediverse: A Case Study of Mastodon Instances. Proceedings on Privacy Enhancing Technologies, 2024, 4:700-733.
 * {Tkacz25} Nathaniel Tkacz and Robert W. Gehl. After Twitter: Fragmentation, Platform Polities and Protective Sociality. Social Media + Society, 2025, 11(3). `By way of an overview of alternatives and competitors including Bluesky, Mastodon, Threads, Truth Social and more, we observe a social media fragmentation. Such fragmentation is not solely driven by economic forces or technological development and instead is understood along explicitly political lines`
 
+# CNS
+* {Kupferschmidt25} Kai Kupferschmidt. 'Good boring': How Bluesky is shaping scientists' discourse. Science, 2025, 387(6730):123-124. `The fast-growing platform may be more equitable than X, but gives scientists a smaller stage. `
+
 # Crawler 
 * {Zia24b} Haris Bin Zia, Ignacio Castro, and Gareth Tyson. Mastodoner: A Command-line Tool and Python Library for Public Data Collection from Mastodon. Proc. of ACM CIKM, 2024. [[Code](https://github.com/harisbinzia/mastodoner)]
 * **{Min25}** Shaojie Min, Shaobin Wang, Yaxiao Luo, Min Gao, Qingyuan Gong, Yu Xiao, Yang Chen. FediLive: A Framework for Collecting and Preprocessing Snapshots of Decentralized Online Social Networks. Proc. of the Web Conference (WWW’25), Resource Track, Sydney, Australia, Apr.-May 2025. [[Code](https://github.com/FDUDataNET/FediLive)]
