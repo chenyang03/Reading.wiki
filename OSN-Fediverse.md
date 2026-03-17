@@ -25,6 +25,7 @@
 * {Hironaka24} Shiori Hironaka, Mitsuo Yoshida,  Kazuyuki Shudo. Comparing User Activity on X and Mastodon. Proc. of IEEE BigData, 2024. `reports on the differences in user activity between Twitter and Mastodon, a prominent example of decentralized social media`
 * {Liu25} Yuhan Liu, Emmy Song, Owen Xingjian Zhang, Jewel Merriman, Lei Zhang, Andrés Monroy-Hernández. Understanding Decentralized Social Feed Curation on Mastodon. Proc. of ACM CSCW, 2025. `presents findings from a two-part interview study with 21 Mastodon users, exploring how they perceive, interact with, and manage their current feeds, and how we can better empower users to personalize their feeds on Mastodon`
 * {Guan25} Maggie Yongqi Guan, Yaman Yu, and Kanye Ye Wang. 2025. Using Affordance to Understand Usability of Web3 Social Media. Proc. of ACM CHI, 2025,
+* {Mosleh25} Mohsen Mosleh, Jennifer Allen, and David G. Rand. Divergent patterns of engagement with partisan and low-quality news across seven social media platforms. Proceedings of the National Academy of Sciences, 2025, 122(44):e2425739122. `When analyzing over 10 million posts across 7 social media platforms, we find stark differences across platforms in the political lean and quality of news shared, as well as qualitatively different patterns of engagement.`
 
 # Migration from Twitter / between instances / Cross-Site Linking
 * {Kupferschmidt22} Kai Kupferschmidt. As Musk reshapes Twitter, academics ponder taking flight. Science, 2022, 378(6620):583-584.
