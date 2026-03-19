@@ -63,6 +63,7 @@
 
 # CNS
 * {Kupferschmidt25} Kai Kupferschmidt. 'Good boring': How Bluesky is shaping scientists' discourse. Science, 2025, 387(6730):123-124. `The fast-growing platform may be more equitable than X, but gives scientists a smaller stage. `
+* {Fieldhouse25} Rachel Fieldhouse. Research posts on Bluesky are more original — and get better engagement. Nature, 2025, 645:295-296
 
 # Crawler 
 * {Zia24b} Haris Bin Zia, Ignacio Castro, and Gareth Tyson. Mastodoner: A Command-line Tool and Python Library for Public Data Collection from Mastodon. Proc. of ACM CIKM, 2024. [[Code](https://github.com/harisbinzia/mastodoner)]
