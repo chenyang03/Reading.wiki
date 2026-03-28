@@ -53,6 +53,7 @@
 * {Hwang25} Sohyeon Hwang, Priyanka Nanayakkara, and Yan Shvartzshnaider. Trust and Friction: Negotiating How Information Flows Through Decentralized Social Media. 2025, 9(7):Article CSCW335. `To better understand how community governance shapes privacy expectations on decentralized social media, we conducted a semi-structured interview with 23 users of the Fediverse, a decentralized social media network. Our findings illustrate important factors that shape a community’s understandings of information flows, such as rules and proactive efforts from admins who are perceived as trustworthy`
 * **{Sokoto26}** Saidu Sokoto, Leonhard Balduf, Onur Ascigil, Gareth Tyson, Ignacio Castro, Björn Scheuermann, Andrea Baronchelli, and Michał Król. Open or Blocked Skies? Community Moderation Practices in Bluesky. Proc. of WWW, 2026. `our study provides empirical grounding for designing future moderation systems that are transparent, pluralistic, and resistant to centralized control`
 * **{Gao26}** Min Gao, Wen Wen, Haoran Du, Qiang Duan, Yu Xiao, Yupeng Li, Xin Wang, Pan Hui and Yang Chen. FediScan: Collaborative Social Bot Detection in the Fediverse. Proc. of WWW, 2026. 
+* {Bono26} Carlo Alberto Bono, Nick Liu, Giuseppe Russo, Francesco Pierri. Self-Moderation in the Decentralized Era: Decoding Blocking Behavior on Bluesky. Proc. of AAAI ICWSM, 2026. ` This study examines blocking on Bluesky, analyzing more than 100M actions by nearly 2M users over three months`
 
 
 # Policy, Politics, Governancy & Privacy
