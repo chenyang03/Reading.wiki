@@ -31,3 +31,6 @@ augmented dataset for rumor detection.`
 * {Zhong25} Xiaojing Zhong, Jing Zhang, Aojing Wang, Guiyun Liu, Feiqi Deng, Jianhui Wang. Rumor Suppression in a Three-Layer Network: A Reinforcement Learning Algorithm. IEEE Transactions on Network Science and Engineering, 2025, 12(3):2292-2307. `constructs a three-layer network rumor control model (SICR-3M3W) that considers the dual refutation mechanism and formulates an optimal control problem for this model`
 * {He26} Qiang He, Zhen Tang, Runze Jiang, Zelin Zhang, Hui Fang, Xingwei Wang, Lianbo Ma, and Keping Yu. Uncertainty Rumor Blocking in Social Networks: A Graph Inverse Reinforcement Learning Approach. IEEE Transactions on Networking, 2026. `introduce the concept of
 Uncertainty Rumor Blocking, where they address the uncertainty surrounding rumor node locations by considering a set of suspicious nodes, each associated with a probability indicating the likelihood of rumor propagation. `
+### Survey
+* {Pattanaik23} Barsha Pattanaik, Sourav Mandal, Rudra M. Tripathy. A survey on rumor detection and prevention in social media using deep learning. Knowledge and information systems, 2023, 65(10): 3839-3880.
+* {Sattarov25} Otabek Sattarov and Jaeyoung Choi. Detection of rumors and their sources in social networks: A comprehensive survey. IEEE Transactions on Big Data, 2024, 11(3): 1528-1547.
