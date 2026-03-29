@@ -1,6 +1,7 @@
 #Welcome to Yang Chen's Reading List
 
 * [[Decentralized Online Social Networks|Decentralized-Online-Social-Networks-(DOSNs)]]
+* [[Online Social Networks: Bot|OSN-bot]]
 * [[Online Social Networks: Surveys|OSN-Social-Survey]]
 * [[Online Social Networks: Social Graph Analysis|OSN-Social-Graph]]
 * [[Online Social Networks: User Behavior Analysis|OSN-User-Behavior]]
@@ -18,7 +19,6 @@
 * [[Online Social Networks: GitHub|OSN-GitHub]]
 * [[Online Social Networks: Structural Hole|OSN-SH]]
 * [[Online Social Networks: Social Science Theory|OSN-SP]]
-* [[Online Social Networks: Bot|OSN-bot]]
 * [[Online Social Networks: Interdisciplinary|OSN-interdisciplinary]]
 * [[Science of Science: Collaboration Networks & Citation Patterns|collaboration-networks-and-citation-patterns]]
 * [[Survey-based User Behavior Studies]]
