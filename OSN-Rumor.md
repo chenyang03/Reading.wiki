@@ -1,6 +1,7 @@
 # Rumor
 ### Rumor Behavior & Modeling
 * {Vosoughi18} Soroush Vosoughi, Deb Roy, Sinan Aral. The spread of true and false news online. Science, 2018, 359(6380):1146-1151.
+* {Ma17} Jing Ma, Wei Gao, Kam-Fai Wong. Detect rumors in microblog posts using propagation structure via kernel learning. Proc. ACL. 2017. ` provide valuable clues on how an original message is transmitted and developed over time`
 * {Xiao23} Yunpeng Xiao, Xuehong Li, Qunqing Zhang, Rui Lv, Qian Li, Rong Wang. Spreading Mosaic: An Image Restoration-Inspired Social Rumor Propagation Model. IEEE Transactions on Multimedia, 2023, 26:2906-2917. `this study proposes a rumor propagation prediction model based on image restoration technology`
 * {Pröllochs23} Nicolas Pröllochs and Stefan Feuerriegel. Mechanisms of True and False Rumor Sharing in Social Media: Collective Intelligence or Herd Behavior? Proc. ACM Hum.-Comput. Interact., 2023, 7(CSCW2):Article 287. `Based on 126,301 Twitter cascades, we find that the sharing behavior is characterized by lifetime and crowd effects that explain differences in the spread of true as opposed to false rumors`
 * {Xiao25} Yunpeng Xiao, Jinsong Yang, Wanjing Zhao, Qian Li, Yucai Pang. Cross-Domain Social Rumor-Propagation Model Based on Transfer Learning. IEEE Transactions on Neural Networks and Learning Systems, 2025, 36(4):6529-6543. `To resolve the scarce-data problem in some rumor-topic domains, this study proposes a cross-domain rumor-propagation model, which is based on transfer learning`
