@@ -29,7 +29,6 @@
 * {Mosleh25} Mohsen Mosleh, Jennifer Allen, and David G. Rand. Divergent patterns of engagement with partisan and low-quality news across seven social media platforms. Proceedings of the National Academy of Sciences, 2025, 122(44):e2425739122. `When analyzing over 10 million posts across 7 social media platforms, we find stark differences across platforms in the political lean and quality of news shared, as well as qualitatively different patterns of engagement.`
 
 # Migration from Twitter / between instances / Cross-Site Linking
-* {Kupferschmidt22} Kai Kupferschmidt. As Musk reshapes Twitter, academics ponder taking flight. Science, 2022, 378(6620):583-584.
 * **{He23}** Jiahui He, Haris Bin Zia, Ignacio Castro, Aravindh Raman, Nishanth Sastry and Gareth Tyson. Flocking to Mastodon: Tracking the Great Twitter Migration. Proc. of ACM IMC, 2023. `content of tweets as well as the number of URLs, the number of likes, and the length of tweets are effective metrics for the prediction of user migration`
 * {Cava23} Lucio La Cava, Luca Maria Aiello & Andrea Tagarelli. Drivers of social influence in the Twitter migration to Mastodon. Scientific Reports, 2023, volume 13, Article number: 21626. `analyzed the social network and the public conversations of about 75,000 migrated users and observed that the temporal trace of their migrations is compatible with a phenomenon of social influence, as described by a compartmental epidemic model of information diffusion`
 * **{Jeong24a}** Ujun Jeong, Paras Sheth, Anique Tahir, Faisal Alatawi, H. Russell Bernard, Huan Liu. Exploring Platform Migration Patterns between Twitter and Mastodon: A User Behavior Study. Proc. of AAAI ICWSM, 2024. `elaborate on how we investigate these questions by collecting data over 10,000 users who migrated from Twitter to Mastodon within the first ten weeks following the ownership change of Twitter`
@@ -63,6 +62,7 @@
 * {Tkacz25} Nathaniel Tkacz and Robert W. Gehl. After Twitter: Fragmentation, Platform Polities and Protective Sociality. Social Media + Society, 2025, 11(3). `By way of an overview of alternatives and competitors including Bluesky, Mastodon, Threads, Truth Social and more, we observe a social media fragmentation. Such fragmentation is not solely driven by economic forces or technological development and instead is understood along explicitly political lines`
 
 # CNS
+* {Kupferschmidt22} Kai Kupferschmidt. As Musk reshapes Twitter, academics ponder taking flight. Science, 2022, 378(6620):583-584.
 * {Mallapaty24} Smriti Mallapaty. ‘A place of joy’: why scientists are joining the rush to Bluesky. Nature, 2024, 636:15-16. `Researchers say the social-media platform — an alternative to X — offers more control over the content they see and the people they engage with. `
 * {Kupferschmidt25} Kai Kupferschmidt. 'Good boring': How Bluesky is shaping scientists' discourse. Science, 2025, 387(6730):123-124. `The fast-growing platform may be more equitable than X, but gives scientists a smaller stage. `
 * {Fieldhouse25} Rachel Fieldhouse. Research posts on Bluesky are more original — and get better engagement. Nature, 2025, 645:295-296
