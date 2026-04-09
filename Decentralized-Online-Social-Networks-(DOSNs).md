@@ -63,6 +63,7 @@
 * {Tkacz25} Nathaniel Tkacz and Robert W. Gehl. After Twitter: Fragmentation, Platform Polities and Protective Sociality. Social Media + Society, 2025, 11(3). `By way of an overview of alternatives and competitors including Bluesky, Mastodon, Threads, Truth Social and more, we observe a social media fragmentation. Such fragmentation is not solely driven by economic forces or technological development and instead is understood along explicitly political lines`
 
 # CNS
+* {Mallapaty24} Smriti Mallapaty. ‘A place of joy’: why scientists are joining the rush to Bluesky. Nature, 2024, 636:15-16. `Researchers say the social-media platform — an alternative to X — offers more control over the content they see and the people they engage with. `
 * {Kupferschmidt25} Kai Kupferschmidt. 'Good boring': How Bluesky is shaping scientists' discourse. Science, 2025, 387(6730):123-124. `The fast-growing platform may be more equitable than X, but gives scientists a smaller stage. `
 * {Fieldhouse25} Rachel Fieldhouse. Research posts on Bluesky are more original — and get better engagement. Nature, 2025, 645:295-296
 
