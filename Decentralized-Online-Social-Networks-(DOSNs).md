@@ -63,6 +63,7 @@
 
 # CNS
 * {Kupferschmidt22} Kai Kupferschmidt. As Musk reshapes Twitter, academics ponder taking flight. Science, 2022, 378(6620):583-584.
+* {Valero23} Myriam Vidal Valero. Thousands of scientists are cutting back on Twitter, seeding angst and uncertainty. Nature, 2023, 620:482-484.
 * {Mallapaty24} Smriti Mallapaty. ‘A place of joy’: why scientists are joining the rush to Bluesky. Nature, 2024, 636:15-16. `Researchers say the social-media platform — an alternative to X — offers more control over the content they see and the people they engage with. `
 * {Kupferschmidt25} Kai Kupferschmidt. 'Good boring': How Bluesky is shaping scientists' discourse. Science, 2025, 387(6730):123-124. `The fast-growing platform may be more equitable than X, but gives scientists a smaller stage. `
 * {Fieldhouse25} Rachel Fieldhouse. Research posts on Bluesky are more original — and get better engagement. Nature, 2025, 645:295-296
