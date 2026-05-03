@@ -53,6 +53,7 @@
 * **{Sokoto26}** Saidu Sokoto, Leonhard Balduf, Onur Ascigil, Gareth Tyson, Ignacio Castro, Björn Scheuermann, Andrea Baronchelli, and Michał Król. Open or Blocked Skies? Community Moderation Practices in Bluesky. Proc. of WWW, 2026. `our study provides empirical grounding for designing future moderation systems that are transparent, pluralistic, and resistant to centralized control`
 * **{Gao26}** Min Gao, Wen Wen, Haoran Du, Qiang Duan, Yu Xiao, Yupeng Li, Xin Wang, Pan Hui and Yang Chen. FediScan: Collaborative Social Bot Detection in the Fediverse. Proc. of WWW, 2026. 
 * {Bono26} Carlo Alberto Bono, Nick Liu, Giuseppe Russo, Francesco Pierri. Self-Moderation in the Decentralized Era: Decoding Blocking Behavior on Bluesky. Proc. of AAAI ICWSM, 2026. ` This study examines blocking on Bluesky, analyzing more than 100M actions by nearly 2M users over three months`
+* **{Zhang26}** Zhilin Zhang, Jun Zhao, Ge Wang, Sruthi Viswanathan, Tala Jo Ross, Samantha-Kaye Johnston, Diyi Liu, Hayoun Noh, Max Van Kleek, and Nigel Shadbolt. Attitudes, Imagined Roles, and Governance Boundaries for AI in Decentralized Social Media. Proc. of ACM CHI, 2026. `conducted semi-structured interviews with 20 operators across Mastodon, Pixelfed, PeerTube, Lemmy, Pleroma, and Funkwhale, using generative feature probes and speculative scenarios to explore their perceptions of AI`
 
 
 # Policy, Politics, Governancy & Privacy
