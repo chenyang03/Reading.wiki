@@ -4,6 +4,9 @@
 Attacks. Proc. of ACM KDD, 2024. `LLM-camouflaged fake news content significantly undermines the effectiveness of state-of-the-art text-based detectors `
 * {Shu19} Kai Shu, Limeng Cui, Suhang Wang, Dongwon Lee, Huan Liu. dEFEND: Explainable Fake News Detection. Proc. of KDD, 2019. `develop a sentence-comment co-attention sub-network to exploit both news contents and user comments to jointly capture explainable top-k check-worthy sentences and user comments for fake news detection`
 
+# Toxicity
+* {Meguellati25} Elyas Meguellati, Assaad Zeghina, Shazia Sadiq, Gianluca Demartini. LLM-Based Semantic Augmentation forHarmful Content Detection. Proc. of AAAI ICWSM, 2025. `Our results reveal that zero-shot LLM clas-sification  underperforms  on  these  high-context  tasks  com-pared  to  supervised  models.  In  contrast,  integrating  LLM-based semantic augmentation yields performance on par withapproaches that rely on human-annotated data, at a fractionof  the  cost`
+
 # Malicious accounts: Graph-based
 * {Viswanath10} Bimal Viswanath, Ansley Post, Krishna P. Gummadi, Alan Mislove. An Analysis of Social Network-Based Sybil Defenses. In Proc. of ACM SIGCOMM, 2010. `community detection`
 * {Sirivianos11} Michael Sirivianos, Kyungbaek Kim, and Xiaowei Yang. Introducing Social Trust to Collaborative Spam Mitigation. In Proc. of IEEE INFOCOM, 2011.
